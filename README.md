@@ -7,7 +7,7 @@ L'actu de tes actions en 30 secondes. Chaque matin, Lincoln lit les titres de pr
 - `scripts/brief.py` tourne chaque matin via GitHub Actions (`.github/workflows/brief.yml`) :
   - titres des dernières 24 h : flux RSS Google Actualités ;
   - cours et variation : Yahoo Finance ;
-  - tri, résumé et note : API Claude (modèle réglable avec la variable `LINCOLN_MODELE`, par défaut `claude-opus-5-5`).
+  - tri, résumé et note : API Claude (modèle réglable avec la variable `LINCOLN_MODELE`, par défaut `claude-haiku-5-5`, soit quelques centimes par mois).
   Il écrit `data/jours/AAAA-MM-JJ.json` (60 jours gardés) et `data/index.json`, puis les commite.
 - Le site (`index.html`, `style.css`, `app.js`) est statique, publié par GitHub Pages. Les actions choisies sont enregistrées dans le navigateur (localStorage), sans compte.
 

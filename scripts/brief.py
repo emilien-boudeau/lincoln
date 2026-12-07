@@ -24,7 +24,7 @@ from zoneinfo import ZoneInfo
 RACINE = Path(__file__).resolve().parent.parent
 DATA = RACINE / "data"
 PARIS = ZoneInfo("Europe/Paris")
-MODELE = os.environ.get("LINCOLN_MODELE", "claude-opus-5-5")
+MODELE = os.environ.get("LINCOLN_MODELE", "claude-haiku-5-5")
 UA = "Mozilla/5.0 (compatible; LincolnBrief/1.0)"
 MAX_TITRES = 15
 JOURS_GARDES = 60
@@ -112,11 +112,9 @@ SCHEMA = {
 
 def analyser(client, action, titres):
     lignes = "\n".join(f"{i}. [{t['source']}] {t['titre']}" for i, t in enumerate(titres, 1))
-    reponse = client.beta.messages.create(
+    reponse = client.messages.create(
         model=MODELE,
         max_tokens=4000,
-        betas=["server-side-fallback-2026-07-01"],
-        fallbacks="default",
         output_config={"effort": "low", "format": {"type": "json_schema", "schema": SCHEMA}},
         system=SYSTEME,
         messages=[{"role": "user", "content": f"Entreprise : {action['nom']} ({action['id']})\n\nTitres des dernières 24 h :\n{lignes}"}],
