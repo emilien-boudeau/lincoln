@@ -1,10 +1,20 @@
 [
-  {"id": "MC.PA", "nom": "LVMH", "code": "MC", "place": "Euronext Paris", "couleur": "#2e4e7e", "recherche": "LVMH"},
-  {"id": "TTE.PA", "nom": "TotalEnergies", "code": "TTE", "place": "Euronext Paris", "couleur": "#c9372c", "recherche": "TotalEnergies"},
   {"id": "AI.PA", "nom": "Air Liquide", "code": "AI", "place": "Euronext Paris", "couleur": "#0f1720", "recherche": "Air Liquide"},
-  {"id": "SU.PA", "nom": "Schneider Electric", "code": "SU", "place": "Euronext Paris", "couleur": "#3f8f5f", "recherche": "Schneider Electric"},
   {"id": "AIR.PA", "nom": "Airbus", "code": "AIR", "place": "Euronext Paris", "couleur": "#5fa8d3", "recherche": "Airbus"},
-  {"id": "BNP.PA", "nom": "BNP Paribas", "code": "BNP", "place": "Euronext Paris", "couleur": "#14804a", "recherche": "BNP Paribas"},
   {"id": "AAPL", "nom": "Apple", "code": "AAPL", "place": "Nasdaq", "couleur": "#9a7bd0", "recherche": "Apple"},
-  {"id": "NVDA", "nom": "Nvidia", "code": "NVDA", "place": "Nasdaq", "couleur": "#5f8f1f", "recherche": "Nvidia"}
+  {"id": "CS.PA", "nom": "AXA", "code": "CS", "place": "Euronext Paris", "couleur": "#00008f", "recherche": "AXA"},
+  {"id": "BNP.PA", "nom": "BNP Paribas", "code": "BNP", "place": "Euronext Paris", "couleur": "#14804a", "recherche": "BNP Paribas"},
+  {"id": "EN.PA", "nom": "Bouygues", "code": "EN", "place": "Euronext Paris", "couleur": "#1a4ea2", "recherche": "Bouygues"},
+  {"id": "AVGO", "nom": "Broadcom", "code": "AVGO", "place": "Nasdaq", "couleur": "#cc092f", "recherche": "Broadcom"},
+  {"id": "KO", "nom": "Coca-Cola", "code": "KO", "place": "NYSE", "couleur": "#e41e2b", "recherche": "Coca-Cola"},
+  {"id": "BN.PA", "nom": "Danone", "code": "BN", "place": "Euronext Paris", "couleur": "#005eb8", "recherche": "Danone"},
+  {"id": "HIVE", "nom": "HIVE Digital Technologies", "code": "HIVE", "place": "Nasdaq", "couleur": "#f2a900", "recherche": "HIVE Digital", "requete": "\"HIVE Digital\"", "langue": "en"},
+  {"id": "MC.PA", "nom": "LVMH", "code": "MC", "place": "Euronext Paris", "couleur": "#2e4e7e", "recherche": "LVMH"},
+  {"id": "NVDA", "nom": "Nvidia", "code": "NVDA", "place": "Nasdaq", "couleur": "#5f8f1f", "recherche": "Nvidia"},
+  {"id": "ORA.PA", "nom": "Orange", "code": "ORA", "place": "Euronext Paris", "couleur": "#ff7900", "recherche": "Orange", "requete": "\"groupe Orange\" OR \"opérateur Orange\" OR \"Orange SA\" OR \"action Orange\" OR \"Christel Heydemann\""},
+  {"id": "SAN.PA", "nom": "Sanofi", "code": "SAN", "place": "Euronext Paris", "couleur": "#7a00e6", "recherche": "Sanofi"},
+  {"id": "SU.PA", "nom": "Schneider Electric", "code": "SU", "place": "Euronext Paris", "couleur": "#3f8f5f", "recherche": "Schneider Electric"},
+  {"id": "TTE.PA", "nom": "TotalEnergies", "code": "TTE", "place": "Euronext Paris", "couleur": "#c9372c", "recherche": "TotalEnergies"},
+  {"id": "DG.PA", "nom": "Vinci", "code": "DG", "place": "Euronext Paris", "couleur": "#004489", "recherche": "Vinci"},
+  {"id": "V", "nom": "Visa", "code": "V", "place": "NYSE", "couleur": "#1a1f71", "recherche": "Visa", "requete": "\"Visa Inc\" OR \"action Visa\" OR \"Visa et Mastercard\" OR \"Mastercard et Visa\""}
 ]

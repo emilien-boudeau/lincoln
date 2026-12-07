@@ -44,11 +44,16 @@ def lire_url(url, timeout=20):
         return r.read()
 
 
+# éditions de Google Actualités : « en » pour les sociétés surtout couvertes par la presse anglophone
+LANGUES = {"fr": {"hl": "fr", "gl": "FR", "ceid": "FR:fr"}, "en": {"hl": "en-US", "gl": "US", "ceid": "US:en"}}
+
+
 def titres_24h(action, debut):
     """Titres publiés depuis `debut`, sans doublons, les plus récents d'abord."""
-    q = f'"{action["recherche"]}" when:1d'
+    # « requete » : recherche sur mesure pour les noms ambigus (Visa, Orange…), sinon le nom exact entre guillemets
+    q = (action.get("requete") or f'"{action["recherche"]}"') + " when:1d"
     url = "https://news.google.com/rss/search?" + urllib.parse.urlencode(
-        {"q": q, "hl": "fr", "gl": "FR", "ceid": "FR:fr"})
+        {"q": q, **LANGUES.get(action.get("langue", "fr"), LANGUES["fr"])})
     racine = ET.fromstring(lire_url(url))
     vus, titres = set(), []
     for item in racine.iter("item"):

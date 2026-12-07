@@ -22,6 +22,8 @@ L'actu de tes actions en 30 secondes. Chaque matin, Lincoln lit les titres de pr
 - `id` : symbole Yahoo Finance (`.PA` pour Paris, rien pour les États-Unis, `.DE` pour Francfort…) ;
 - `recherche` : texte cherché dans Google Actualités ;
 - `code` et `couleur` : la pastille affichée dans l'appli.
+- `requete` (facultatif) : recherche Google Actualités sur mesure, pour les noms ambigus (Visa, Orange…) ;
+- `langue` (facultatif) : `en` pour chercher dans l'édition anglophone (sociétés peu couvertes en français).
 
 ## Mise en route
 
