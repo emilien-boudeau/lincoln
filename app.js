@@ -3,7 +3,6 @@
   "use strict";
   var CLE = "lincoln.mesActions";
   var vue = document.getElementById("vue");
-  var top = document.getElementById("top");
   var catalogue = [], parId = {}, index = { jours: [] }, briefs = {};
   var mes = lireMes();
 
@@ -39,7 +38,14 @@
     var g = Math.min(n, 50), l = Math.abs(n - 50);
     return '<div class="jauge ' + sens(n) + '" aria-hidden="true"><i class="rempli" style="left:' + g + "%;width:" + l + '%"></i><i class="milieu"></i><i class="curseur" style="left:' + n + '%"></i></div>';
   }
-  function logo(a) { return '<div class="logo' + (a.code.length > 3 ? " long" : "") + '" style="--lc:' + esc(a.couleur) + '" aria-hidden="true">' + esc(a.code) + "</div>"; }
+  function logo(a) {
+    if (a.logo) return '<div class="logo img" aria-hidden="true"><img src="' + esc(a.logo) + '" alt="" loading="lazy"></div>';
+    return '<div class="logo' + (a.code.length > 3 ? " long" : "") + '" style="--lc:' + esc(a.couleur) + '" aria-hidden="true">' + esc(a.code) + "</div>";
+  }
+  /* en-tête de page : logo à gauche, sous-titre et grand titre à droite */
+  function tete(sous, titre) {
+    return '<header class="tete"><img class="tete-logo" src="icon.svg" alt="Lincoln" width="54" height="54"><div><div class="d">' + sous + "</div><h1>" + titre + "</h1></div></header>";
+  }
   function infos(a, e) { var p = prix(e || {}); return esc(a.code) + (p ? " · " + p : " · " + esc(a.place)); }
   function sourcesCourt(actu) {
     var noms = [];
@@ -51,7 +57,7 @@
   /* ---------- vues ---------- */
   function vAujourdhui() {
     var dernier = index.jours[0];
-    var entete = function (titre) { return '<section class="hdr"><div class="d">' + titre + '</div><h1>Ma bourse du jour</h1></section>'; };
+    var entete = function (sous) { return tete(sous, "Ma bourse du jour"); };
     if (!mes.length) {
       return entete("Bienvenue") +
         '<p class="intro">Chaque matin, Lincoln résume en une phrase les nouvelles des dernières 24 h sur tes actions et leur donne une note sur 100 : plus elle est proche de 100, plus la nouvelle est bonne pour le cours. Pas de nouvelle ? Rien ne s\'affiche.</p>' +
@@ -62,7 +68,7 @@
     }
     return brief(dernier).then(function (b) {
       if (!b) return entete(cap(dateJour(dernier))) + '<div class="empty"><div class="ec">⚠️</div><b>Brief indisponible</b><span>Réessaie dans quelques instants.</span></div>';
-      var label = cap(dateJour(b.jour)) + " · dernières 24 h";
+      var label = cap(dateJour(b.jour));
       var avec = mes.filter(function (id) { return parId[id] && b.actions[id] && b.actions[id].actu; });
       avec.sort(function (x, y) { return Math.abs(b.actions[y].actu.note - 50) - Math.abs(b.actions[x].actu.note - 50); });
       var vieux = Date.now() - new Date(b.genere_le).getTime() > 36 * 3600000;
@@ -71,7 +77,7 @@
         return entete(label) + alerte + '<div class="empty"><div class="ec">☕</div><b>Rien de neuf aujourd\'hui</b><span>Aucune nouvelle sur ' + (mes.length > 1 ? "tes " + mes.length + " actions" : "ton action") + " ces dernières 24 h.</span></div>";
       }
       var n = avec.length, t = mes.length;
-      var resume = '<div class="sum"><b>' + n + " action" + (n > 1 ? "s" : "") + "</b> sur " + t + " " + (n > 1 ? "ont" : "a") + " fait l'actualité</div>";
+      var resume = '<p class="resume"><b>' + n + " nouvelle" + (n > 1 ? "s" : "") + "</b> sur " + (t > 1 ? "tes " + t + " actions" : "ton action") + "</p>";
       return entete(label) + alerte + resume + '<div class="list">' + avec.map(function (id) { return carte(parId[id], b.actions[id], b.jour); }).join("") + "</div>";
     });
   }
@@ -94,7 +100,9 @@
       if (!a || !e || !e.actu) return '<button class="back" data-retour>‹ Retour</button><div class="empty"><b>Nouvelle introuvable</b></div>';
       var x = e.actu, s = sens(x.note);
       return '<button class="back" data-retour>‹ Retour</button>' +
-        '<div class="row dh">' + logo(a) + '<div class="nm"><b>' + esc(a.nom) + "</b><span>" + esc(prix(e) || a.place) + "</span>" + (e.variation != null ? '<span class="seance">' + variation(e) + (e.seance ? " sur la séance du " + dateJour(e.seance) : " sur la dernière séance") + "</span>" : "") + "</div></div>" +
+        '<div class="row dh">' + logo(a) + '<div class="nm"><b>' + esc(a.nom) + "</b>" +
+          (e.variation != null ? '<span class="seance">' + variation(e) + (e.seance ? " sur la séance du " + dateJour(e.seance) : " sur la dernière séance") + "</span>" : '<span class="seance">' + esc(a.place) + "</span>") + "</div>" +
+          (prix(e) ? '<span class="dh-px">' + ICO_COURS + esc(prix(e)) + "</span>" : "") + "</div>" +
         '<div class="box big ' + s + '"><div class="k">Note de la nouvelle</div><div class="score"><b>' + noteTxt(x.note) + "</b><span>/ 100 · " + esc(x.libelle) + "</span></div>" + barre(x.note) +
         '<div class="scale"><span>0 très négatif</span><span>50 neutre</span><span>100 très positif</span></div></div>' +
         '<div class="box sec"><h3>En bref · ' + dateJour(jour) + '</h3><p style="margin-bottom:8px">' + esc(x.resume) + "</p>" + (x.points.length ? "<ul>" + x.points.map(function (p) { return "<li>" + esc(p) + "</li>"; }).join("") + "</ul>" : "") + "</div>" +
@@ -107,7 +115,7 @@
   }
 
   function vHistorique() {
-    var entete = '<section class="hdr"><div class="d">14 derniers jours</div><h1>Historique</h1></section>';
+    var entete = tete("14 derniers jours", "Historique");
     if (!mes.length) return entete + '<div class="empty" style="padding-top:10vh"><div class="ec">🕰️</div><b>Pas encore d\'historique</b><span>Choisis d\'abord les actions que tu suis.</span><a class="btn" href="#actions">Choisir mes actions</a></div>';
     var jours = index.jours.slice(0, 14);
     return Promise.all(jours.map(brief)).then(function (liste) {
@@ -126,13 +134,9 @@
   }
 
   function vActions() {
-    return '<section class="hdr"><div class="d">Bibliothèque</div><h1>Mes actions</h1></section>' +
+    return tete("Bibliothèque", "Mes actions") +
       '<input class="srch" id="srch" type="search" placeholder="Rechercher : nom ou code…" autocomplete="off" aria-label="Rechercher une action">' +
-      '<div id="listes">' + listes("") + "</div>" +
-      '<div class="s">À propos de la note</div><div class="box apropos">' +
-      "<p>Chaque matin, Lincoln récupère les titres de presse des dernières 24 h sur chaque entreprise de la bibliothèque. Une IA écarte les simples commentaires de cours, résume la vraie nouvelle en une phrase et lui donne une note sur 100 : 50 veut dire neutre, plus on s'approche de 100, plus la nouvelle est bonne pour le cours, plus on s'approche de 0, plus elle est mauvaise.</p>" +
-      "<p>Tes choix sont enregistrés uniquement sur cet appareil, sans compte.</p>" +
-      "<p>Lincoln est un outil d'information : ce n'est pas un conseil en investissement.</p></div>";
+      '<div id="listes">' + listes("") + "</div>";
   }
 
   function listes(q) {
@@ -217,7 +221,6 @@
   });
   vue.addEventListener("input", function (ev) { if (ev.target.id === "srch") document.getElementById("listes").innerHTML = listes(ev.target.value); });
   window.addEventListener("hashchange", rendre);
-  window.addEventListener("scroll", function () { top.classList.toggle("verre", window.scrollY > 8); }, { passive: true });
 
   vue.innerHTML = '<div class="charge">Chargement…</div>';
   Promise.all([json("data/catalogue.json"), json("data/index.json").catch(function () { return { jours: [] }; })]).then(function (r) {
