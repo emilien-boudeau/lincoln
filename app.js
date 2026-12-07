@@ -32,16 +32,12 @@
     var v = e.variation;
     return '<span class="chg ' + (v >= 0 ? "up" : "dn") + '">' + (v > 0 ? "+" : v < 0 ? "−" : "") + nombre(Math.abs(v), 1) + " %</span>";
   }
-  function sens(n) { return n > 0 ? "pos" : n < 0 ? "neg" : ""; }
-  function noteTxt(n) { return (n > 0 ? "+" : n < 0 ? "−" : "") + Math.abs(n); }
+  /* note sur 100 : 50 = neutre */
+  function sens(n) { return n >= 54 ? "pos" : n <= 46 ? "neg" : ""; }
+  function noteTxt(n) { return String(n); }
   function barre(n) {
-    var h = "";
-    for (var i = -5; i <= 5; i++) {
-      if (i === 0) { h += '<i class="c"></i>'; continue; }
-      var on = n > 0 ? i > 0 && i <= n : n < 0 ? i < 0 && i >= n : false;
-      h += "<i" + (on ? ' class="' + (n > 0 ? "p" : "n") + '"' : "") + "></i>";
-    }
-    return '<div class="bar" aria-hidden="true">' + h + "</div>";
+    var g = Math.min(n, 50), l = Math.abs(n - 50);
+    return '<div class="jauge ' + sens(n) + '" aria-hidden="true"><i class="rempli" style="left:' + g + "%;width:" + l + '%"></i><i class="milieu"></i><i class="curseur" style="left:' + n + '%"></i></div>';
   }
   function logo(a) { return '<div class="logo' + (a.code.length > 3 ? " long" : "") + '" style="--lc:' + esc(a.couleur) + '" aria-hidden="true">' + esc(a.code) + "</div>"; }
   function infos(a, e) { var p = prix(e || {}); return esc(a.code) + (p ? " · " + p : " · " + esc(a.place)); }
@@ -58,7 +54,7 @@
     var entete = function (titre) { return '<section class="hdr"><div class="d">' + titre + '</div><h1>Ma bourse du jour</h1></section>'; };
     if (!mes.length) {
       return entete("Bienvenue") +
-        '<p class="intro">Chaque matin, Lincoln résume en une phrase les nouvelles des dernières 24 h sur tes actions et note leur impact probable sur le cours, de −5 à +5. Pas de nouvelle ? Rien ne s\'affiche.</p>' +
+        '<p class="intro">Chaque matin, Lincoln résume en une phrase les nouvelles des dernières 24 h sur tes actions et leur donne une note sur 100 : plus elle est proche de 100, plus la nouvelle est bonne pour le cours. Pas de nouvelle ? Rien ne s\'affiche.</p>' +
         '<div class="empty" style="padding-top:6vh"><div class="ec">📈</div><b>Choisis tes actions</b><span>Sélectionne dans la bibliothèque les entreprises que tu suis. Ton choix reste sur cet appareil.</span><a class="btn" href="#actions">Choisir mes actions</a></div>';
     }
     if (!dernier) {
@@ -68,7 +64,7 @@
       if (!b) return entete(cap(dateJour(dernier))) + '<div class="empty"><div class="ec">⚠️</div><b>Brief indisponible</b><span>Réessaie dans quelques instants.</span></div>';
       var label = cap(dateJour(b.jour)) + " · dernières 24 h";
       var avec = mes.filter(function (id) { return parId[id] && b.actions[id] && b.actions[id].actu; });
-      avec.sort(function (x, y) { return Math.abs(b.actions[y].actu.note) - Math.abs(b.actions[x].actu.note); });
+      avec.sort(function (x, y) { return Math.abs(b.actions[y].actu.note - 50) - Math.abs(b.actions[x].actu.note - 50); });
       var vieux = Date.now() - new Date(b.genere_le).getTime() > 36 * 3600000;
       var alerte = vieux ? '<div class="sum">Dernière mise à jour ' + ilya(b.genere_le) + ". Le prochain brief arrive demain matin.</div>" : "";
       if (!avec.length) {
@@ -97,8 +93,8 @@
       var x = e.actu, s = sens(x.note);
       return '<button class="back" data-retour>‹ Retour</button>' +
         '<div class="row dh">' + logo(a) + '<div class="nm"><b>' + esc(a.nom) + "</b><span>" + esc(prix(e) || a.place) + (e.variation != null ? " · " + variation(e) + " sur la séance" : "") + "</span></div></div>" +
-        '<div class="box big ' + s + '"><div class="k">Impact estimé sur le cours</div><div class="score"><b>' + noteTxt(x.note) + "</b><span>/ 5 · " + esc(x.libelle) + "</span></div>" + barre(x.note) +
-        '<div class="scale"><span>−5 très négatif</span><span>0</span><span>+5 très positif</span></div></div>' +
+        '<div class="box big ' + s + '"><div class="k">Note de la nouvelle</div><div class="score"><b>' + noteTxt(x.note) + "</b><span>/ 100 · " + esc(x.libelle) + "</span></div>" + barre(x.note) +
+        '<div class="scale"><span>0 très négatif</span><span>50 neutre</span><span>100 très positif</span></div></div>' +
         '<div class="box sec"><h3>En bref · ' + dateJour(jour) + '</h3><p style="margin-bottom:8px">' + esc(x.resume) + "</p>" + (x.points.length ? "<ul>" + x.points.map(function (p) { return "<li>" + esc(p) + "</li>"; }).join("") + "</ul>" : "") + "</div>" +
         '<div class="box sec"><h3>Pourquoi cette note</h3><p>' + esc(x.pourquoi) + "</p></div>" +
         '<div class="box sec srcs"><h3>Sources</h3>' + x.sources.map(function (src) {
@@ -132,7 +128,7 @@
       '<input class="srch" id="srch" type="search" placeholder="Rechercher : nom ou code…" autocomplete="off" aria-label="Rechercher une action">' +
       '<div id="listes">' + listes("") + "</div>" +
       '<div class="s">À propos de la note</div><div class="box apropos">' +
-      "<p>Chaque matin, Lincoln récupère les titres de presse des dernières 24 h sur chaque entreprise de la bibliothèque. Une IA écarte les simples commentaires de cours, résume la vraie nouvelle en une phrase et estime son impact probable sur le cours : de −5 (très négatif) à +5 (très positif), 0 étant neutre.</p>" +
+      "<p>Chaque matin, Lincoln récupère les titres de presse des dernières 24 h sur chaque entreprise de la bibliothèque. Une IA écarte les simples commentaires de cours, résume la vraie nouvelle en une phrase et lui donne une note sur 100 : 50 veut dire neutre, plus on s'approche de 100, plus la nouvelle est bonne pour le cours, plus on s'approche de 0, plus elle est mauvaise.</p>" +
       "<p>Tes choix sont enregistrés uniquement sur cet appareil, sans compte.</p>" +
       "<p>Lincoln est un outil d'information : ce n'est pas un conseil en investissement.</p></div>";
   }

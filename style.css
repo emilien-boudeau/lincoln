@@ -42,10 +42,13 @@ button { font: inherit; color: inherit; }
 .up { color: var(--pos); } .dn { color: var(--neg); }
 .txt { font-size: 14.5px; line-height: 1.45; margin: 10px 0 12px; }
 .sc { display: flex; align-items: center; gap: 10px; }
-.bar { display: flex; gap: 3px; flex: 1; align-items: center; }
-.bar i { flex: 1; height: 8px; border-radius: 3px; background: var(--track); }
-.bar i.c { flex: 0 0 2px; height: 14px; background: #b7bdc6; }
-.bar i.p { background: var(--pos); } .bar i.n { background: var(--neg); }
+/* jauge sur 100 : rempli depuis le milieu (50) jusqu'à la note */
+.jauge { position: relative; flex: 1; height: 8px; border-radius: 99px; background: var(--track); }
+.jauge .rempli { position: absolute; top: 0; bottom: 0; border-radius: 99px; background: #b7bdc6; }
+.jauge.pos .rempli { background: var(--pos); } .jauge.neg .rempli { background: var(--neg); }
+.jauge .milieu { position: absolute; left: 50%; top: -3px; bottom: -3px; width: 2px; margin-left: -1px; background: #b7bdc6; border-radius: 2px; }
+.jauge .curseur { position: absolute; top: 50%; width: 14px; height: 14px; margin: -7px 0 0 -7px; border-radius: 50%; background: #fff; border: 3px solid #b7bdc6; box-shadow: 0 1px 3px rgba(15,23,32,.2); }
+.jauge.pos .curseur { border-color: var(--pos); } .jauge.neg .curseur { border-color: var(--neg); }
 .lab { font-size: 12px; font-weight: 800; padding: 3px 9px; border-radius: 99px; white-space: nowrap; background: var(--track); color: var(--muted); }
 .lab.pos { background: var(--pos-soft); color: var(--pos); } .lab.neg { background: var(--neg-soft); color: var(--neg); }
 .src { font-size: 11.5px; color: var(--muted); margin-top: 8px; }
@@ -62,7 +65,7 @@ button { font: inherit; color: inherit; }
 .score b { font-family: var(--fd); font-size: 50px; letter-spacing: -.03em; color: var(--muted); }
 .big.pos .score b { color: var(--pos); } .big.neg .score b { color: var(--neg); }
 .score span { font-size: 15px; color: var(--muted); font-weight: 700; }
-.big .bar i { height: 10px; }
+.big .jauge { height: 10px; margin: 6px 0; }
 .scale { display: flex; justify-content: space-between; font-size: 11px; color: var(--muted); margin-top: 7px; font-weight: 600; }
 .sec { margin: 0 18px 12px; padding: 14px 16px; }
 .sec h3 { margin: 0 0 8px; font-size: 11.5px; text-transform: uppercase; letter-spacing: .07em; color: var(--muted); }

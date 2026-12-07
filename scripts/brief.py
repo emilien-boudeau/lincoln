@@ -4,7 +4,7 @@ Pour chaque action du catalogue (data/catalogue.json) :
 1. récupère les titres d'actualité des dernières 24 h (Google Actualités, flux RSS) ;
 2. récupère le cours et sa variation (Yahoo Finance) ;
 3. s'il y a des titres, demande à Claude s'il y a une vraie nouvelle sur l'entreprise,
-   un résumé très court et une note d'impact sur le cours de -5 à +5.
+   un résumé très court et une note sur 100 (0 = très mauvaise nouvelle pour le cours, 50 = neutre, 100 = excellente).
 
 Écrit data/jours/AAAA-MM-JJ.json et met à jour data/index.json.
 Usage : python scripts/brief.py [--sans-ia]   (--sans-ia : teste la collecte sans appeler Claude)
@@ -29,8 +29,13 @@ UA = "Mozilla/5.0 (compatible; LincolnBrief/1.0)"
 MAX_TITRES = 15
 JOURS_GARDES = 60
 
-LIBELLES = {-5: "Très négatif", -4: "Très négatif", -3: "Négatif", -2: "Négatif", -1: "Léger",
-            0: "Neutre", 1: "Léger", 2: "Positif", 3: "Positif", 4: "Très positif", 5: "Très positif"}
+# Libellé d'une note sur 100 : (borne haute incluse, libellé)
+LIBELLES = [(19, "Très négatif"), (39, "Négatif"), (46, "Plutôt négatif"), (53, "Neutre"),
+            (60, "Plutôt positif"), (80, "Positif"), (100, "Très positif")]
+
+
+def libelle(note):
+    return next(l for borne, l in LIBELLES if note <= borne)
 
 
 def lire_url(url, timeout=20):
@@ -88,9 +93,11 @@ On te donne les titres de presse des dernières 24 heures qui mentionnent une en
 2. Si actualite = true :
    - resume : UNE phrase en français, 140 caractères maximum, factuelle, sans le nom de l'entreprise au début.
    - points : 1 à 3 points clés très courts (chiffres si disponibles).
-   - note : impact probable de la nouvelle sur le cours, entier de -5 (très négatif) à +5 (très positif).
-     0 = neutre ; ±1 = léger ; ±2-3 = net ; ±4-5 = majeur (avertissement sur résultats, OPA, scandale, résultats très au-delà des attentes).
-     Sois mesuré : la plupart des nouvelles valent entre -2 et +2.
+   - note : entier de 0 à 100 qui dit à quel point la nouvelle est bonne pour le cours de l'action.
+     50 = neutre ; plus on s'approche de 100, plus elle est positive ; plus on s'approche de 0, plus elle est négative.
+     Repères : 40-60 = effet faible ; 25-40 ou 60-75 = effet net ; moins de 25 ou plus de 75 = nouvelle majeure
+     (avertissement sur résultats, OPA, scandale, résultats très au-delà des attentes). Sois mesuré : la plupart des nouvelles sont entre 35 et 65.
+     Juge la nouvelle elle-même (ce qu'elle change pour l'entreprise), pas le mouvement du cours.
    - pourquoi : une ou deux phrases qui justifient la note.
    - sources : numéros (de 1 à N) des titres que tu as utilisés, 3 maximum.
 N'invente rien qui ne soit pas dans les titres. Ceci n'est pas un conseil en investissement."""
@@ -101,7 +108,7 @@ SCHEMA = {
         "actualite": {"type": "boolean"},
         "resume": {"type": "string"},
         "points": {"type": "array", "items": {"type": "string"}},
-        "note": {"type": "integer", "enum": list(range(-5, 6))},
+        "note": {"type": "integer"},
         "pourquoi": {"type": "string"},
         "sources": {"type": "array", "items": {"type": "integer"}},
     },
@@ -125,10 +132,10 @@ def analyser(client, action, titres):
     r = json.loads(texte)
     if not r["actualite"]:
         return None
-    note = max(-5, min(5, int(r["note"])))
+    note = max(0, min(100, int(r["note"])))
     sources = [titres[i - 1] for i in r["sources"] if 1 <= i <= len(titres)][:3] or titres[:1]
     return {"resume": r["resume"].strip(), "points": [p.strip() for p in r["points"]][:3], "note": note,
-            "libelle": LIBELLES[note], "pourquoi": r["pourquoi"].strip(),
+            "libelle": libelle(note), "pourquoi": r["pourquoi"].strip(),
             "sources": [{k: s[k] for k in ("titre", "source", "url", "date")} for s in sources]}
 
 

@@ -1,6 +1,6 @@
 # Lincoln
 
-L'actu de tes actions en 30 secondes. Chaque matin, Lincoln lit les titres de presse des dernières 24 h sur les entreprises de sa bibliothèque, garde les vraies nouvelles, les résume en une phrase et note leur impact probable sur le cours de **−5** (très négatif) à **+5** (très positif). Chaque visiteur choisit les actions qu'il suit ; s'il n'y a rien de neuf sur elles, rien ne s'affiche.
+L'actu de tes actions en 30 secondes. Chaque matin, Lincoln lit les titres de presse des dernières 24 h sur les entreprises de sa bibliothèque, garde les vraies nouvelles, les résume en une phrase et leur donne une note sur **100** : 50 = neutre, plus on s'approche de 100, plus la nouvelle est bonne pour le cours. Chaque visiteur choisit les actions qu'il suit ; s'il n'y a rien de neuf sur elles, rien ne s'affiche.
 
 ## Comment ça marche
 
