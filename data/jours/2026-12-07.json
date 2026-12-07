@@ -1,9 +1,9 @@
 {
  "jour": "2026-12-07",
- "genere_le": "2026-12-07T21:10+00:00",
+ "genere_le": "2026-12-07T21:11+00:00",
  "fenetre": {
-  "debut": "2026-12-06T21:10+00:00",
-  "fin": "2026-12-07T21:10+00:00"
+  "debut": "2026-12-06T21:11+00:00",
+  "fin": "2026-12-07T21:11+00:00"
  },
  "actions": {
   "MC.PA": {
@@ -13,14 +13,14 @@
    "seance": "2026-12-07",
    "nb_titres": 15,
    "actu": {
-    "resume": "Deutsche Bank Research ne recommande plus LVMH à l'achat, tandis que Citi affiche des espoirs timides.",
+    "resume": "Deutsche Bank Research n'est plus positif sur LVMH et revoit son avis à la baisse, selon un titre de presse.",
     "points": [
-     "Deutsche Bank Research n'est plus positif sur LVMH",
-     "Citi voit des espoirs timides, contrebalançant les craintes de DB"
+     "Changement de recommandation d'analyste",
+     "Avis moins favorable de Deutsche Bank Research"
     ],
     "note": 38,
     "libelle": "Négatif",
-    "pourquoi": "Un abaissement de recommandation par une grande banque pèse sur le sentiment, mais l'effet reste limité et partiellement compensé par l'avis plus favorable de Citi.",
+    "pourquoi": "Un abaissement de recommandation d'une grande banque pèse modérément sur le cours. Les titres ne précisent ni le nouvel avis ni l'objectif de cours.",
     "sources": [
      {
       "titre": "LVMH : Deutsche Bank Research n'est plus positif",
@@ -29,10 +29,10 @@
       "date": "2026-12-07T14:03+00:00"
      },
      {
-      "titre": "LVMH surnage, les timides espoirs de Citi compensent les craintes de DB",
-      "source": "Zonebourse",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQMm1WVWdxVWZZeGRSVVktYmx6c2FtZlNRdG5LRkpNcXFvTHVJSkU2NEI2cHpmbTJmblpaSTI4ZXc4Vjk2a3pfZDl5Uk9BdzM0OXI0SFlzeXJtMXdpMWhsVmEycVo3cGNndlZTdEZ3YTFCTnh3M2l6S3FlQ01fam9SdXB1bnJjcHl0dDBsZElGaDAta2ZFTEppVjNSNTlqdkNOaVN6R3FYZUtRVHdLWEZrYm1MU3AzWUU4ZWl2SjhPTmJxd3Y3RmV5Qk1CZw?oc=5",
-      "date": "2026-12-07T10:42+00:00"
+      "titre": "Coup dur pour Bernard Arnault : 20 postes supprimés en un an... Les salariés du magazine Challenges inquiets \"pour leur santé et la pérennité de leur titre\" après le rachat par LVMH",
+      "source": "L'Indépendant",
+      "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNMUcybTY4UmtLeWlWTHhaRTBmQW96aFVsSDlFTVl2ams3cG9GLUtoUEVreG1GOXV0RlR6QnltaU9XejRfV3U3U3IxYU5ZYW42dFJIa0pvOUpJX3RsNFJ0YzdBMXVEMlBIdTlSQUFNUVJIby13MlhXYzAzWDRmQzFXWjVvaUlIS0tDd3BSTG1UTnM0MDBlbVhVZ1ZDa215eHV0WnVKVjF4TWhWNkxMRnNMYWxka1dOcmhQZmpkZHZ5RTg2TXpISmM0RURCaFdlaGdRUlo4U1c5N09uN2ZYTHNqMVNPUzVMVVdsWV9iV2hadGRPa0lZUWNOZTRYX2ZoRGRxNkNnZlBwemhYQnRMN3p2dWJQX1hUYWpyXzd1Y3pXajZpYm9JRmgwSg?oc=5",
+      "date": "2026-12-07T17:56+00:00"
      }
     ]
    }
@@ -44,20 +44,20 @@
    "seance": "2026-12-07",
    "nb_titres": 15,
    "actu": {
-    "resume": "TotalEnergies suspend la vente de GPLc dans 250 stations-service en France, une mesure à portée limitée.",
+    "resume": "RBC voit le couple rendement-risque de TotalEnergies plus équilibré, sur fond de valorisation relative.",
     "points": [
-     "Suspension du GPLc dans 250 stations en France",
-     "Impact opérationnel probablement limité au réseau concerné"
+     "Valorisation relative jugée attractive",
+     "Risques d'exécution pris en compte"
     ],
-    "note": 42,
-    "libelle": "Plutôt négatif",
-    "pourquoi": "La suspension touche un volume de carburant modeste sur un réseau précis, ce qui n'a qu'un effet faible sur le groupe.",
+    "note": 58,
+    "libelle": "Plutôt positif",
+    "pourquoi": "Le titre évoque une analyse plus favorable du couple rendement-risque, sans changement de recommandation explicite. L'effet attendu sur le cours reste modéré.",
     "sources": [
      {
-      "titre": "TotalEnergies suspend le GPLc dans 250 stations en France",
-      "source": "INFINITY AREA",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPa0l5a1FiZ3c4blM0aGJpU0RRUlVBT0ZvOUhmR1BWcWktdF94aXhQSFAxdno0bDl6TWZvUjBTVEpyRXNPSllQTnB2TWkzcW1BSkFJUVJFQzRmQTJNRUlJOFo5aEdIWkpmXzdVS3oxeDRhSGZTNGsteEJtVkVBVm9xTU0yRHlYQTBrbjM3dGwtN3F3eFdWMGc?oc=5",
-      "date": "2026-12-07T13:29+00:00"
+      "titre": "La valorisation relative de TotalEnergies et les risques d’exécution pointent vers un profil rendement-risque plus équilibré, selon RBC",
+      "source": "Zonebourse Suisse",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOSjh2d2VKVVV5UEpfSzhpS0R0ekhFNkNVeXBIbjZ6cDY5NENiMVdPTW5OTTB0bXFpWnlzLUFJMzRyWkNmalZRUXZYOEVJbEhzV1huWGQ4ZnJUZkx2Yi1IdEd4bGhZdUY2a3ZSUzBiZS15MzJMcUg3N2laeGxGNVVZbEs5T2FFdTI2NHU3RVZrN2JFaEhLZndralcxZ0l2WGZ4VHlmeUJwRERIcUhTcm1ibTRlOGNrMEFwMDBvdE9KVjJkU3daX1d5NFZuXy15UHZUZFdFdWFPdmN1Zi04czN0cjNFbU01aUFRd1NLTC15VWc?oc=5",
+      "date": "2026-12-07T15:51+00:00"
      }
     ]
    }
@@ -69,14 +69,14 @@
    "seance": "2026-12-07",
    "nb_titres": 15,
    "actu": {
-    "resume": "Air Liquide envisage une cinquantaine de suppressions de postes près de Grenoble, que les syndicats jugent liées à de « mauvais choix stratégiques ».",
+    "resume": "Air Liquide envisage une cinquantaine de suppressions de postes près de Grenoble, critiquées par les syndicats.",
     "points": [
      "Environ 50 suppressions de postes envisagées près de Grenoble",
-     "Syndicats critiquent des « mauvais choix stratégiques »"
+     "Syndicats dénoncent de « mauvais choix stratégiques »"
     ],
-    "note": 40,
+    "note": 42,
     "libelle": "Plutôt négatif",
-    "pourquoi": "Les suppressions de postes et la contestation syndicale signalent des tensions sociales et stratégiques, mais l'impact financier reste limité pour un groupe de cette taille.",
+    "pourquoi": "Restructuration sociale localisée et contestée, effet modeste sur les résultats ; la nouvelle reste plutôt négative mais sans impact financier chiffré.",
     "sources": [
      {
       "titre": "Les syndicats pointent de «mauvais choix stratégiques» : Air Liquide envisage une cinquantaine de suppressions de postes près de Grenoble",
@@ -94,14 +94,15 @@
    "seance": "2026-12-07",
    "nb_titres": 15,
    "actu": {
-    "resume": "Bruxelles tranche une décision de concurrence concernant l'opération Schneider-Legrand.",
+    "resume": "Bruxelles a rendu une décision en matière de concurrence impliquant l'opération Schneider-Legrand.",
     "points": [
-     "Décision de concurrence de Bruxelles sur Schneider-Legrand",
-     "Parmi cinq décisions marquantes en matière de concurrence"
+     "Décision de concurrence de Bruxelles",
+     "Opération impliquant Schneider-Legrand",
+     "Issue et conditions non précisées dans les titres"
     ],
-    "note": 50,
+    "note": 52,
     "libelle": "Neutre",
-    "pourquoi": "Le titre ne précise ni l'issue de la décision ni ses conditions, donc l'effet sur le cours paraît faible à ce stade.",
+    "pourquoi": "Décision réglementaire touchant un rapprochement de Schneider, mais les titres ne précisent ni l'issue ni les conditions, donc effet probablement faible.",
     "sources": [
      {
       "titre": "Schneider-Legrand, Alstom-Siemens… ces cinq décisions marquantes de Bruxelles en matière de concurrence",
@@ -119,15 +120,15 @@
    "seance": "2026-12-07",
    "nb_titres": 15,
    "actu": {
-    "resume": "Airbus livre 88 avions en novembre, portant à 709 ses livraisons de janvier à novembre, mais l'objectif annuel se complique.",
+    "resume": "Airbus livre 88 avions en novembre, mais doit en livrer au moins 140 en décembre pour tenir son objectif annuel.",
     "points": [
-     "88 livraisons en novembre",
-     "709 livraisons de janvier à novembre",
-     "Objectif annuel de 161 livraisons en décembre jugé très exigeant"
+     "88 livraisons en novembre, 709 de janvier à novembre",
+     "Objectif annuel jugé difficile à atteindre",
+     "Visé : au moins 140 livraisons en décembre"
     ],
     "note": 55,
     "libelle": "Plutôt positif",
-    "pourquoi": "Les livraisons de novembre sont solides, mais l'objectif annuel semble hors de portée sans un mois de décembre record, ce qui pèse sur les attentes.",
+    "pourquoi": "Les livraisons de novembre sont solides, mais la pression monte sur l'objectif annuel, ce qui limite l'effet positif sur le cours.",
     "sources": [
      {
       "titre": "En novembre, Airbus aligne 88 livraisons et en vise au moins 140 en décembre",
@@ -157,26 +158,27 @@
    "seance": "2026-12-07",
    "nb_titres": 15,
    "actu": {
-    "resume": "Renaud Dumora va succéder à Marco Morelli à la tête de BNP Paribas Asset Management, filiale de gestion d'actifs.",
+    "resume": "BNP Paribas AM (via PSP et BNPP AM Alts) cède l'immeuble 6 Pancras Square à Google.",
     "points": [
-     "Renaud Dumora succède à Marco Morelli",
-     "Changement de dirigeant chez BNP Paribas AM"
+     "Cession du 6 Pancras Square à Google",
+     "Opération menée par BNPP AM Alts pour le compte de PSP",
+     "Renaud Dumora succède à Marco Morelli chez BNP Paribas AM"
     ],
-    "note": 52,
-    "libelle": "Neutre",
-    "pourquoi": "Changement de direction dans une filiale de gestion d'actifs, sans chiffre ni effet financier annoncé : impact faible sur le cours.",
+    "note": 55,
+    "libelle": "Plutôt positif",
+    "pourquoi": "Une cession immobilière au profit de Google est une opération ciblée pour la filiale de gestion d'actifs, avec un effet modéré sur le groupe. La nomination de Renaud Dumora à BNP Paribas AM est un changement de dirigeant d'impact limité.",
     "sources": [
-     {
-      "titre": "BNP Paribas AM – Renaud Dumora va succéder à Marco Morelli",
-      "source": "News Asset Pro",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTHp0ZDlIMFBaR1kyN2RDUldRU3ZON1ZjT093MTB3bHhicUljMDdyZWljd0ExanZldERqNFhQdDBfZkJadE1OTFRBTnJwRFZ3bllHcnkyZkZnOWpCY1lTYXJzUlBBRTVvVDZXRUxzSHV6TkFwRHo1UWk5WXZablNXWDVpVmdFSkRQb0tscGF1SXU5ak5hNDhXTzh4bw?oc=5",
-      "date": "2026-12-07T15:52+00:00"
-     },
      {
       "titre": "BNPP AM Alts et Investissements PSP s'accordent avec Google pour la cession du 6 Pancras Square",
       "source": "allnews.ch",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOa0lrRG1vWXIyT1JjZWdDWEEtZnhRakhDSWVKaFRSWVRpYjdSalZ3MDM2aWJCSXRLcnlrUXhPZ2o4LVZ6SGw1SmhZd0NNQzlzRndTRDl1ZVhOeC1DQWtCMG9Ea0lsUzI2VjluODduNU0yUjVqWWUxSnNhelVJeEVaTXBFQkVmMWR6SlhNbThGd0FzaDdrRi1sd0p1Q1dCNExqZEswV1BWcmxKR3FjSXBrOHZHWEVCdExkMUJmag?oc=5",
       "date": "2026-12-07T15:59+00:00"
+     },
+     {
+      "titre": "BNP Paribas AM – Renaud Dumora va succéder à Marco Morelli",
+      "source": "News Asset Pro",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTHp0ZDlIMFBaR1kyN2RDUldRU3ZON1ZjT093MTB3bHhicUljMDdyZWljd0ExanZldERqNFhQdDBfZkJadE1OTFRBTnJwRFZ3bllHcnkyZkZnOWpCY1lTYXJzUlBBRTVvVDZXRUxzSHV6TkFwRHo1UWk5WXZablNXWDVpVmdFSkRQb0tscGF1SXU5ak5hNDhXTzh4bw?oc=5",
+      "date": "2026-12-07T15:52+00:00"
      }
     ]
    }
@@ -188,15 +190,15 @@
    "seance": "2026-12-07",
    "nb_titres": 15,
    "actu": {
-    "resume": "Apple permet désormais de bloquer un iPhone en cas de crédit impayé, via Apple Managed Financing.",
+    "resume": "Apple peut désormais bloquer à distance les apps d'un iPhone en cas de crédit impayé, via son service de financement.",
     "points": [
-     "Blocage des apps de l'iPhone en cas d'impayé",
-     "Service lié au financement Apple Managed Financing",
-     "Nouvelle fonction logicielle, impact financier limité à ce stade"
+     "Blocage des apps de l'iPhone après un impayé",
+     "Fonction liée à Apple Managed Financing",
+     "Aucun chiffre communiqué"
     ],
-    "note": 52,
-    "libelle": "Neutre",
-    "pourquoi": "Nouveau service de financement qui renforce l'écosystème Apple, mais sans chiffre ni effet mesurable sur les résultats à court terme.",
+    "note": 55,
+    "libelle": "Plutôt positif",
+    "pourquoi": "Nouvelle fonction de services financiers, à effet direct limité sur les ventes. Les autres titres portent sur des mises à jour logicielles ou des fuites produits, sans impact chiffré.",
     "sources": [
      {
       "titre": "Apple permet désormais de bloquer un iPhone en cas de crédit impayé",
@@ -220,15 +222,15 @@
    "seance": "2026-12-07",
    "nb_titres": 15,
    "actu": {
-    "resume": "Nvidia, OpenAI et Microsoft créent un consortium d'agents IA ; Washington durcit l'export de puces.",
+    "resume": "Nvidia, OpenAI et Microsoft créent un consortium pour relier les agents d'IA.",
     "points": [
-     "Consortium Nvidia, OpenAI, Microsoft sur les agents IA",
+     "Consortium Nvidia-OpenAI-Microsoft pour connecter les agents d'IA",
      "Washington veut resserrer les exportations de puces",
-     "Huang n'est pas visé par une enquête selon Vance"
+     "Le PDG Huang n'est pas visé par une enquête selon Vance"
     ],
     "note": 55,
     "libelle": "Plutôt positif",
-    "pourquoi": "Le consortium renforce la position de Nvidia dans l'écosystème IA, mais le durcissement des contrôles à l'export pèse sur ses ventes en Chine, ce qui rend l'effet globalement neutre.",
+    "pourquoi": "Le partenariat IA est positif pour la demande, mais le durcissement des contrôles à l'export en Chine pèse sur les ventes potentielles de puces ; l'effet net reste modéré.",
     "sources": [
      {
       "titre": "Nvidia, OpenAI et Microsoft forment un consortium pour connecter les agents d'IA.",
@@ -243,10 +245,10 @@
       "date": "2026-12-07T19:59+00:00"
      },
      {
-      "titre": "Vance : le patron de Nvidia n’est pas visé par une enquête, Washington veut renforcer les contrôles à l’export",
-      "source": "Anadolu Ajansı",
-      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNQWVieERKdmotcTBrTGR2WllBLUZoOVFZWFV5MDF2SHFLbElDRkhrZjRPY0N1YlgzdXF1bGFKSTRrM3FGSWF6Z0hEbkxQUF83c000VWtZdTg2alhndEdaeTBOZ3ZOaU5SRDdZZHdzb1NlX1dwNVlDTHZzY0tNc2hHcVhDYkRZQkp6WG9Ja0s2UkhOdVVTbmhDOTRMdnNzOW9tVHoxV0oySHEzUXZqVkhSWUI3eTVXaVQzUHVhSWUtSnJJSGVhMWJJNTBmNnJRT0VCSFRFUW84eHM5MjlSeFhDOXVBRk44U1FzMFZTRzdSX0tXMVl5THpKVkVxc3JpWGs?oc=5",
-      "date": "2026-12-07T20:06+00:00"
+      "titre": "Vance affirme que le PDG de Nvidia, Huang, n’est pas sous enquête",
+      "source": "Investing.com France",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNS1psbUNiMGRNYlVaZjhsN0M0Y1B1VkdjbkRJLWkwVC1qa2tpRl82UU1TTkZnZm0tWXkzLXdFa3F5WVVzcHhFQmZIdEZRODJfblFxQS05N2gyUElPV2RiZzZxZXdpanVpTlE4Mi1QOEJxRnBSQWxqSWFsNTNvd2Fza1RXTjBZU1FpYU9zU1lobk5MY3B3bGV2ZjFGczdLZHdxcTlCTUJ0ODU5V0VCSlRUU3IwOEJlTTRFYWc?oc=5",
+      "date": "2026-12-07T19:12+00:00"
      }
     ]
    }
