@@ -1,0 +1,10 @@
+[
+  {"id": "MC.PA", "nom": "LVMH", "code": "MC", "place": "Euronext Paris", "couleur": "#2e4e7e", "recherche": "LVMH"},
+  {"id": "TTE.PA", "nom": "TotalEnergies", "code": "TTE", "place": "Euronext Paris", "couleur": "#c9372c", "recherche": "TotalEnergies"},
+  {"id": "AI.PA", "nom": "Air Liquide", "code": "AI", "place": "Euronext Paris", "couleur": "#0f1720", "recherche": "Air Liquide"},
+  {"id": "SU.PA", "nom": "Schneider Electric", "code": "SU", "place": "Euronext Paris", "couleur": "#3f8f5f", "recherche": "Schneider Electric"},
+  {"id": "AIR.PA", "nom": "Airbus", "code": "AIR", "place": "Euronext Paris", "couleur": "#5fa8d3", "recherche": "Airbus"},
+  {"id": "BNP.PA", "nom": "BNP Paribas", "code": "BNP", "place": "Euronext Paris", "couleur": "#14804a", "recherche": "BNP Paribas"},
+  {"id": "AAPL", "nom": "Apple", "code": "AAPL", "place": "Nasdaq", "couleur": "#9a7bd0", "recherche": "Apple"},
+  {"id": "NVDA", "nom": "Nvidia", "code": "NVDA", "place": "Nasdaq", "couleur": "#5f8f1f", "recherche": "Nvidia"}
+]

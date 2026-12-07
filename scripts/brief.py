@@ -1,0 +1,196 @@
+"""Brief quotidien de Lincoln.
+
+Pour chaque action du catalogue (data/catalogue.json) :
+1. récupère les titres d'actualité des dernières 24 h (Google Actualités, flux RSS) ;
+2. récupère le cours et sa variation (Yahoo Finance) ;
+3. s'il y a des titres, demande à Claude s'il y a une vraie nouvelle sur l'entreprise,
+   un résumé très court et une note d'impact sur le cours de -5 à +5.
+
+Écrit data/jours/AAAA-MM-JJ.json et met à jour data/index.json.
+Usage : python scripts/brief.py [--sans-ia]   (--sans-ia : teste la collecte sans appeler Claude)
+"""
+import email.utils
+import json
+import os
+import sys
+import urllib.parse
+import urllib.request
+import xml.etree.ElementTree as ET
+from concurrent.futures import ThreadPoolExecutor
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+from zoneinfo import ZoneInfo
+
+RACINE = Path(__file__).resolve().parent.parent
+DATA = RACINE / "data"
+PARIS = ZoneInfo("Europe/Paris")
+MODELE = os.environ.get("LINCOLN_MODELE", "claude-opus-5-5")
+UA = "Mozilla/5.0 (compatible; LincolnBrief/1.0)"
+MAX_TITRES = 15
+JOURS_GARDES = 60
+
+LIBELLES = {-5: "Très négatif", -4: "Très négatif", -3: "Négatif", -2: "Négatif", -1: "Léger",
+            0: "Neutre", 1: "Léger", 2: "Positif", 3: "Positif", 4: "Très positif", 5: "Très positif"}
+
+
+def lire_url(url, timeout=20):
+    req = urllib.request.Request(url, headers={"User-Agent": UA})
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+        return r.read()
+
+
+def titres_24h(action, debut):
+    """Titres publiés depuis `debut`, sans doublons, les plus récents d'abord."""
+    q = f'"{action["recherche"]}" when:1d'
+    url = "https://news.google.com/rss/search?" + urllib.parse.urlencode(
+        {"q": q, "hl": "fr", "gl": "FR", "ceid": "FR:fr"})
+    racine = ET.fromstring(lire_url(url))
+    vus, titres = set(), []
+    for item in racine.iter("item"):
+        titre = (item.findtext("title") or "").strip()
+        source = (item.findtext("source") or "").strip()
+        if source and titre.endswith(" - " + source):
+            titre = titre[: -len(" - " + source)]
+        try:
+            date = email.utils.parsedate_to_datetime(item.findtext("pubDate"))
+        except (TypeError, ValueError):
+            continue
+        cle = titre.lower()[:80]
+        if date < debut or not titre or cle in vus:
+            continue
+        vus.add(cle)
+        titres.append({"titre": titre, "source": source, "url": item.findtext("link") or "",
+                       "date": date.astimezone(timezone.utc).isoformat(timespec="minutes")})
+    titres.sort(key=lambda t: t["date"], reverse=True)
+    return titres[:MAX_TITRES]
+
+
+def cours(action):
+    """Dernier cours de clôture (ou en séance) et variation par rapport à la séance précédente."""
+    url = f"https://query1.finance.yahoo.com/v8/finance/chart/{urllib.parse.quote(action['id'])}?range=5d&interval=1d"
+    res = json.loads(lire_url(url))["chart"]["result"][0]
+    clotures = [c for c in res["indicators"]["quote"][0]["close"] if c is not None]
+    prix = res["meta"].get("regularMarketPrice") or clotures[-1]
+    precedent = clotures[-2] if len(clotures) >= 2 else res["meta"].get("chartPreviousClose")
+    variation = (prix / precedent - 1) * 100 if precedent else None
+    return {"prix": round(prix, 2), "devise": res["meta"].get("currency", ""),
+            "variation": round(variation, 2) if variation is not None else None}
+
+
+SYSTEME = """Tu es l'analyste de Lincoln, une appli qui donne chaque matin une actualité boursière ultra-synthétique.
+On te donne les titres de presse des dernières 24 heures qui mentionnent une entreprise cotée.
+
+1. Décide s'il y a une VRAIE nouvelle sur l'entreprise : résultats, chiffre d'affaires, prévisions, contrat, acquisition ou cession,
+   produit, enquête ou décision réglementaire, procès, dirigeants, dividende ou rachat d'actions, changement de recommandation
+   d'analyste, ou un événement de son secteur qui la touche directement.
+   Ne comptent PAS : les simples commentaires de cours (« le titre recule de 1 % »), les points de marché généraux, les palmarès,
+   les articles sans lien réel avec l'entreprise, les publicités. S'il n'y a que ça, réponds actualite = false.
+2. Si actualite = true :
+   - resume : UNE phrase en français, 140 caractères maximum, factuelle, sans le nom de l'entreprise au début.
+   - points : 1 à 3 points clés très courts (chiffres si disponibles).
+   - note : impact probable de la nouvelle sur le cours, entier de -5 (très négatif) à +5 (très positif).
+     0 = neutre ; ±1 = léger ; ±2-3 = net ; ±4-5 = majeur (avertissement sur résultats, OPA, scandale, résultats très au-delà des attentes).
+     Sois mesuré : la plupart des nouvelles valent entre -2 et +2.
+   - pourquoi : une ou deux phrases qui justifient la note.
+   - sources : numéros (de 1 à N) des titres que tu as utilisés, 3 maximum.
+N'invente rien qui ne soit pas dans les titres. Ceci n'est pas un conseil en investissement."""
+
+SCHEMA = {
+    "type": "object",
+    "properties": {
+        "actualite": {"type": "boolean"},
+        "resume": {"type": "string"},
+        "points": {"type": "array", "items": {"type": "string"}},
+        "note": {"type": "integer", "enum": list(range(-5, 6))},
+        "pourquoi": {"type": "string"},
+        "sources": {"type": "array", "items": {"type": "integer"}},
+    },
+    "required": ["actualite", "resume", "points", "note", "pourquoi", "sources"],
+    "additionalProperties": False,
+}
+
+
+def analyser(client, action, titres):
+    lignes = "\n".join(f"{i}. [{t['source']}] {t['titre']}" for i, t in enumerate(titres, 1))
+    reponse = client.beta.messages.create(
+        model=MODELE,
+        max_tokens=4000,
+        betas=["server-side-fallback-2026-07-01"],
+        fallbacks="default",
+        output_config={"effort": "low", "format": {"type": "json_schema", "schema": SCHEMA}},
+        system=SYSTEME,
+        messages=[{"role": "user", "content": f"Entreprise : {action['nom']} ({action['id']})\n\nTitres des dernières 24 h :\n{lignes}"}],
+    )
+    if reponse.stop_reason == "refusal":
+        return None
+    texte = next(b.text for b in reponse.content if b.type == "text")
+    r = json.loads(texte)
+    if not r["actualite"]:
+        return None
+    note = max(-5, min(5, int(r["note"])))
+    sources = [titres[i - 1] for i in r["sources"] if 1 <= i <= len(titres)][:3] or titres[:1]
+    return {"resume": r["resume"].strip(), "points": [p.strip() for p in r["points"]][:3], "note": note,
+            "libelle": LIBELLES[note], "pourquoi": r["pourquoi"].strip(),
+            "sources": [{k: s[k] for k in ("titre", "source", "url", "date")} for s in sources]}
+
+
+def traiter(client, action, debut):
+    entree = {"id": action["id"]}
+    try:
+        entree.update(cours(action))
+    except Exception as e:  # le cours est un bonus : on continue sans
+        print(f"  {action['id']} : cours indisponible ({e})", file=sys.stderr)
+    try:
+        titres = titres_24h(action, debut)
+    except Exception as e:
+        print(f"  {action['id']} : actualités indisponibles ({e})", file=sys.stderr)
+        return entree
+    entree["nb_titres"] = len(titres)
+    if titres and client:
+        try:
+            actu = analyser(client, action, titres)
+            if actu:
+                entree["actu"] = actu
+        except Exception as e:
+            print(f"  {action['id']} : analyse impossible ({e})", file=sys.stderr)
+    elif titres:
+        entree["titres"] = titres[:3]  # mode --sans-ia : on garde un aperçu brut
+    return entree
+
+
+def main():
+    sans_ia = "--sans-ia" in sys.argv
+    maintenant = datetime.now(timezone.utc)
+    debut = maintenant - timedelta(hours=24)
+    jour = maintenant.astimezone(PARIS).date().isoformat()
+    catalogue = json.loads((DATA / "catalogue.json").read_text(encoding="utf-8"))
+
+    client = None
+    if not sans_ia:
+        import anthropic
+        client = anthropic.Anthropic()
+
+    with ThreadPoolExecutor(max_workers=4) as pool:
+        entrees = list(pool.map(lambda a: traiter(client, a, debut), catalogue))
+
+    brief = {
+        "jour": jour,
+        "genere_le": maintenant.isoformat(timespec="minutes"),
+        "fenetre": {"debut": debut.isoformat(timespec="minutes"), "fin": maintenant.isoformat(timespec="minutes")},
+        "actions": {e.pop("id"): e for e in entrees},
+    }
+    (DATA / "jours").mkdir(exist_ok=True)
+    (DATA / "jours" / f"{jour}.json").write_text(json.dumps(brief, ensure_ascii=False, indent=1), encoding="utf-8")
+
+    fichiers = sorted((DATA / "jours").glob("*.json"), reverse=True)
+    for vieux in fichiers[JOURS_GARDES:]:
+        vieux.unlink()
+    jours = [f.stem for f in fichiers[:JOURS_GARDES]]
+    (DATA / "index.json").write_text(json.dumps({"jours": jours, "maj": brief["genere_le"]}, ensure_ascii=False, indent=1), encoding="utf-8")
+
+    avec = [i for i, e in brief["actions"].items() if "actu" in e]
+    print(f"{jour} : {len(avec)} action(s) avec une nouvelle sur {len(catalogue)} : {', '.join(avec) or 'aucune'}")
+
+
+if __name__ == "__main__":
+    main()
