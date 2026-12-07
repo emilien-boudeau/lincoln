@@ -231,5 +231,5 @@
     bienvenue();
   }).catch(function () { vue.innerHTML = '<div class="empty"><div class="ec">⚠️</div><b>Connexion impossible</b><span>Vérifie ta connexion et recharge la page.</span></div>'; });
 
-  if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(function () {});
+  if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js", { updateViaCache: "none" }).catch(function () {});
 })();
