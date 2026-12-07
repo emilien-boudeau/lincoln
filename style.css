@@ -17,7 +17,7 @@ button { font: inherit; color: inherit; }
 .top { position: sticky; top: 0; z-index: 30; display: flex; align-items: center; justify-content: space-between; padding: calc(14px + env(safe-area-inset-top, 0px)) 22px 10px; max-width: 600px; margin: 0 auto; transition: background .2s, box-shadow .2s; }
 .top.verre { background: rgba(243,244,246,.66); -webkit-backdrop-filter: blur(18px) saturate(170%); backdrop-filter: blur(18px) saturate(170%); box-shadow: 0 1px 0 rgba(15,23,32,.06); }
 .brand { display: flex; align-items: center; gap: 8px; font-family: var(--fd); font-weight: 800; font-size: 17px; letter-spacing: -.01em; }
-.bm { width: 18px; height: 18px; border-radius: 50%; background: var(--accent); box-shadow: inset 0 -3px 0 rgba(0,0,0,.12); }
+.bm { width: 26px; height: 26px; border-radius: 7px; display: block; box-shadow: 0 2px 6px -2px rgba(15,23,32,.35); }
 
 .vue { max-width: 600px; margin: 0 auto; padding: 0 0 calc(120px + env(safe-area-inset-bottom, 0px)); }
 .hdr { padding: 4px 22px 14px; }
