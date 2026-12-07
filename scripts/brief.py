@@ -123,6 +123,24 @@ SCHEMA = {
 }
 
 
+RESUME_MAX = 125  # au-delà, le résumé dépasse trois lignes sur un téléphone
+
+
+def raccourcir(client, phrase):
+    """Demande une version plus courte du résumé (2 essais), sans jamais le couper avec des points de suspension."""
+    for _ in range(2):
+        reponse = client.messages.create(
+            model=MODELE, max_tokens=1000, output_config={"effort": "low"},
+            messages=[{"role": "user", "content": "Réécris cette phrase en français en 110 caractères maximum, espaces compris, "
+                       "en gardant l'information essentielle. Réponds uniquement par la phrase.\n\n" + phrase}])
+        texte = next((b.text for b in reponse.content if b.type == "text"), "").strip().strip('"« »')
+        if texte:
+            phrase = texte
+        if len(phrase) <= RESUME_MAX:
+            break
+    return phrase
+
+
 def analyser(client, action, titres):
     lignes = "\n".join(f"{i}. [{t['source']}] {t['titre']}" for i, t in enumerate(titres, 1))
     reponse = client.messages.create(
@@ -138,9 +156,12 @@ def analyser(client, action, titres):
     r = json.loads(texte)
     if not r["actualite"]:
         return None
+    resume = r["resume"].strip()
+    if len(resume) > RESUME_MAX:
+        resume = raccourcir(client, resume)
     note = max(0, min(100, int(r["note"])))
     sources = [titres[i - 1] for i in r["sources"] if 1 <= i <= len(titres)][:3] or titres[:1]
-    return {"resume": r["resume"].strip(), "points": [p.strip() for p in r["points"]][:3], "note": note,
+    return {"resume": resume, "points": [p.strip() for p in r["points"]][:3], "note": note,
             "libelle": libelle(note), "pourquoi": r["pourquoi"].strip(),
             "sources": [{k: s[k] for k in ("titre", "source", "url", "date")} for s in sources]}
 
