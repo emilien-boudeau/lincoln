@@ -127,18 +127,20 @@ RESUME_MAX = 125  # au-delà, le résumé dépasse trois lignes sur un télépho
 
 
 def raccourcir(client, phrase):
-    """Demande une version plus courte du résumé (2 essais), sans jamais le couper avec des points de suspension."""
-    for _ in range(2):
+    """Demande une version plus courte du résumé (3 essais max) et garde la plus courte, sans jamais la couper."""
+    meilleure = phrase
+    for _ in range(3):
         reponse = client.messages.create(
             model=MODELE, max_tokens=1000, output_config={"effort": "low"},
-            messages=[{"role": "user", "content": "Réécris cette phrase en français en 110 caractères maximum, espaces compris, "
-                       "en gardant l'information essentielle. Réponds uniquement par la phrase.\n\n" + phrase}])
-        texte = next((b.text for b in reponse.content if b.type == "text"), "").strip().strip('"« »')
-        if texte:
-            phrase = texte
-        if len(phrase) <= RESUME_MAX:
+            messages=[{"role": "user", "content": f"Cette phrase fait {len(meilleure)} caractères. Réécris-la en français en 100 caractères "
+                       "maximum, espaces compris : garde seulement le fait principal, supprime les détails secondaires. "
+                       "Réponds uniquement par la nouvelle phrase.\n\n" + meilleure}])
+        texte = next((b.text for b in reponse.content if b.type == "text"), "").strip().strip('"«» ')
+        if texte and len(texte) < len(meilleure):
+            meilleure = texte
+        if len(meilleure) <= RESUME_MAX:
             break
-    return phrase
+    return meilleure
 
 
 def analyser(client, action, titres):
