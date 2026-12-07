@@ -164,8 +164,6 @@ body.ob-ouvert { overflow: hidden; }
 @media (prefers-reduced-motion: reduce) { .ob, .ob-boite { animation: none; } }
 .pied .px, .pied .src { line-height: 16px; }
 .pill { border-radius: 7px; }
-.logo.img { background: #fff; border: 1px solid var(--line); overflow: hidden; padding: 0; }
-.logo.img img { width: 100%; height: 100%; object-fit: contain; display: block; }
 .dh { align-items: center; }
 /* détail : nom + cours sur la 1re ligne, évolution sur la 2e */
 .dh .nm .l1 { display: flex; align-items: baseline; gap: 10px; }

@@ -41,7 +41,6 @@
     return '<div class="jauge ' + sens(n) + '" aria-hidden="true"><i class="rempli" style="left:' + g + "%;width:" + l + '%"></i><i class="milieu"></i><i class="curseur" style="left:' + n + '%"></i></div>';
   }
   function logo(a) {
-    if (a.logo) return '<div class="logo img" aria-hidden="true"><img src="' + esc(a.logo) + '" alt="" loading="lazy"></div>';
     return '<div class="logo' + (a.code.length > 3 ? " long" : "") + '" style="--lc:' + esc(a.couleur) + '" aria-hidden="true">' + esc(a.code) + "</div>";
   }
   /* en-tête de page : logo à gauche, sous-titre et grand titre à droite */
