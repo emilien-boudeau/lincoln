@@ -15,6 +15,8 @@
   var JOURS = ["dimanche", "lundi", "mardi", "mercredi", "jeudi", "vendredi", "samedi"];
   var MOIS = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre"];
   function dateJour(iso) { var p = iso.split("-"), d = new Date(+p[0], p[1] - 1, +p[2]); return JOURS[d.getDay()] + " " + d.getDate() + " " + MOIS[d.getMonth()]; }
+  var JC = ["dim.", "lun.", "mar.", "mer.", "jeu.", "ven.", "sam."], MC = ["janv.", "févr.", "mars", "avr.", "mai", "juin", "juil.", "août", "sept.", "oct.", "nov.", "déc."];
+  function dateCourte(iso) { var p = iso.split("-"), d = new Date(+p[0], p[1] - 1, +p[2]); return JC[d.getDay()] + " " + d.getDate() + " " + MC[d.getMonth()]; }
   function cap(s) { return s.charAt(0).toUpperCase() + s.slice(1); }
   function ilya(iso) {
     var h = Math.round((Date.now() - new Date(iso).getTime()) / 3600000);
@@ -100,9 +102,8 @@
       if (!a || !e || !e.actu) return '<button class="back" data-retour>‹ Retour</button><div class="empty"><b>Nouvelle introuvable</b></div>';
       var x = e.actu, s = sens(x.note);
       return '<button class="back" data-retour>‹ Retour</button>' +
-        '<div class="row dh">' + logo(a) + '<div class="nm"><b>' + esc(a.nom) + "</b>" +
-          (e.variation != null ? '<span class="seance">' + variation(e) + (e.seance ? " sur la séance du " + dateJour(e.seance) : " sur la dernière séance") + "</span>" : '<span class="seance">' + esc(a.place) + "</span>") + "</div>" +
-          (prix(e) ? '<span class="dh-px">' + ICO_COURS + esc(prix(e)) + "</span>" : "") + "</div>" +
+        '<div class="row dh">' + logo(a) + '<div class="nm"><div class="l1"><b>' + esc(a.nom) + "</b>" + (prix(e) ? '<span class="dh-px">' + ICO_COURS + esc(prix(e)) + "</span>" : "") + "</div>" +
+          '<span class="seance">' + (e.variation != null ? variation(e) + (e.seance ? " · séance du " + dateCourte(e.seance) : " · dernière séance") : esc(a.place)) + "</span></div></div>" +
         '<div class="box big ' + s + '"><div class="k">Note de la nouvelle</div><div class="score"><b>' + noteTxt(x.note) + "</b><span>/ 100 · " + esc(x.libelle) + "</span></div>" + barre(x.note) +
         '<div class="scale"><span>0 très négatif</span><span>50 neutre</span><span>100 très positif</span></div></div>' +
         '<div class="box sec"><h3>En bref · ' + dateJour(jour) + '</h3><p style="margin-bottom:8px">' + esc(x.resume) + "</p>" + (x.points.length ? "<ul>" + x.points.map(function (p) { return "<li>" + esc(p) + "</li>"; }).join("") + "</ul>" : "") + "</div>" +
