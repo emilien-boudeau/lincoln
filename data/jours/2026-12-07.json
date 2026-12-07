@@ -1,25 +1,27 @@
 {
  "jour": "2026-12-07",
- "genere_le": "2026-12-07T20:20+00:00",
+ "genere_le": "2026-12-07T21:09+00:00",
  "fenetre": {
-  "debut": "2026-12-06T20:20+00:00",
-  "fin": "2026-12-07T20:20+00:00"
+  "debut": "2026-12-06T21:09+00:00",
+  "fin": "2026-12-07T21:09+00:00"
  },
  "actions": {
   "MC.PA": {
    "prix": 399.0,
    "devise": "EUR",
    "variation": 0.59,
+   "seance": "2026-12-07",
    "nb_titres": 15,
    "actu": {
-    "resume": "Deutsche Bank Research n'est plus positif sur LVMH, tandis que Citi affiche de timides espoirs sur le groupe.",
+    "resume": "Deutsche Bank Research n'est plus positif sur LVMH, tandis que Citi affiche de timides espoirs malgré ses craintes.",
     "points": [
-     "Deutsche Bank Research abandonne son opinion positive sur LVMH",
-     "Citi voit de timides espoirs, compensant partiellement les craintes de DB"
+     "Deutsche Bank Research ne recommande plus l'action de façon positive",
+     "Citi nuance avec des espoirs timides",
+     "Le titre reste en légère hausse à la mi-journée"
     ],
     "note": 38,
     "libelle": "Négatif",
-    "pourquoi": "Un abaissement de recommandation par une grande banque pèse sur le sentiment, mais l'opinion de Citi limite l'effet. L'impact reste modéré.",
+    "pourquoi": "Un changement de recommandation à la baisse d'un grand broker pèse sur le sentiment, mais l'opinion plus favorable de Citi limite l'effet.",
     "sources": [
      {
       "titre": "LVMH : Deutsche Bank Research n'est plus positif",
@@ -34,10 +36,10 @@
       "date": "2026-12-07T10:42+00:00"
      },
      {
-      "titre": "Avis d'analystes : changements pour LVMH, Kering, Hermès...",
+      "titre": "L'action LVMH grappille 0,3 % à la mi-journée, Hermès et Kering en repli",
       "source": "Idéal Investisseur",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWU5ZVFdyVFhQZlhjNm91QkhabUVRbFdJRnVaRzRsRFBLOE5wcko2SG9GcjBPQWhDNlhxdG1EVmJybnh0MjZ4Q2NPY3BOdzZYdFNtdGpUdHo1eksyRnEwT2p1d01UZ2ZsQXdkM2otZDk2R2pOUDh2UWplTkVZMzNhUWg3MFpGVHlKb3UyT0x4Sy00ZGpSTVppelhLQVVPUXVFNmJxV05vYkc3UQ?oc=5",
-      "date": "2026-12-07T09:54+00:00"
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdWUtazFyUDEzU1BGVlRJaGYwdTU3UTNkT0F6VmdMaDB4dC1wS0NRTll5M0l5WWMzTWRBVTZvalRXNWFLcDB1NEhkSTdncmstbDIyMmhFNUFrSDcwS0FuNUVOakZ3bU1MLW5aZnpiSkE4cThqLW5FajUxYTJtYU1XV1N3Z0ZlSW9nZlRXcFNZb3JYOWl6clk2RmlLZDl5cFZaOFdHR0pwV29BM1FvcUZrRDc4N3NnYk5QZlZQYjVVSQ?oc=5",
+      "date": "2026-12-07T13:03+00:00"
      }
     ]
    }
@@ -46,17 +48,25 @@
    "prix": 81.05,
    "devise": "EUR",
    "variation": 0.62,
+   "seance": "2026-12-07",
    "nb_titres": 15,
    "actu": {
-    "resume": "TotalEnergies suspend la vente de GPLc dans 250 stations-service en France, selon les informations publiées.",
+    "resume": "RBC juge le profil rendement-risque de TotalEnergies plus équilibré grâce à sa valorisation relative.",
     "points": [
-     "Suspension dans 250 stations en France",
-     "Impact limité à un segment de carburants"
+     "Valorisation relative jugée attractive",
+     "Risques d'exécution pris en compte",
+     "Suspension du GPLc dans 250 stations en France, effet jugé mineur"
     ],
-    "note": 42,
-    "libelle": "Plutôt négatif",
-    "pourquoi": "Décision opérationnelle qui réduit les volumes sur un petit segment de distribution, donc un effet légèrement négatif mais faible à l'échelle du groupe.",
+    "note": 58,
+    "libelle": "Plutôt positif",
+    "pourquoi": "Changement de vue d'un analyste plutôt favorable, mais sans chiffre nouveau et avec un effet limité sur le cours.",
     "sources": [
+     {
+      "titre": "La valorisation relative de TotalEnergies et les risques d’exécution pointent vers un profil rendement-risque plus équilibré, selon RBC",
+      "source": "Zonebourse Suisse",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOSjh2d2VKVVV5UEpfSzhpS0R0ekhFNkNVeXBIbjZ6cDY5NENiMVdPTW5OTTB0bXFpWnlzLUFJMzRyWkNmalZRUXZYOEVJbEhzV1huWGQ4ZnJUZkx2Yi1IdEd4bGhZdUY2a3ZSUzBiZS15MzJMcUg3N2laeGxGNVVZbEs5T2FFdTI2NHU3RVZrN2JFaEhLZndralcxZ0l2WGZ4VHlmeUJwRERIcUhTcm1ibTRlOGNrMEFwMDBvdE9KVjJkU3daX1d5NFZuXy15UHZUZFdFdWFPdmN1Zi04czN0cjNFbU01aUFRd1NLTC15VWc?oc=5",
+      "date": "2026-12-07T15:51+00:00"
+     },
      {
       "titre": "TotalEnergies suspend le GPLc dans 250 stations en France",
       "source": "INFINITY AREA",
@@ -70,16 +80,17 @@
    "prix": 195.0,
    "devise": "EUR",
    "variation": 0.38,
+   "seance": "2026-12-07",
    "nb_titres": 15,
    "actu": {
-    "resume": "Air Liquide envisage une cinquantaine de suppressions de postes près de Grenoble, les syndicats dénonçant de « mauvais choix stratégiques ».",
+    "resume": "Air Liquide envisage une cinquantaine de suppressions de postes près de Grenoble, les syndicats dénoncent de « mauvais choix stratégiques ».",
     "points": [
      "Environ 50 suppressions de postes envisagées près de Grenoble",
-     "Syndicats critiquant de « mauvais choix stratégiques »"
+     "Syndicats critiquent des « mauvais choix stratégiques »"
     ],
-    "note": 36,
+    "note": 38,
     "libelle": "Négatif",
-    "pourquoi": "Un plan de suppressions de postes peut réduire les coûts, mais il suscite une contestation sociale et son ampleur reste limitée. L'effet attendu sur le cours est négatif mais faible.",
+    "pourquoi": "Restructuration sociale qui peut signaler des difficultés ou une réorganisation, avec conflit syndical à la clé ; impact financier limité vu l'ampleur annoncée.",
     "sources": [
      {
       "titre": "Les syndicats pointent de «mauvais choix stratégiques» : Air Liquide envisage une cinquantaine de suppressions de postes près de Grenoble",
@@ -94,16 +105,18 @@
    "prix": 228.05,
    "devise": "EUR",
    "variation": -1.41,
+   "seance": "2026-12-07",
    "nb_titres": 15,
    "actu": {
-    "resume": "Bruxelles examine le rapprochement Schneider-Legrand, parmi cinq décisions de concurrence marquantes de la semaine.",
+    "resume": "Bruxelles tranche un dossier de concurrence impliquant Schneider-Legrand, parmi cinq décisions marquantes du moment.",
     "points": [
-     "Dossier de concurrence européen impliquant Schneider-Legrand",
-     "Les titres ne précisent ni l'issue ni les conditions de la décision"
+     "Décision de concurrence de Bruxelles",
+     "Dossier Schneider-Legrand concerné",
+     "Issue précise non détaillée dans le titre"
     ],
     "note": 50,
     "libelle": "Neutre",
-    "pourquoi": "Une décision de concurrence sur un rapprochement peut peser sur la stratégie de Schneider, mais les titres ne donnent pas d'issue, ce qui rend l'effet attendu neutre.",
+    "pourquoi": "Décision réglementaire qui touche directement Schneider, mais le titre ne précise ni son sens ni ses conséquences financières, donc effet probablement faible.",
     "sources": [
      {
       "titre": "Schneider-Legrand, Alstom-Siemens… ces cinq décisions marquantes de Bruxelles en matière de concurrence",
@@ -118,24 +131,19 @@
    "prix": 198.46,
    "devise": "EUR",
    "variation": -1.19,
+   "seance": "2026-12-07",
    "nb_titres": 15,
    "actu": {
-    "resume": "Airbus a livré 88 avions en novembre, portant à 709 les livraisons de janvier à novembre, mais l'objectif annuel reste exigeant.",
+    "resume": "Airbus livre 88 avions en novembre, 709 depuis janvier, mais doit accélérer fortement en décembre pour tenir son objectif annuel.",
     "points": [
      "88 livraisons en novembre",
      "709 livraisons de janvier à novembre",
-     "Objectif de 161 livraisons en décembre pour tenir la cible annuelle"
+     "Objectif annuel de 800 à atteindre en décembre, en pression"
     ],
-    "note": 55,
-    "libelle": "Plutôt positif",
-    "pourquoi": "Les livraisons de novembre sont solides et les commandes brutes (23) s'ajoutent à une commande ferme d'Air Europa, mais la pression sur l'objectif annuel tempère l'effet positif.",
+    "note": 48,
+    "libelle": "Neutre",
+    "pourquoi": "Les livraisons de novembre sont solides, mais l'objectif annuel semble difficile à atteindre, ce qui limite l'effet positif sur le cours.",
     "sources": [
-     {
-      "titre": "Airbus a livré 88 appareils en novembre, portant à 709 le nombre de livraisons de janvier à novembre",
-      "source": "Zonebourse Suisse",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQYUh2TzNCUG5qeUVQNE1wZDNrSVlwRUVmd2NHLThMbGhic2NMX0VHcFFLRUdVaTR5R1Vrb29nRDlyeXhnWTlEeU1mLWZsQ1FGWURsdTlTTHlqVzRYVGVNVnJZMkZlQ3QycVVZcmxTQV9CTHFsWDQ1am5iWHpvb1ZNWlRMX0V2bHpPWjhsTWtVUTlKajhSMjMzWlViRW1kOGx6ejFwbE95aUlXRk9HdUJDNkxNZlJWMnY5eHdLRGU3aUk3TjZiNzBZV0V6cS1CalZzdTJHWlVqQlpKc0Q3QUdaMzBpR0tuUG9vS0lTSWVLdXU?oc=5",
-      "date": "2026-12-07T17:04+00:00"
-     },
      {
       "titre": "En novembre, Airbus aligne 88 livraisons et en vise au moins 140 en décembre",
       "source": "La Tribune",
@@ -143,10 +151,16 @@
       "date": "2026-12-07T18:59+00:00"
      },
      {
-      "titre": "Air Europa lève 20 options d’Airbus A350-900, total 40",
-      "source": "AeroMorning.com",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPM05Ea2dfUDd2ZUhxZGRoeWo4TEJIbDhQbmxRdURRYWV3WGZUNTJsam03SDZxYUtfbUVUODlMeGJ1SjFjMEpGeUlDbnZRbVV6ODI0bXBMeEhLRnhvMG9La3JIV2NxOVMyTTgxcldkdnR3WWl4WFRsbnhWY1ZxM05OWDR4bW1xY254cnRrVk1sRlllM0E1QW5WdlY5RVZ3TzVZRXduMU9VRVkzYTJTZTZTYldXN3ROOWFxVGlNa2FYRXJmUG9ienBxeTFlSVVybWlHOVpNRVhGeDZFcG8?oc=5",
-      "date": "2026-12-07T19:39+00:00"
+      "titre": "Airbus a livré 88 appareils en novembre, portant à 709 le nombre de livraisons de janvier à novembre",
+      "source": "Zonebourse Suisse",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQYUh2TzNCUG5qeUVQNE1wZDNrSVlwRUVmd2NHLThMbGhic2NMX0VHcFFLRUdVaTR5R1Vrb29nRDlyeXhnWTlEeU1mLWZsQ1FGWURsdTlTTHlqVzRYVGVNVnJZMkZlQ3QycVVZcmxTQV9CTHFsWDQ1am5iWHpvb1ZNWlRMX0V2bHpPWjhsTWtVUTlKajhSMjMzWlViRW1kOGx6ejFwbE95aUlXRk9HdUJDNkxNZlJWMnY5eHdLRGU3aUk3TjZiNzBZV0V6cS1CalZzdTJHWlVqQlpKc0Q3QUdaMzBpR0tuUG9vS0lTSWVLdXU?oc=5",
+      "date": "2026-12-07T17:04+00:00"
+     },
+     {
+      "titre": "Airbus : livraisons solides en novembre mais l'objectif annuel semble hors de portée",
+      "source": "Zonebourse",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOdW41SVdpV194b1NLcGhtdFp5VlpVVmNZbVZVUVFyaEpBc2tNM2xodXVQNDFjczdfY3huV1JhTUVBdGdGNE9yRzY2WEdqSEptUHBYTXdZRkFmamhvY3cyMHhuVV8xb19NQmkzc0J1SlRvb2lXNWh3QzFYb0Z0YUxQUzNSaGZGRHd4WTFQSVdZZURWdG5FVzI3bHRYWW55UUtxcDYzQzU2dzFLRExXVUFpRGFUZVViMk1Jbm5RWFpEQVF0WDZDbUlUZy1YUHdpT0VSOHBnT2UtbTVmN2M?oc=5",
+      "date": "2026-12-07T16:59+00:00"
      }
     ]
    }
@@ -155,60 +169,48 @@
    "prix": 94.24,
    "devise": "EUR",
    "variation": 0.86,
+   "seance": "2026-12-07",
    "nb_titres": 15,
    "actu": {
-    "resume": "Renaud Dumora succédera à Marco Morelli à la tête de BNP Paribas AM, qui rejoint BlackRock.",
+    "resume": "BNP Paribas AM : Renaud Dumora va succéder à Marco Morelli à la tête de la gestion d'actifs du groupe.",
     "points": [
-     "Changement de dirigeant chez la filiale de gestion d'actifs",
-     "Marco Morelli rejoint BlackRock",
-     "Déclaration de transactions sur actions propres du 30 novembre au 4 décembre"
+     "Changement de dirigeant à la filiale BNP Paribas AM",
+     "Pas de chiffre communiqué dans les titres"
     ],
     "note": 52,
     "libelle": "Neutre",
-    "pourquoi": "Changement de dirigeant au sein d'une filiale, sans impact chiffré direct. La déclaration de rachats d'actions est une information de routine à effet faible.",
+    "pourquoi": "Changement de dirigeant d'une filiale de gestion d'actifs, sans effet chiffré annoncé ; impact attendu faible sur le cours.",
     "sources": [
      {
       "titre": "BNP Paribas AM – Renaud Dumora va succéder à Marco Morelli",
       "source": "News Asset Pro",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTHp0ZDlIMFBaR1kyN2RDUldRU3ZON1ZjT093MTB3bHhicUljMDdyZWljd0ExanZldERqNFhQdDBfZkJadE1OTFRBTnJwRFZ3bllHcnkyZkZnOWpCY1lTYXJzUlBBRTVvVDZXRUxzSHV6TkFwRHo1UWk5WXZablNXWDVpVmdFSkRQb0tscGF1SXU5ak5hNDhXTzh4bw?oc=5",
       "date": "2026-12-07T15:52+00:00"
-     },
-     {
-      "titre": "BlackRock – Marco Morelli monte bientôt à bord",
-      "source": "News Asset Pro",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOMWdjejZQc0d1NFpmalVjUU9jYVFsOTJ0eHZuSUNZdEZDZ3ljQzJNLTFMUDIxejl1bEZxWDZKUDl3dk1ENjFnTUxvM2ZGbkxEQWM1ZTdiTlRoZ3M0dHF1WjhYSWZxSUMwWmVtYlFkdzR6ZElFSm44MXJoNEl6akhFZzhTekZnZEFoOGtj?oc=5",
-      "date": "2026-12-07T17:00+00:00"
-     },
-     {
-      "titre": "BNP Paribas : Déclaration des transactions sur actions propres du 30 novembre au 4 décembre 2026",
-      "source": "Zonebourse Suisse",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOSldTRUNfWUdvSzIzYW51aXlEbnNFSTBGZ0VJU0JsY2x6aGJwZlBmNFp1eHZrSm5YTUxZVFZVcTNzNnpLZE1zczhOMFg4ZUx0N200WEpiSGVBeng5bjQ4eDNXcFlnWWxjeXYtYi1xbkJKYWZ3bko0VUJmSkhPdVVfRjMyOEVuZGZEcDdiU2FQUXphWllvRFZ4bG1ZTlhfdmJBQkNWaVRuS3VDeDVmYUo5dVJ6YVRkU3RMcTkxa1RwanJ3REVOTGNGaVpiTVVYdEpvU09QVmV2bWJ5cTJMODI0QTNIZ2ZGeFF0NGc?oc=5",
-      "date": "2026-12-07T17:00+00:00"
      }
     ]
    }
   },
   "AAPL": {
-   "prix": 348.26,
+   "prix": 349.46,
    "devise": "USD",
-   "variation": 0.69,
+   "variation": 1.04,
+   "seance": "2026-12-07",
    "nb_titres": 15,
    "actu": {
-    "resume": "Apple lance Managed Financing, qui peut restreindre les applications d'un iPhone en cas de crédit impayé.",
+    "resume": "Un iPhone peut désormais être bloqué en cas de crédit impayé via Apple Managed Financing, et HomeView accueille ChatGPT et Claude.",
     "points": [
-     "Blocage possible de l'iPhone ou de ses apps en cas d'impayé",
-     "Service lié au financement et au crédit de l'appareil",
-     "Nouveauté produit et services financiers d'Apple"
+     "Blocage des apps de l'iPhone en cas d'impayé",
+     "ChatGPT et Claude arrivent dans Apple HomeView"
     ],
-    "note": 55,
-    "libelle": "Plutôt positif",
-    "pourquoi": "Nouveau service de financement qui peut générer des revenus et renforcer l'écosystème, mais l'impact financier reste limité et non chiffré.",
+    "note": 52,
+    "libelle": "Neutre",
+    "pourquoi": "Nouveautés de services et de produits sans effet chiffré connu sur les résultats ; l'impact sur le cours reste faible.",
     "sources": [
      {
-      "titre": "Apple lance Managed Financing, qui restreint l'iPhone en cas d'impayé",
-      "source": "Consomac",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcWg1cjhHdUFSWXQtX3BSN3VqOWkwT3BJWURWa3lsTzJBenNHSzlUM3VKNW9vTkFYV2xmd3hWS2RuWnBpX1hsZVJaWXJlTGgwdmFxWmtmVmhic3JkZVNqN1o4Z1Q2aFAwMDhGZFZPR3A5X2ZXVFJvOWdrQ1FDWnY2RllHbUpKdzZQMGZycHExTUxMRER1T19NZ1dENzBsR0VhaEwtbG1DVQ?oc=5",
-      "date": "2026-12-07T18:11+00:00"
+      "titre": "Apple permet désormais de bloquer un iPhone en cas de crédit impayé",
+      "source": "iPhoneSoft",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE00SmlHOHZwbzE2X0w3Qy1sMmxhWWw0SjRsNWFzcFdZekxJMmt3NEU1WEJmVEZQOVpFTVZIb0lnMHkwR1hadTkyU1RYb0pza2VGWDVuc1dLOU1GYzVlYkVxbjRSd2pkcVprVkNKMnA3MC11amEzNVp6YkRjUQ?oc=5",
+      "date": "2026-12-07T19:55+00:00"
      },
      {
       "titre": "Apple Managed Financing bloque les apps de l'iPhone après un impayé",
@@ -217,34 +219,41 @@
       "date": "2026-12-07T19:29+00:00"
      },
      {
-      "titre": "Apple permet désormais de bloquer un iPhone en cas de crédit impayé",
+      "titre": "ChatGPT, Claude et les autres IA arrivent sur Apple HomeView",
       "source": "iPhoneSoft",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE00SmlHOHZwbzE2X0w3Qy1sMmxhWWw0SjRsNWFzcFdZekxJMmt3NEU1WEJmVEZQOVpFTVZIb0lnMHkwR1hadTkyU1RYb0pza2VGWDVuc1dLOU1GYzVlYkVxbjRSd2pkcVprVkNKMnA3MC11amEzNVp6YkRjUQ?oc=5",
-      "date": "2026-12-07T19:55+00:00"
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9ZMUxSaW5xTnhLdy1fRER1NlNPRTVXSzNKem9lelZpQUVrXzh1N19WdXluR2c0R0dtYnc1WGlrSmluV1FlcjlXV2lnSlZDYU16YWJfSVNFM0s0a3k1OEZzNEJ1UkVHaFRFXzB4b1hidmJjV1k?oc=5",
+      "date": "2026-12-07T19:27+00:00"
      }
     ]
    }
   },
   "NVDA": {
-   "prix": 130.22,
+   "prix": 130.87,
    "devise": "USD",
-   "variation": -6.18,
+   "variation": -5.72,
+   "seance": "2026-12-07",
    "nb_titres": 15,
    "actu": {
-    "resume": "Washington veut resserrer les contrôles à l'exportation de puces, un sujet qui touche directement Nvidia, dont le PDG n'est pas visé par une enquête.",
+    "resume": "Nvidia, OpenAI et Microsoft forment un consortium pour connecter les agents d'IA ; Washington prépare un durcissement des exports de puces.",
     "points": [
-     "Le vice-président Vance indique que Jensen Huang n'est pas sous enquête",
-     "Washington prépare un durcissement des contrôles sur les exportations de puces",
-     "Nvidia recherche son premier directeur de la conformité"
+     "Consortium Nvidia-OpenAI-Microsoft pour relier les agents IA",
+     "Washington veut resserrer les contrôles à l'export de puces",
+     "Le PDG Huang n'est pas visé par une enquête selon Vance"
     ],
-    "note": 38,
-    "libelle": "Négatif",
-    "pourquoi": "Un durcissement des exportations de puces pèse sur les ventes de Nvidia en Chine, mais l'absence d'enquête contre le PDG limite le risque; l'effet reste net mais pas majeur.",
+    "note": 55,
+    "libelle": "Plutôt positif",
+    "pourquoi": "Le partenariat IA est positif pour l'écosystème, mais le durcissement américain des exports de puces, notamment vers la Chine, pèse sur les revenus potentiels de Nvidia.",
     "sources": [
      {
+      "titre": "Nvidia, OpenAI et Microsoft forment un consortium pour connecter les agents d'IA.",
+      "source": "Quartz en Français",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9OOFRMWkI1OVVWTmFoMGFjTGs2OWtmai14ZHNWQXkwX0hmNVFTeU16VDNscUI1TWxpRm04WWh4NWpzaGlUZ0JTMDY4MHNWSUpOWkpIZW5IZV9SbGQyaTVfdFljUlZfa0hmQktydldrU0tSVm1qNVhYSQ?oc=5",
+      "date": "2026-12-07T20:54+00:00"
+     },
+     {
       "titre": "Nvidia : Washington s'apprête à resserrer l'étau sur les exportations de puces",
-      "source": "Zonebourse Suisse",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbmw2ZHBlck1YLXhGQ3BoRXdXcDlDSUN2R0RvN0RTT0tIM05qOWFUal9za1pSWU5fRy13R0JWQ0pKY0U1WFB4d1dqdUhvTUJ5U0FGTTdWU01WX3U5eERQMnU2eW5WUlBMS1gwM2Zqb3E0eDFyU1NWY0tqWHI0R2YxWHZGdERxeUxiUXhnQkZpRFdPZFJYeUlRTXVrVGdNQTM4Rkx6TlplN0dOaXFWYi0xZXMyOWFMU3hjU0FzM0lBYkVCb1ZYZ2FuUWgwcTJhV3RpQWc?oc=5",
+      "source": "Zonebourse",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPVzVpVzRYU2FZTHZCNTgxTWpFMGZSTmUyaXZzWUluZmN2NVpZWDQ5TUQtRFpwWFRfZmgyLXV5WXRJOHJyM0pmNXpKNzRwd3haaWJ2RXI2YUZMZDZJRm51QTRKMVgwbXluSWxxampTV2M3UWZ1aUZiVWJXV0ZYeC11STJsV2QtQWdtS3JhdEo4OVozcklNNVZtN1NJc3RCZExYT1JZT25GVmZyaThUajdPZmxfOTZzRXpwbk9CMnl2anpxSUFvOUlWb0FUWndTdTYtZm1r?oc=5",
       "date": "2026-12-07T19:59+00:00"
      },
      {
@@ -252,12 +261,6 @@
       "source": "Anadolu Ajansı",
       "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNQWVieERKdmotcTBrTGR2WllBLUZoOVFZWFV5MDF2SHFLbElDRkhrZjRPY0N1YlgzdXF1bGFKSTRrM3FGSWF6Z0hEbkxQUF83c000VWtZdTg2alhndEdaeTBOZ3ZOaU5SRDdZZHdzb1NlX1dwNVlDTHZzY0tNc2hHcVhDYkRZQkp6WG9Ja0s2UkhOdVVTbmhDOTRMdnNzOW9tVHoxV0oySHEzUXZqVkhSWUI3eTVXaVQzUHVhSWUtSnJJSGVhMWJJNTBmNnJRT0VCSFRFUW84eHM5MjlSeFhDOXVBRk44U1FzMFZTRzdSX0tXMVl5THpKVkVxc3JpWGs?oc=5",
       "date": "2026-12-07T20:06+00:00"
-     },
-     {
-      "titre": "Nvidia se met en quête de son premier directeur de la conformité",
-      "source": "L'Echo",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPclJVdWxvNF9QSHJjSW5qaXlVV2RnR3Zhc0JRaTRpZ1JtSUlweDdaTloxUGdXUW1KcmdHSnQ4V3FDZTVobndmTVRSdUFaV3ptb0FkYlNlbUotcGlUZkdxdzFpQnZ2Tk5ISWtlb21oYkVXZTdZTmE2bXZnZTJpSmpET21HNUZUdlpQNnROMGtLb0dlRTZheU80WG42LVVCZi1VWGFnZEM3VXBtWWhXZ21BTXhtWEU5VkgzTVBaUWUxa3hlUQ?oc=5",
-      "date": "2026-12-07T18:54+00:00"
      }
     ]
    }
