@@ -1,5 +1,5 @@
 /* Service worker minimal : réseau d'abord, cache en secours (pour l'icône sur l'écran d'accueil et le hors-ligne). */
-var CACHE = "lincoln-v2";
+var CACHE = "lincoln-v3";
 self.addEventListener("install", function (e) { self.skipWaiting(); });
 self.addEventListener("activate", function (e) { e.waitUntil(self.clients.claim()); });
 self.addEventListener("fetch", function (e) {

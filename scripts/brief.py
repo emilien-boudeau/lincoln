@@ -78,8 +78,13 @@ def cours(action):
     prix = res["meta"].get("regularMarketPrice") or clotures[-1]
     precedent = clotures[-2] if len(clotures) >= 2 else res["meta"].get("chartPreviousClose")
     variation = (prix / precedent - 1) * 100 if precedent else None
+    # date de la séance du cours, dans le fuseau de la place de cotation
+    seance = None
+    if res["meta"].get("regularMarketTime"):
+        fuseau = ZoneInfo(res["meta"].get("exchangeTimezoneName") or "Europe/Paris")
+        seance = datetime.fromtimestamp(res["meta"]["regularMarketTime"], fuseau).date().isoformat()
     return {"prix": round(prix, 2), "devise": res["meta"].get("currency", ""),
-            "variation": round(variation, 2) if variation is not None else None}
+            "variation": round(variation, 2) if variation is not None else None, "seance": seance}
 
 
 SYSTEME = """Tu es l'analyste de Lincoln, une appli qui donne chaque matin une actualité boursière ultra-synthétique.
@@ -91,7 +96,8 @@ On te donne les titres de presse des dernières 24 heures qui mentionnent une en
    Ne comptent PAS : les simples commentaires de cours (« le titre recule de 1 % »), les points de marché généraux, les palmarès,
    les articles sans lien réel avec l'entreprise, les publicités. S'il n'y a que ça, réponds actualite = false.
 2. Si actualite = true :
-   - resume : UNE phrase en français, 140 caractères maximum, factuelle, sans le nom de l'entreprise au début.
+   - resume : UNE phrase en français, factuelle et complète, de 110 caractères maximum (espaces compris) :
+     elle doit tenir en entier sur trois lignes de téléphone. Va à l'essentiel, sans le nom de l'entreprise au début.
    - points : 1 à 3 points clés très courts (chiffres si disponibles).
    - note : entier de 0 à 100 qui dit à quel point la nouvelle est bonne pour le cours de l'action.
      50 = neutre ; plus on s'approche de 100, plus elle est positive ; plus on s'approche de 0, plus elle est négative.

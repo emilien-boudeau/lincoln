@@ -77,13 +77,14 @@
   }
 
   /* carte compacte : en-tête (pastille, nom, note), résumé sur 2 lignes, puis cours et source */
+  var ICO_COURS = '<svg class="ico-cours" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 12.5l3.5-4 3 2.5L14 4.5"/><path d="M10.5 4.5H14V8"/></svg>';
   function carte(a, e, jour) {
     var x = e.actu, s = sens(x.note), p = prix(e);
     return '<a class="box card" href="#actu/' + encodeURIComponent(a.id) + "/" + jour + '">' +
       '<div class="row">' + logo(a) + '<div class="nm"><b>' + esc(a.nom) + "</b></div>" +
       '<span class="note ' + s + '" title="' + esc(x.libelle) + '"><b>' + noteTxt(x.note) + "</b>/100</span></div>" +
       '<div class="txt">' + esc(x.resume) + "</div>" +
-      '<div class="pied">' + (p ? '<span class="px">' + esc(p) + "</span>" : "") + variation(e) + '<span class="src">' + sourcesCourt(x) + "</span></div></a>";
+      '<div class="pied">' + (p ? '<span class="px">' + ICO_COURS + esc(p) + "</span>" : "") + '<span class="src">' + sourcesCourt(x) + "</span></div></a>";
   }
 
   function vDetail(id, jour) {
@@ -93,7 +94,7 @@
       if (!a || !e || !e.actu) return '<button class="back" data-retour>‹ Retour</button><div class="empty"><b>Nouvelle introuvable</b></div>';
       var x = e.actu, s = sens(x.note);
       return '<button class="back" data-retour>‹ Retour</button>' +
-        '<div class="row dh">' + logo(a) + '<div class="nm"><b>' + esc(a.nom) + "</b><span>" + esc(prix(e) || a.place) + (e.variation != null ? " · " + variation(e) + " sur la séance" : "") + "</span></div></div>" +
+        '<div class="row dh">' + logo(a) + '<div class="nm"><b>' + esc(a.nom) + "</b><span>" + esc(prix(e) || a.place) + "</span>" + (e.variation != null ? '<span class="seance">' + variation(e) + (e.seance ? " sur la séance du " + dateJour(e.seance) : " sur la dernière séance") + "</span>" : "") + "</div></div>" +
         '<div class="box big ' + s + '"><div class="k">Note de la nouvelle</div><div class="score"><b>' + noteTxt(x.note) + "</b><span>/ 100 · " + esc(x.libelle) + "</span></div>" + barre(x.note) +
         '<div class="scale"><span>0 très négatif</span><span>50 neutre</span><span>100 très positif</span></div></div>' +
         '<div class="box sec"><h3>En bref · ' + dateJour(jour) + '</h3><p style="margin-bottom:8px">' + esc(x.resume) + "</p>" + (x.points.length ? "<ul>" + x.points.map(function (p) { return "<li>" + esc(p) + "</li>"; }).join("") + "</ul>" : "") + "</div>" +
@@ -149,6 +150,46 @@
       '<div class="box grp">' + (autres.length ? autres.map(function (a) { return ligne(a, false); }).join("") : '<div class="vide-grp">' + (q ? "Aucune entreprise ne correspond." : "Tu suis déjà toute la bibliothèque.") + "</div>") + "</div>";
   }
 
+
+  /* ---------- onboarding : première visite sur cet appareil ---------- */
+  var CLE_BIENVENUE = "lincoln.bienvenue";
+  var ETAPES = [
+    { visuel: '<img class="ob-logo" src="icon.svg" alt="" width="96" height="96">',
+      titre: "Bienvenue sur Lincoln",
+      texte: "Chaque matin, l'essentiel de l'actualité de tes actions, résumé en une phrase. 30 secondes, pas plus." },
+    { visuel: '<div class="ob-note"><span class="ob-n">72</span><span class="ob-sur">/100</span><div class="jauge pos"><i class="rempli" style="left:50%;width:22%"></i><i class="milieu"></i><i class="curseur" style="left:72%"></i></div><div class="scale"><span>0</span><span>50</span><span>100</span></div></div>',
+      titre: "Une note sur 100",
+      texte: "Chaque nouvelle reçoit une note : 50 veut dire neutre, plus on s'approche de 100, meilleure elle est pour le cours, plus on s'approche de 0, plus elle est mauvaise." },
+    { visuel: '<div class="ob-ec">☕</div>',
+      titre: "Pas de nouvelle, pas de bruit",
+      texte: "Si rien ne se passe sur tes actions, rien ne s'affiche. Ta liste reste sur cet appareil : pas de compte, pas d'e-mail." }
+  ];
+  function bienvenue() {
+    try { if (localStorage.getItem(CLE_BIENVENUE) || mes.length) return; } catch (e) { return; }
+    var i = 0, ov = document.createElement("div");
+    ov.className = "ob"; ov.setAttribute("role", "dialog"); ov.setAttribute("aria-modal", "true"); ov.setAttribute("aria-label", "Bienvenue sur Lincoln");
+    function fin(versActions) {
+      try { localStorage.setItem(CLE_BIENVENUE, "1"); } catch (e) {}
+      ov.remove(); document.body.classList.remove("ob-ouvert");
+      if (versActions) location.hash = "#actions";
+    }
+    function afficher() {
+      var et = ETAPES[i], dernier = i === ETAPES.length - 1;
+      ov.innerHTML = '<div class="ob-boite">' +
+        (dernier ? "" : '<button class="ob-passer" data-ob="passer">Passer</button>') +
+        '<div class="ob-visuel">' + et.visuel + "</div><h2>" + et.titre + "</h2><p>" + et.texte + "</p>" +
+        '<div class="ob-points">' + ETAPES.map(function (_, k) { return '<i class="' + (k === i ? "on" : "") + '"></i>'; }).join("") + "</div>" +
+        '<button class="btn ob-suivant" data-ob="' + (dernier ? "fin" : "suivant") + '">' + (dernier ? "Choisir mes actions" : "Suivant") + "</button></div>";
+    }
+    ov.addEventListener("click", function (ev) {
+      var b = ev.target.closest("[data-ob]"); if (!b) return;
+      if (b.dataset.ob === "suivant") { i++; afficher(); }
+      else fin(true);
+    });
+    afficher();
+    document.body.appendChild(ov); document.body.classList.add("ob-ouvert");
+  }
+
   /* ---------- routage ---------- */
   var precedent = "#aujourdhui";
   function rendre() {
@@ -184,6 +225,7 @@
     catalogue.forEach(function (a) { parId[a.id] = a; });
     mes = mes.filter(function (id) { return parId[id]; });
     rendre();
+    bienvenue();
   }).catch(function () { vue.innerHTML = '<div class="empty"><div class="ec">⚠️</div><b>Connexion impossible</b><span>Vérifie ta connexion et recharge la page.</span></div>'; });
 
   if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(function () {});
