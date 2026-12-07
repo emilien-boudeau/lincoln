@@ -76,13 +76,14 @@
     });
   }
 
+  /* carte compacte : en-tête (pastille, nom, note), résumé sur 2 lignes, puis cours et source */
   function carte(a, e, jour) {
-    var x = e.actu, s = sens(x.note);
+    var x = e.actu, s = sens(x.note), p = prix(e);
     return '<a class="box card" href="#actu/' + encodeURIComponent(a.id) + "/" + jour + '">' +
-      '<div class="row">' + logo(a) + '<div class="nm"><b>' + esc(a.nom) + "</b><span>" + infos(a, e) + "</span></div>" + variation(e) + "</div>" +
+      '<div class="row">' + logo(a) + '<div class="nm"><b>' + esc(a.nom) + "</b></div>" +
+      '<span class="note ' + s + '" title="' + esc(x.libelle) + '"><b>' + noteTxt(x.note) + "</b>/100</span></div>" +
       '<div class="txt">' + esc(x.resume) + "</div>" +
-      '<div class="sc">' + barre(x.note) + '<span class="lab ' + s + '">' + noteTxt(x.note) + " · " + esc(x.libelle) + "</span></div>" +
-      '<div class="src">' + sourcesCourt(x) + "</div></a>";
+      '<div class="pied">' + (p ? '<span class="px">' + esc(p) + "</span>" : "") + variation(e) + '<span class="src">' + sourcesCourt(x) + "</span></div></a>";
   }
 
   function vDetail(id, jour) {

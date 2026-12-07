@@ -118,3 +118,18 @@ button { font: inherit; color: inherit; }
 .tabbar a[aria-current="page"] { background: var(--ink); color: #fff; box-shadow: 0 2px 8px -3px rgba(0,0,0,.25); }
 @media (max-width: 360px) { .tabbar a { padding: 8px 11px; } }
 .charge { padding: 30vh 0 0; text-align: center; color: var(--muted); font-size: 14px; }
+
+/* cartes compactes de la liste du jour */
+.list { gap: 8px; }
+.card { padding: 11px 14px 10px; }
+.card .row { gap: 9px; }
+.card .logo { width: 28px; height: 28px; border-radius: 8px; font-size: 10px; }
+.card .logo.long { font-size: 8px; }
+.card .nm b { font-size: 14.5px; }
+.note { flex: none; display: inline-flex; align-items: baseline; gap: 1px; padding: 3px 9px; border-radius: 99px; font-size: 11px; font-weight: 700; background: var(--track); color: var(--muted); }
+.note b { font-family: var(--fd); font-size: 14px; font-weight: 800; }
+.note.pos { background: var(--pos-soft); color: var(--pos); } .note.neg { background: var(--neg-soft); color: var(--neg); }
+.card .txt { margin: 6px 0 6px; font-size: 14px; line-height: 1.4; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.pied { display: flex; align-items: baseline; gap: 8px; font-size: 12px; color: var(--muted); white-space: nowrap; }
+.pied .chg { font-size: 12px; }
+.pied .src { margin: 0 0 0 auto; overflow: hidden; text-overflow: ellipsis; font-size: 11.5px; }
