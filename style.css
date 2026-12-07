@@ -8,9 +8,10 @@
 * { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; }
 body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--fb); font-size: 16px; line-height: 1.5; -webkit-font-smoothing: antialiased; min-height: 100vh; }
-html { background: #f3f4f6; }
+/* fond général = bleu clair du haut de page : c'est la couleur que l'iPhone utilise derrière l'heure et la batterie */
+html { background: #dfe8ff; }
 /* dégradé dans le fond de page (pas d'élément fixe : rien ne reste collé en haut sur iPhone) */
-body { background: linear-gradient(180deg, #dfe8ff 0, #f3f4f6 320px) no-repeat, #f3f4f6; }
+body { min-height: 100vh; min-height: 100dvh; background: linear-gradient(180deg, #dfe8ff 0, #f3f4f6 320px) no-repeat, #f3f4f6; }
 a { color: inherit; text-decoration: none; }
 button { font: inherit; color: inherit; }
 .ico { width: 21px; height: 21px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
