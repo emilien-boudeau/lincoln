@@ -1,0 +1,24 @@
+{
+ "secteur": "Aéronautique et défense",
+ "resume": "Airbus conçoit, fabrique et vend des avions commerciaux, des hélicoptères et des équipements spatiaux et de défense.",
+ "activite": "Airbus est l'un des deux grands constructeurs mondiaux d'avions de ligne, aux côtés de Boeing, avec une part de marché dominante sur les avions monocouloirs. Le groupe opère aussi dans les hélicoptères, avec Airbus Helicopters, et dans l'espace et la défense, notamment via des satellites, des lanceurs et des avions militaires. Ses clients sont principalement des compagnies aériennes, des loueurs d'avions, des gouvernements et des armées.",
+ "offre": [
+  "Avions commerciaux monocouloirs (famille A320neo, A220)",
+  "Avions long-courriers (A350, A330)",
+  "Hélicoptères civils et militaires",
+  "Satellites et services spatiaux",
+  "Avions de combat et de transport militaire (A400M, Eurofighter)"
+ ],
+ "valeur": "Airbus gagne de l'argent en vendant des avions dont les commandes s'étalent sur plusieurs années, ce qui donne une bonne visibilité sur son activité. Une part importante de ses revenus provient ensuite de la maintenance, des pièces de rechange et des services, souvent plus rentables que la vente elle-même.",
+ "opportunites": [
+  "La reprise du trafic aérien mondial et la croissance des classes moyennes soutiennent la demande d'avions neufs.",
+  "Les compagnies cherchent à renouveler leurs flottes avec des appareils moins gourmands en carburant.",
+  "L'augmentation des budgets de défense en Europe peut profiter à ses activités militaires et spatiales."
+ ],
+ "menaces": [
+  "Les perturbations de la chaîne d'approvisionnement, notamment en moteurs et composants, retardent les livraisons.",
+  "La concurrence de Boeing et de constructeurs émergents peut peser sur les prix et les parts de marché.",
+  "Les tensions géopolitiques et les réglementations environnementales peuvent affecter les ventes et les coûts."
+ ],
+ "genere_le": "2026-12-08"
+}

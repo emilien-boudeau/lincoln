@@ -1,0 +1,24 @@
+{
+ "secteur": "BTP et concessions",
+ "resume": "Vinci est un groupe mondial de construction et de concessions qui conçoit, construit et exploite des infrastructures et des bâtiments.",
+ "activite": "Vinci intervient dans la construction (routes, ponts, tunnels, bâtiments, ouvrages d'art), dans les concessions, qui consistent à exploiter pendant plusieurs décennies des autoroutes, aéroports et stades, et dans l'énergie, avec la construction de réseaux et d'installations électriques. Le groupe, basé en France, est présent dans de nombreux pays et compte parmi les grands acteurs mondiaux du BTP. Il se distingue de ses concurrents par son modèle qui combine travaux de construction et gestion d'infrastructures sur le long terme.",
+ "offre": [
+  "Construction de routes, autoroutes et ponts",
+  "Bâtiments résidentiels, tertiaires et industriels",
+  "Exploitation d'autoroutes et d'aéroports en concession",
+  "Travaux d'énergie et de réseaux électriques",
+  "Services de maintenance et de rénovation d'infrastructures"
+ ],
+ "valeur": "Vinci gagne de l'argent en réalisant des chantiers pour des clients publics et privés, et en percevant des péages ou des revenus d'exploitation sur ses concessions pendant de longues durées. Ses atouts sont la diversification de ses activités, un carnet de commandes important et une présence internationale qui limite la dépendance à un seul marché.",
+ "opportunites": [
+  "Les besoins en rénovation énergétique des bâtiments et en infrastructures de transport",
+  "Les programmes publics d'investissement dans les transports et les réseaux",
+  "Le développement des énergies et des réseaux électriques liés à la transition écologique"
+ ],
+ "menaces": [
+  "Les hausses des coûts des matériaux et de l'énergie, qui peuvent peser sur les marges des chantiers",
+  "Les retards ou dépassements de coûts sur de grands projets",
+  "Une baisse de l'activité du secteur de la construction en cas de ralentissement économique ou de hausse des taux d'intérêt"
+ ],
+ "genere_le": "2026-12-08"
+}

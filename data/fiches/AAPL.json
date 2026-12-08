@@ -1,0 +1,24 @@
+{
+ "secteur": "Technologie grand public",
+ "resume": "Apple conçoit et vend des appareils électroniques grand public (iPhone, Mac, iPad, montres et écouteurs) ainsi que des services numériques accompagnant ces produits.",
+ "activite": "Apple conçoit ses produits matériels et logiciels en interne, mais confie leur fabrication à des sous-traitants, principalement en Asie. Le groupe est présent sur presque tous les marchés mondiaux, avec une forte base de clients aux États-Unis, en Europe et en Chine. Il occupe une place de leader premium dans les smartphones et les ordinateurs personnels, et son écosystème fermé fidélise fortement ses utilisateurs.",
+ "offre": [
+  "iPhone, son produit phare et principale source de revenus",
+  "Mac et iPad pour les ordinateurs et tablettes",
+  "Montre Apple Watch et écouteurs AirPods",
+  "Services numériques : App Store, Apple Music, iCloud, Apple TV+",
+  "Système d'exploitation iOS, macOS et leurs logiciels associés"
+ ],
+ "valeur": "Apple gagne de l'argent principalement en vendant du matériel premium à des prix élevés, avec des marges solides. Son écosystème, qui relie appareils, logiciels et services, incite les clients à rester fidèles et à acheter d'autres produits, tandis que les services récurrents génèrent des revenus réguliers.",
+ "opportunites": [
+  "Développer les services récurrents comme l'abonnement, le paiement mobile et le stockage en ligne",
+  "Renouveler la gamme avec de nouvelles catégories de produits, comme les lunettes connectées ou les casques de réalité mixte",
+  "Intégrer l'intelligence artificielle dans ses appareils pour stimuler les ventes et la fidélité"
+ ],
+ "menaces": [
+  "Forte dépendance à l'iPhone, qui représente une part majeure de ses revenus",
+  "Dépendance à une chaîne d'approvisionnement concentrée en Asie et tensions géopolitiques",
+  "Pression réglementaire sur son App Store et sur les commissions prélevées auprès des développeurs"
+ ],
+ "genere_le": "2026-12-08"
+}

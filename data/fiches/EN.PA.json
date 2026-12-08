@@ -1,0 +1,24 @@
+{
+ "secteur": "BTP et télécommunications",
+ "resume": "Bouygues est un groupe français diversifié qui construit des bâtiments, des infrastructures et des routes, et qui exploite aussi un opérateur de téléphonie mobile et internet.",
+ "activite": "Le groupe est organisé autour de plusieurs métiers : Bouygues Construction, Bouygues Immobilier, Colas (routes et travaux publics) et Bouygues Telecom, son opérateur de télécommunications. Ses marchés sont principalement la France et l'Europe, avec aussi une présence internationale dans la construction. Dans le BTP, il fait partie des grands acteurs européens, et dans la téléphonie il est l'un des trois opérateurs mobiles majeurs en France.",
+ "offre": [
+  "Construction de bâtiments publics et privés, hôpitaux, logements et bureaux",
+  "Travaux routiers, enrobés et infrastructures via Colas",
+  "Promotion immobilière et programmes de logements",
+  "Services de téléphonie mobile, fixe et internet grand public et entreprises",
+  "Marques phares : Bouygues Telecom, Colas"
+ ],
+ "valeur": "Bouygues gagne de l'argent en réalisant des chantiers et des projets pour des clients publics et privés, facturés selon l'avancement, et en vendant des abonnements et services de télécommunications récurrents. Ses atouts sont la taille du groupe, son expertise technique dans la construction et la solidité de ses activités de télécoms, qui apportent des revenus plus réguliers que le BTP.",
+ "opportunites": [
+  "Développement des infrastructures de transport et de la transition énergétique qui nourrissent la demande de travaux",
+  "Déploiement de la fibre et de la 5G qui peut soutenir l'activité télécoms",
+  "Rénovation énergétique des bâtiments et besoin croissant de logements"
+ ],
+ "menaces": [
+  "Dépendance à la commande publique et aux cycles de l'immobilier, sensibles aux taux d'intérêt",
+  "Forte concurrence dans la téléphonie mobile et pression sur les prix des abonnements",
+  "Risques sur les grands chantiers, comme les dépassements de coûts ou les retards"
+ ],
+ "genere_le": "2026-12-08"
+}

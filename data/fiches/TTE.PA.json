@@ -1,0 +1,24 @@
+{
+ "secteur": "Énergie (pétrole, gaz et énergies bas carbone)",
+ "resume": "TotalEnergies est un groupe énergétique intégré qui explore et produit du pétrole et du gaz, les transporte, les raffine et les commercialise, tout en développant l'électricité renouvelable.",
+ "activite": "TotalEnergies opère sur toute la chaîne de valeur des hydrocarbures, de l'exploration-production jusqu'à la vente de carburants et de gaz aux particuliers et aux entreprises. Le groupe est présent dans plus de 100 pays et fait partie des grands acteurs mondiaux du GNL (gaz naturel liquéfié). Il s'est aussi engagé dans l'électricité solaire, éolienne et le stockage, pour accompagner la transition énergétique et diversifier ses revenus au-delà du pétrole.",
+ "offre": [
+  "Pétrole brut et gaz naturel issus de ses gisements",
+  "Gaz naturel liquéfié (GNL) vendu sur les marchés mondiaux",
+  "Carburants et lubrifiants vendus dans son réseau de stations-service",
+  "Électricité produite à partir de solaire et d'éolien",
+  "Offres d'énergie et de recharge pour particuliers et entreprises"
+ ],
+ "valeur": "TotalEnergies gagne principalement de l'argent en vendant du pétrole, du gaz et de l'électricité, et en raffinant et distribuant des produits pétroliers à des particuliers, des industriels et des États. Ses atouts sont une production intégrée de bout en bout, un portefeuille d'actifs gaziers important et une diversification progressive vers les énergies renouvelables.",
+ "opportunites": [
+  "Demande de gaz et de GNL comme énergie de transition dans de nombreux pays",
+  "Croissance des énergies renouvelables et du stockage d'électricité",
+  "Développement de la recharge pour véhicules électriques dans son réseau"
+ ],
+ "menaces": [
+  "Baisse des prix du pétrole et du gaz qui pèse sur ses revenus",
+  "Renforcement des règles climatiques et de la taxation du carbone",
+  "Concurrence intense dans les renouvelables et risques liés aux projets dans certains pays"
+ ],
+ "genere_le": "2026-12-08"
+}

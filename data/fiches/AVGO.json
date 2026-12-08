@@ -1,0 +1,24 @@
+{
+ "secteur": "Semi-conducteurs et logiciels d'infrastructure",
+ "resume": "Broadcom conçoit des puces électroniques et des logiciels qui font fonctionner les réseaux, les centres de données et les équipements connectés.",
+ "activite": "Broadcom opère dans deux grands pôles : les semi-conducteurs, qui regroupent des puces pour le réseau, le stockage, les télécoms et l'intelligence artificielle, et le logiciel d'infrastructure, issu notamment du rachat de VMware, utilisé par les entreprises pour virtualiser et gérer leurs serveurs et leurs applications. Le groupe vend surtout à de grands clients industriels et technologiques, avec un modèle centré sur des acquisitions de sociétés établies. Il occupe une place majeure dans les composants réseau et les puces spécialisées pour les centres de données.",
+ "offre": [
+  "Puces réseau et connectivité pour centres de données",
+  "Processeurs et accélérateurs sur mesure pour l'intelligence artificielle",
+  "Puces pour smartphones, télévisions et équipements grand public",
+  "Logiciels de virtualisation et de cloud privé (VMware)",
+  "Solutions de sécurité et de gestion d'infrastructure informatique"
+ ],
+ "valeur": "Broadcom gagne de l'argent en vendant des composants indispensables à ses clients, souvent sous contrat pluriannuel, et des licences logicielles récurrentes. Son modèle repose sur l'acquisition de groupes technologiques matures, qu'il intègre et dont il optimise les marges.",
+ "opportunites": [
+  "La demande croissante de puces pour l'intelligence artificielle et les centres de données",
+  "La migration des entreprises vers le cloud hybride et la virtualisation",
+  "Des revenus logiciels récurrents qui stabilisent l'activité sur la durée"
+ ],
+ "menaces": [
+  "Une forte dépendance à quelques grands clients, dont les commandes peuvent fluctuer",
+  "Une dette élevée liée aux acquisitions, qui pèse sur la flexibilité financière",
+  "Une concurrence intense et des cycles de demande parfois brutaux dans les semi-conducteurs"
+ ],
+ "genere_le": "2026-12-08"
+}

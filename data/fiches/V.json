@@ -1,0 +1,24 @@
+{
+ "secteur": "Services de paiement",
+ "resume": "Visa est un réseau mondial de paiement électronique qui relie banques, commerçants et consommateurs pour régler des achats par carte, sans être elle-même la banque du titulaire de la carte.",
+ "activite": "Visa ne prête pas d'argent et ne détient pas les comptes de ses clients : elle exploite l'infrastructure technique et les règles qui permettent à une carte émise par une banque d'être acceptée chez un commerçant partout dans le monde. Elle travaille avec des milliers d'institutions financières, des commerçants et des fintech. Dans son secteur, elle est l'un des deux grands réseaux mondiaux de cartes, aux côtés de Mastercard, et se positionne aussi sur les paiements numériques, les transferts d'argent et les flux de paiement entre entreprises.",
+ "offre": [
+  "Cartes de crédit et de débit Visa, émises par des banques partenaires",
+  "Réseau de traitement et d'autorisation des paiements (VisaNet)",
+  "Solutions de paiement mobile et en ligne (portefeuilles numériques, paiement sans contact)",
+  "Services de transfert d'argent transfrontaliers",
+  "Outils de prévention de la fraude et d'analyse de données pour les banques"
+ ],
+ "valeur": "Visa gagne de l'argent principalement grâce à de petites commissions prélevées sur chaque transaction traitée par son réseau, une fois les commissions bancaires réglées entre émetteurs et acquéreurs. Son modèle repose sur le volume : plus les paiements passent par Visa, plus elle en tire des revenus, ce qui lui donne un fort effet de réseau, puisque commerçants et banques veulent être là où se trouvent les porteurs de cartes.",
+ "opportunites": [
+  "Croissance des paiements sans espèces dans les pays où la carte est encore peu utilisée",
+  "Développement des paiements numériques et des services à valeur ajoutée pour les banques et les commerçants",
+  "Expansion des transferts d'argent transfrontaliers et des paiements entre entreprises"
+ ],
+ "menaces": [
+  "Concurrence des nouveaux acteurs de paiement instantané et des portefeuilles numériques",
+  "Pression réglementaire pouvant limiter le niveau des commissions prélevées",
+  "Risque de fraude et de cyberattaques pesant sur la confiance dans le réseau"
+ ],
+ "genere_le": "2026-12-08"
+}

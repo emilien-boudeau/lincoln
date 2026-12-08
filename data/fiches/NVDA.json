@@ -1,0 +1,24 @@
+{
+ "secteur": "Semi-conducteurs",
+ "resume": "Nvidia conçoit des processeurs graphiques (GPU) et des plateformes logicielles, aujourd'hui surtout utilisés pour entraîner et faire tourner les intelligences artificielles.",
+ "activite": "Nvidia est née dans les cartes graphiques pour jeux vidéo, puis s'est imposée dans le calcul haute performance et l'intelligence artificielle, où ses puces sont devenues la référence. L'entreprise conçoit ses puces mais les fait fabriquer par des sous-traitants spécialisés, notamment TSMC à Taïwan. Elle vend principalement aux géants du cloud, aux centres de données, aux laboratoires d'IA, aux entreprises et aux joueurs, et occupe une position dominante sur le marché des accélérateurs d'IA.",
+ "offre": [
+  "Processeurs graphiques GPU pour centres de données (gamme Hopper, Blackwell)",
+  "Cartes graphiques grand public GeForce pour le jeu vidéo",
+  "Plateformes de calcul pour l'IA et supercalculateurs (CUDA, NVLink)",
+  "Logiciels et services d'IA pour entreprises (NVIDIA AI Enterprise)",
+  "Solutions de conduite autonome et de robotique (DRIVE, Jetson)"
+ ],
+ "valeur": "Nvidia gagne de l'argent en vendant très cher des puces très demandées, surtout aux hyperscalers et aux entreprises qui construisent des centres de données d'IA. Son principal atout est l'écosystème logiciel CUDA, qui rend ses puces difficiles à remplacer et fidélise les développeurs.",
+ "opportunites": [
+  "Croissance continue des investissements mondiaux dans les centres de données d'IA",
+  "Développement de logiciels et services d'IA générant des revenus récurrents",
+  "Expansion vers la robotique, l'automobile et l'IA embarquée"
+ ],
+ "menaces": [
+  "Concurrence croissante de AMD, des puces maison de Google, Amazon ou Microsoft et de nouveaux entrants",
+  "Dépendance à quelques grands clients et à des sous-traitants comme TSMC",
+  "Restrictions d'exportation vers la Chine et tensions géopolitiques"
+ ],
+ "genere_le": "2026-12-08"
+}

@@ -1,0 +1,24 @@
+{
+ "secteur": "Boissons",
+ "resume": "Coca-Cola est un groupe mondial de boissons qui fabrique et distribue des sodas, des eaux, des jus et d'autres boissons non alcoolisées vendus dans le monde entier.",
+ "activite": "Coca-Cola ne produit pas la plupart de ses boissons lui-même : il fabrique principalement des concentrés et des sirops, qu'il vend à des embouteilleurs partenaires indépendants ou détenus en partie, qui préparent, embouteillent et distribuent le produit final auprès des commerces et des restaurants. Le groupe est présent sur quasiment tous les continents et occupe une position de leader mondial dans les sodas. Il cherche à élargir son portefeuille vers les eaux, les thés, les cafés et les boissons énergisantes pour suivre l'évolution des goûts des consommateurs.",
+ "offre": [
+  "Coca-Cola et ses variantes (Diet Coke, Coca-Cola Zero Sugar)",
+  "Eaux minérales et aromatisées (Dasani, Smartwater)",
+  "Boissons énergisantes (Monster, distribué sous licence dans de nombreux pays)",
+  "Thés et cafés prêts à boire (Fuze Tea, Costa Coffee)",
+  "Jus de fruits et boissons sportives (Minute Maid, Powerade)"
+ ],
+ "valeur": "Coca-Cola gagne de l'argent en vendant des concentrés et des sirops à ses partenaires embouteilleurs, ainsi que des boissons prêtes à l'emploi via ses marques, un modèle qui demande peu d'investissements industriels lourds. Sa force repose sur la notoriété mondiale de ses marques, une distribution très étendue et des achats répétés au quotidien, ce qui lui permet de fixer des prix et de maintenir des marges élevées.",
+ "opportunites": [
+  "Développer les boissons sans sucre et peu sucrées, très demandées par les consommateurs",
+  "Renforcer sa présence sur les marchés émergents où la consommation de boissons progresse",
+  "Élargir son offre dans les cafés, thés et boissons énergisantes pour capter de nouveaux segments"
+ ],
+ "menaces": [
+  "Pressions réglementaires sur le sucre et les taxes sur les boissons sucrées dans de nombreux pays",
+  "Concurrence de marques locales et de boissons plus saines, ainsi que de distributeurs privés",
+  "Enjeux environnementaux liés aux emballages plastiques et à l'utilisation de l'eau"
+ ],
+ "genere_le": "2026-12-08"
+}

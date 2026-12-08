@@ -1,0 +1,24 @@
+{
+ "secteur": "Télécommunications",
+ "resume": "Orange est un opérateur de télécommunications qui fournit l'accès au mobile, à internet fixe et à la télévision à des particuliers et des entreprises, principalement en France et en Europe.",
+ "activite": "Orange exploite des réseaux mobiles et fixes et propose des services de connectivité, de télévision et de communication aux particuliers comme aux entreprises. Le groupe est présent en France, où il est l'un des trois grands opérateurs nationaux, ainsi que dans plusieurs pays d'Europe et d'Afrique, notamment via des filiales. Il se positionne aussi sur les services numériques pour les entreprises, comme le cloud, la cybersécurité et les solutions de communication professionnelle.",
+ "offre": [
+  "Forfaits mobiles et internet fixe (box) pour particuliers",
+  "Offres de télévision et de streaming intégrées aux box",
+  "Services de connectivité et réseaux pour entreprises",
+  "Solutions cloud, cybersécurité et communication professionnelle",
+  "Services financiers mobiles, notamment en Afrique"
+ ],
+ "valeur": "Orange gagne sa vie principalement grâce aux abonnements mobiles et internet, des revenus récurrents payés chaque mois par des millions de clients. Ses atouts sont la taille de ses réseaux, la fidélité de sa clientèle et la présence dans plusieurs marchés, qui lui permettent d'amortir les investissements lourds nécessaires à la maintenance et au déploiement de la fibre et de la 5G.",
+ "opportunites": [
+  "Le déploiement de la fibre optique, qui peut accroître les abonnements à haut débit",
+  "Le développement des services aux entreprises, comme le cloud et la cybersécurité",
+  "La croissance des services financiers mobiles dans certains pays d'Afrique"
+ ],
+ "menaces": [
+  "Une forte concurrence sur les prix, qui pèse sur les marges des opérateurs",
+  "Des investissements réseau très coûteux pour la fibre et la 5G",
+  "Une réglementation européenne et nationale contraignante, notamment sur la concurrence et les tarifs"
+ ],
+ "genere_le": "2026-12-08"
+}

@@ -1,0 +1,24 @@
+{
+ "secteur": "Gestion de l'énergie et automatisation industrielle",
+ "resume": "Schneider Electric conçoit et fournit des équipements et logiciels qui aident les bâtiments, les usines, les centres de données et les réseaux électriques à consommer l'énergie de façon plus efficace et plus durable.",
+ "activite": "Le groupe français opère dans la distribution électrique, l'automatisation industrielle, la gestion des bâtiments et les solutions pour centres de données. Il s'adresse à des industriels, des promoteurs, des opérateurs d'infrastructures et, de plus en plus, à des particuliers via l'énergie domestique. Il compte parmi les acteurs mondiaux de référence de la gestion de l'énergie, en concurrence notamment avec ABB, Siemens et Eaton.",
+ "offre": [
+  "Appareillage et tableaux électriques de distribution basse et moyenne tension",
+  "Automates, variateurs de vitesse et capteurs pour l'automatisation des usines",
+  "Systèmes de gestion des bâtiments et régulation du chauffage et de la climatisation",
+  "Onduleurs et solutions de refroidissement pour centres de données",
+  "Logiciel de gestion de l'énergie et de suivi de la consommation EcoStruxure"
+ ],
+ "valeur": "Schneider Electric gagne de l'argent en vendant des produits et des systèmes à des clients industriels, immobiliers et d'infrastructures, complétés par des contrats de services, de maintenance et de logiciels récurrents. Son atout principal est une offre intégrée matériel-logiciel, qui crée une forte fidélité des clients une fois l'installation en place.",
+ "opportunites": [
+  "La électrification des usages et la croissance des véhicules électriques et des bornes de recharge",
+  "Le développement rapide des centres de données liés à l'intelligence artificielle",
+  "Les obligations de rénovation énergétique des bâtiments qui stimulent la demande de solutions d'efficacité"
+ ],
+ "menaces": [
+  "Une concurrence intense de groupes comme ABB, Siemens et Eaton qui peut peser sur les prix",
+  "Une exposition aux cycles de l'immobilier et de l'investissement industriel, sensibles aux taux d'intérêt",
+  "Des tensions sur les chaînes d'approvisionnement en composants électroniques et matières premières"
+ ],
+ "genere_le": "2026-12-08"
+}

@@ -1,0 +1,24 @@
+{
+ "secteur": "Assurance",
+ "resume": "AXA est un groupe mondial d'assurance qui protège les particuliers et les entreprises contre les risques de la vie, des biens, de la santé et de l'activité professionnelle.",
+ "activite": "AXA exerce principalement ses métiers dans l'assurance de biens et responsabilité (automobile, habitation, entreprises), l'assurance vie et épargne, la santé et la prévoyance, ainsi que la gestion d'actifs via AXA Investment Managers. Le groupe est présent surtout en Europe, notamment en France, en Allemagne et en Belgique, ainsi que dans certaines zones hors Europe comme l'Asie et l'Amérique du Nord. Il figure parmi les grands assureurs mondiaux, aux côtés d'autres groupes européens et américains de taille comparable.",
+ "offre": [
+  "Assurance automobile et habitation",
+  "Assurance santé et prévoyance",
+  "Assurance vie et produits d'épargne retraite",
+  "Assurances pour les entreprises (dommages, responsabilité civile, cyber)",
+  "Gestion d'actifs pour investisseurs institutionnels et particuliers"
+ ],
+ "valeur": "AXA gagne de l'argent en encaissant des primes d'assurance versées par ses clients, puis en plaçant ces sommes sur les marchés financiers jusqu'au paiement des sinistres ou des prestations. Ses atouts sont sa taille, sa présence multi-pays, la diversité de ses offres et une marque largement connue, qui lui permettent de distribuer ses produits via des agents, des courtiers, des banques partenaires et des canaux en ligne.",
+ "opportunites": [
+  "Développer l'assurance santé et prévoyance, portée par le vieillissement de la population et la demande de couverture complémentaire",
+  "Élargir l'offre aux risques liés au climat et à la cybersécurité pour les entreprises",
+  "Renforcer la distribution numérique et les services en ligne pour attirer une clientèle plus jeune"
+ ],
+ "menaces": [
+  "Sensibilité aux catastrophes naturelles et aux événements climatiques extrêmes, qui peuvent faire exploser le coût des sinistres",
+  "Exposition aux variations des marchés financiers et des taux d'intérêt, qui pèsent sur les placements et la rentabilité de l'épargne",
+  "Concurrence vive d'autres assureurs et de nouveaux acteurs numériques, ainsi que réglementation stricte qui limite la liberté tarifaire"
+ ],
+ "genere_le": "2026-12-08"
+}

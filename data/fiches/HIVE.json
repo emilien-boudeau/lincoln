@@ -1,0 +1,23 @@
+{
+ "secteur": "Minage de bitcoin et infrastructures informatiques (calcul intensif)",
+ "resume": "HIVE Digital Technologies est une entreprise canadienne qui exploite des centres de données pour miner des bitcoins et, de plus en plus, louer de la puissance de calcul pour l'intelligence artificielle.",
+ "activite": "HIVE possède et exploite des sites de minage de cryptomonnaies, notamment au Canada et dans les pays nordiques, où l'électricité et le climat froid facilitent le refroidissement des machines. Elle développe aussi une activité d'hébergement et de calcul haute performance destinée aux entreprises qui entraînent ou utilisent des modèles d'IA. Sur le marché du minage, elle reste une acteur de taille modeste face aux grands mineurs, ce qui la rend sensible au cours du bitcoin et à la difficulté du réseau.",
+ "offre": [
+  "Minage de bitcoin avec des machines spécialisées (ASIC)",
+  "Hébergement de serveurs et capacité de calcul pour l'intelligence artificielle",
+  "Services de calcul haute performance loués à des entreprises",
+  "Exploitation de centres de données et gestion de l'énergie"
+ ],
+ "valeur": "HIVE gagne principalement de l'argent en produisant des bitcoins, dont la valeur dépend du cours de la cryptomonnaie et du coût de l'électricité. Son second moteur est la location de capacité de calcul à des clients qui recherchent des serveurs pour l'IA, source de revenus plus réguliers si les contrats se multiplient.",
+ "opportunites": [
+  "Une demande croissante de puissance de calcul pour l'intelligence artificielle",
+  "Des contrats de location de capacité à long terme qui stabiliseraient les revenus",
+  "Un accès à de l'énergie bon marché ou renouvelable qui améliorerait les marges"
+ ],
+ "menaces": [
+  "Une baisse du cours du bitcoin qui réduirait fortement la rentabilité du minage",
+  "Une hausse de la difficulté du réseau ou du prix de l'électricité qui pèserait sur les coûts",
+  "Une forte concurrence de grands acteurs mieux financés et plus efficaces"
+ ],
+ "genere_le": "2026-12-08"
+}

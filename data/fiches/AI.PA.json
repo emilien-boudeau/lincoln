@@ -1,0 +1,24 @@
+{
+ "secteur": "Gaz industriels et médicaux",
+ "resume": "Air Liquide produit et distribue des gaz industriels, médicaux et des technologies associées pour l'industrie et la santé dans le monde entier.",
+ "activite": "Le groupe fournit des gaz comme l'oxygène, l'azote, l'hydrogène et le CO2 à des industries très variées, de la chimie à l'électronique en passant par la sidérurgie et l'agroalimentaire. Il opère aussi dans la santé à domicile, où il fournit de l'oxygène et d'autres traitements respiratoires aux patients. Il est l'un des leaders mondiaux de ce secteur, aux côtés de quelques grands groupes internationaux.",
+ "offre": [
+  "Gaz industriels (oxygène, azote, argon, hydrogène)",
+  "Gaz de spécialité pour la fabrication de semi-conducteurs et l'électronique",
+  "Gaz médicaux et soins respiratoires à domicile",
+  "Équipements et technologies de production et de distribution de gaz",
+  "Solutions hydrogène pour la mobilité et la transition énergétique"
+ ],
+ "valeur": "Air Liquide gagne de l'argent principalement grâce à des contrats de long terme avec ses clients industriels, qui s'appuient sur des installations de production construites à proximité de leurs sites. Ce modèle, fondé sur la récurrence des revenus et la fidélité des clients, est un atout reconnu du groupe.",
+ "opportunites": [
+  "La demande d'hydrogène bas carbone pourrait ouvrir de nouveaux marchés dans l'énergie et les transports.",
+  "Les besoins en gaz de haute pureté suivent la croissance de l'industrie des semi-conducteurs.",
+  "Le vieillissement de la population soutient la demande de soins respiratoires et de santé à domicile."
+ ],
+ "menaces": [
+  "Les projets industriels de grande taille peuvent être retardés ou annulés selon la conjoncture économique.",
+  "Le prix de l'énergie, très consommatrice dans la production de gaz, peut peser sur les marges.",
+  "La concurrence des grands groupes mondiaux du secteur limite la marge de manœuvre sur les prix."
+ ],
+ "genere_le": "2026-12-08"
+}
