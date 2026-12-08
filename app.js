@@ -22,13 +22,11 @@
     var h = Math.round((Date.now() - new Date(iso).getTime()) / 3600000);
     return h < 1 ? "il y a moins d'1 h" : h < 48 ? "il y a " + h + " h" : "il y a " + Math.round(h / 24) + " j";
   }
-  var DUREE_JOUR = 12 * 3600000; // au-delà de 12 h, une nouvelle passe dans l'historique
   function dateActu(x) {
     if (x.date) return x.date;
     var d = (x.sources || []).map(function (s) { return s.date; }).filter(Boolean).sort();
     return d[d.length - 1];
   }
-  function fraiche(x) { var d = dateActu(x); return !!d && Date.now() - new Date(d).getTime() <= DUREE_JOUR; }
   function heure(iso) { var d = new Date(iso); return d.getHours() + " h " + String(d.getMinutes()).padStart(2, "0"); }
   function nombre(n, dec) { return n.toLocaleString("fr-FR", { minimumFractionDigits: dec, maximumFractionDigits: dec }); }
   function prix(e) {
@@ -69,21 +67,21 @@
     var entete = function (sous) { return tete(sous, "Ma bourse du jour"); };
     if (!mes.length) {
       return entete("Bienvenue") +
-        '<p class="intro">Chaque matin, Lincoln résume en une phrase les nouvelles des 12 dernières heures sur tes actions et leur donne une note sur 100 : plus elle est proche de 100, plus la nouvelle est bonne pour le cours. Pas de nouvelle ? Rien ne s\'affiche.</p>' +
+        '<p class="intro">Chaque matin, Lincoln résume en une phrase les nouvelles parues depuis la veille au soir sur tes actions et leur donne une note sur 100 : plus elle est proche de 100, plus la nouvelle est bonne pour le cours. Pas de nouvelle ? Rien ne s\'affiche.</p>' +
         '<div class="empty" style="padding-top:6vh"><div class="ec">📈</div><b>Choisis tes actions</b><span>Sélectionne dans la bibliothèque les entreprises que tu suis. Ton choix reste sur cet appareil.</span><a class="btn" href="#actions">Choisir mes actions</a></div>';
     }
     if (!dernier) {
-      return entete("Bientôt") + '<div class="empty"><div class="ec">🌅</div><b>Premier brief demain matin</b><span>Lincoln prépare l\'actualité de tes actions chaque matin à 7 h 30.</span></div>';
+      return entete("Bientôt") + '<div class="empty"><div class="ec">🌅</div><b>Premier brief demain matin</b><span>Lincoln prépare l\'actualité de tes actions chaque matin à 7 h.</span></div>';
     }
     return brief(dernier).then(function (b) {
       if (!b) return entete(cap(dateJour(dernier))) + '<div class="empty"><div class="ec">⚠️</div><b>Brief indisponible</b><span>Réessaie dans quelques instants.</span></div>';
       var label = cap(dateJour(b.jour)) + " · mis à jour à " + heure(b.genere_le);
-      var avec = mes.filter(function (id) { return parId[id] && b.actions[id] && b.actions[id].actu && fraiche(b.actions[id].actu); });
+      var avec = mes.filter(function (id) { return parId[id] && b.actions[id] && b.actions[id].actu; });
       avec.sort(function (x, y) { return Math.abs(b.actions[y].actu.note - 50) - Math.abs(b.actions[x].actu.note - 50); });
       var vieux = Date.now() - new Date(b.genere_le).getTime() > 36 * 3600000;
       var alerte = vieux ? '<div class="sum">Dernière mise à jour ' + ilya(b.genere_le) + ". Le prochain brief arrive demain matin.</div>" : "";
       if (!avec.length) {
-        return entete(label) + alerte + '<div class="empty"><div class="ec">☕</div><b>Rien de neuf pour l\'instant</b><span>Aucune nouvelle de moins de 12 h sur ' + (mes.length > 1 ? "tes " + mes.length + " actions" : "ton action") + '. Les précédentes sont dans l\'<a href="#historique">historique</a> ; prochaine mise à jour demain à 7 h 30.</span></div>';
+        return entete(label) + alerte + '<div class="empty"><div class="ec">☕</div><b>Rien de neuf ce matin</b><span>Aucune nouvelle sur ' + (mes.length > 1 ? "tes " + mes.length + " actions" : "ton action") + ' depuis hier soir. Les jours précédents sont dans l\'<a href="#historique">historique</a> ; prochaine mise à jour demain à 7 h.</span></div>';
       }
       var n = avec.length, t = mes.length;
       var resume = '<p class="resume"><b>' + n + " nouvelle" + (n > 1 ? "s" : "") + "</b> sur " + (t > 1 ? "tes " + t + " actions" : "ton action") + "</p>";
@@ -123,13 +121,65 @@
     });
   }
 
+  /* ---------- chiffres clés : même bloc pour chaque entreprise ---------- */
+  var chiffres = {};
+  var COUL_CA = "#2f6bff", COUL_BN = "#00b894";
+  function echelle(vals) { var m = Math.max.apply(null, vals.map(Math.abs)); return m >= 1e9 ? { d: 1e9, u: "Md" } : { d: 1e6, u: "M" }; }
+  function symb(dev) { return { EUR: "€", USD: "$", GBP: "£", CHF: "CHF" }[dev] || dev || ""; }
+  function montant(v, e, dev) { return v == null ? "—" : (v < 0 ? "−" : "") + nombre(Math.abs(v) / e.d, 1) + " " + e.u + symb(dev); }
+  function pct(v) { return v == null || !isFinite(v) ? "—" : (v > 0 ? "+" : v < 0 ? "−" : "") + nombre(Math.abs(v), 1) + " %"; }
+  function barre_svg(x, y0, y1, w, cle) {
+    var h = Math.abs(y1 - y0), r = Math.min(4, h), haut = y1 < y0;
+    if (h < 0.5) return "";
+    var d = haut
+      ? "M" + x + " " + y0 + "V" + (y1 + r) + "Q" + x + " " + y1 + " " + (x + r) + " " + y1 + "H" + (x + w - r) + "Q" + (x + w) + " " + y1 + " " + (x + w) + " " + (y1 + r) + "V" + y0 + "Z"
+      : "M" + x + " " + y0 + "V" + (y1 - r) + "Q" + x + " " + y1 + " " + (x + r) + " " + y1 + "H" + (x + w - r) + "Q" + (x + w) + " " + y1 + " " + (x + w) + " " + (y1 - r) + "V" + y0 + "Z";
+    return '<path d="' + d + '" fill="' + cle + '"/>';
+  }
+  function blocChiffres(c) {
+    var an = c.annees, dev = c.devise, der = an[an.length - 1], prec = an[an.length - 2];
+    var e = echelle(an.map(function (a) { return a.ca; }));
+    var croiss = prec && prec.ca ? (der.ca / prec.ca - 1) * 100 : null;
+    var marge = der.benefice != null && der.ca ? der.benefice / der.ca * 100 : null;
+    var tuile = function (t, v, s) { return '<div class="tuile"><span>' + t + "</span><b>" + v + "</b><small>" + s + "</small></div>"; };
+    var tuiles = '<div class="tuiles">' +
+      tuile("Croissance CA", pct(croiss), "en " + der.fin.slice(0, 4)) +
+      tuile("Marge nette", pct(marge), "en " + der.fin.slice(0, 4)) +
+      tuile("Trésorerie", montant(der.tresorerie, echelle([der.tresorerie || 0]), dev), "en " + der.fin.slice(0, 4)) + "</div>";
+    // graphique : colonnes groupées, une seule échelle (même unité), zéro marqué
+    var rond = function (v) { var p = Math.pow(10, Math.floor(Math.log10(v))), m = v / p; return (m <= 1 ? 1 : m <= 2 ? 2 : m <= 2.5 ? 2.5 : m <= 5 ? 5 : 10) * p; };
+    var W = 320, H = 170, g = 34, d = 8, b = 22, hautMax = rond(Math.max.apply(null, an.map(function (a) { return Math.max(a.ca, a.benefice || 0); })));
+    var basMin = Math.min(0, Math.min.apply(null, an.map(function (a) { return a.benefice || 0; })));
+    var y = function (v) { return d + (hautMax - v) / (hautMax - basMin) * (H - d - 22); };
+    var pas = (W - g) / an.length, lignes = "", barres = "", cibles = "", etiq = "";
+    [hautMax, hautMax / 2].forEach(function (v) {
+      lignes += '<line x1="' + g + '" x2="' + W + '" y1="' + y(v) + '" y2="' + y(v) + '" class="grille"/><text x="' + (g - 6) + '" y="' + (y(v) + 4) + '" class="axe" text-anchor="end">' + nombre(v / e.d, v / e.d < 10 && v / e.d % 1 ? 1 : 0) + "</text>";
+    });
+    lignes += '<line x1="' + g + '" x2="' + W + '" y1="' + y(0) + '" y2="' + y(0) + '" class="zero"/><text x="' + (g - 6) + '" y="' + (y(0) + 4) + '" class="axe" text-anchor="end">0</text>';
+    an.forEach(function (a, i) {
+      var cx = g + pas * i + pas / 2, xa = cx - b - 1, xb = cx + 1, annee = a.fin.slice(0, 4);
+      barres += barre_svg(xa, y(0), y(a.ca), b, COUL_CA) + (a.benefice != null ? barre_svg(xb, y(0), y(a.benefice), b, COUL_BN) : "");
+      etiq += '<text x="' + cx + '" y="' + (H - 4) + '" class="axe" text-anchor="middle">' + annee + "</text>";
+      cibles += '<rect x="' + (cx - pas / 2) + '" y="0" width="' + pas + '" height="' + (H - 18) + '" fill="transparent" data-info="' + esc(annee + " · Chiffre d'affaires : " + montant(a.ca, e, dev) + " · Bénéfice net : " + montant(a.benefice, e, dev)) + '"/>';
+    });
+    var svg = '<svg class="graph" viewBox="0 0 ' + W + " " + H + '" role="img" aria-label="Chiffre d\'affaires et bénéfice net sur ' + an.length + ' ans, en ' + e.u + symb(dev) + '">' + lignes + barres + etiq + cibles + "</svg>";
+    var table = '<details class="tableau"><summary>Voir les chiffres</summary><table><thead><tr><th>Exercice</th><th>CA</th><th>Bénéfice net</th><th>Trésorerie</th><th>Dette</th></tr></thead><tbody>' +
+      an.slice().reverse().map(function (a) { return "<tr><td>" + a.fin.slice(0, 4) + "</td><td>" + montant(a.ca, e, dev) + "</td><td>" + montant(a.benefice, e, dev) + "</td><td>" + montant(a.tresorerie, e, dev) + "</td><td>" + montant(a.dette, e, dev) + "</td></tr>"; }).join("") +
+      "</tbody></table></details>";
+    return '<div class="box sec chiffres"><h3>Chiffres clés</h3>' + tuiles +
+      '<div class="legende"><span><i style="background:' + COUL_CA + '"></i>Chiffre d\'affaires</span><span><i style="background:' + COUL_BN + '"></i>Bénéfice net</span><em>en ' + e.u + symb(dev) + "</em></div>" +
+      '<div class="graph-zone">' + svg + '<div class="bulle" hidden></div></div>' + table +
+      '<p class="source">Exercices annuels publiés · source : Yahoo Finance</p></div>';
+  }
+
   var fiches = {};
   function vFiche(id) {
     var a = parId[id];
     if (!a) return '<button class="back" data-retour>‹ Retour</button><div class="empty"><b>Entreprise introuvable</b></div>';
     var f = fiches[id] || (fiches[id] = json("data/fiches/" + encodeURIComponent(id) + ".json").catch(function () { return null; }));
-    return Promise.all([f, index.jours[0] ? brief(index.jours[0]) : null]).then(function (r) {
-      var fi = r[0], e = (r[1] && r[1].actions[id]) || {};
+    var ch = chiffres[id] || (chiffres[id] = json("data/chiffres/" + encodeURIComponent(id) + ".json").catch(function () { return null; }));
+    return Promise.all([f, index.jours[0] ? brief(index.jours[0]) : null, ch]).then(function (r) {
+      var fi = r[0], e = (r[1] && r[1].actions[id]) || {}, c = r[2];
       var tetePage = '<button class="back" data-retour>‹ Retour</button>' +
         '<div class="row dh">' + logo(a) + '<div class="nm"><div class="l1"><b>' + esc(a.nom) + "</b>" + (prix(e) ? '<span class="dh-px">' + ICO_COURS + esc(prix(e)) + "</span>" : "") + "</div>" +
         '<span class="seance">' + esc(a.code) + " · " + esc(a.place) + "</span></div></div>";
@@ -137,6 +187,7 @@
       var liste = function (t) { return "<ul>" + t.map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("") + "</ul>"; };
       return tetePage +
         '<div class="fiche-tete"><span class="secteur">' + esc(fi.secteur) + '</span><p>' + esc(fi.resume) + "</p></div>" +
+        (c && c.annees && c.annees.length ? blocChiffres(c) : "") +
         '<div class="box sec"><h3>Son activité</h3><p>' + esc(fi.activite) + "</p></div>" +
         '<div class="box sec"><h3>Ce qu\'elle vend</h3>' + liste(fi.offre) + "</div>" +
         '<div class="box sec"><h3>Comment elle crée de la valeur</h3><p>' + esc(fi.valeur) + "</p></div>" +
@@ -146,14 +197,15 @@
   }
 
   function vHistorique() {
-    var entete = tete("14 derniers jours", "Historique");
+    var entete = tete("Les jours précédents", "Historique");
     if (!mes.length) return entete + '<div class="empty" style="padding-top:10vh"><div class="ec">🕰️</div><b>Pas encore d\'historique</b><span>Choisis d\'abord les actions que tu suis.</span><a class="btn" href="#actions">Choisir mes actions</a></div>';
-    var jours = index.jours.slice(0, 14);
+    var jours = index.jours.slice(0, 15);
     return Promise.all(jours.map(brief)).then(function (liste) {
       var html = "";
       liste.forEach(function (b) {
         if (!b) return;
-        var avec = mes.filter(function (id) { return parId[id] && b.actions[id] && b.actions[id].actu && !fraiche(b.actions[id].actu); });
+        if (b.jour === index.jours[0]) return; // le brief du jour est dans « Ma bourse du jour »
+        var avec = mes.filter(function (id) { return parId[id] && b.actions[id] && b.actions[id].actu; });
         if (!avec.length) return;
         html += '<div class="jour">' + cap(dateJour(b.jour)) + '</div><div class="box hist">' + avec.map(function (id) {
           var a = parId[id], x = b.actions[id].actu;
@@ -252,6 +304,18 @@
     }
     if (ev.target.closest("[data-retour]")) { if (history.length > 1) history.back(); else location.hash = "#aujourdhui"; }
   });
+  function bulle(ev) {
+    var t = ev.target.closest && ev.target.closest("[data-info]"), zone = ev.target.closest && ev.target.closest(".graph-zone");
+    document.querySelectorAll(".graph-zone .bulle").forEach(function (bl) { if (!zone || !zone.contains(bl)) bl.hidden = true; });
+    if (!t || !zone) return;
+    var bl = zone.querySelector(".bulle"), r = t.getBoundingClientRect(), z = zone.getBoundingClientRect();
+    bl.innerHTML = t.dataset.info.split(" · ").map(function (l, i) { return i ? "<span>" + l + "</span>" : "<b>" + l + "</b>"; }).join("");
+    bl.hidden = false;
+    var x = r.left - z.left + r.width / 2;
+    bl.style.left = Math.max(70, Math.min(z.width - 70, x)) + "px";
+  }
+  vue.addEventListener("click", bulle);
+  vue.addEventListener("mouseover", function (ev) { if (ev.target.closest && ev.target.closest(".graph-zone")) bulle(ev); });
   vue.addEventListener("input", function (ev) { if (ev.target.id === "srch") document.getElementById("listes").innerHTML = listes(ev.target.value); });
   window.addEventListener("hashchange", rendre);
 

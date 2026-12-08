@@ -2,9 +2,9 @@ name: Brief du matin
 
 on:
   schedule:
-    # 7 h 30 à Paris été comme hiver : 5 h 30 UTC (été) et 6 h 30 UTC (hiver) ;
-    # le script ne garde que le passage qui tombe après 7 h 15 à Paris (GitHub peut décaler de quelques minutes)
-    - cron: "30 5,6 * * *"
+    # 7 h à Paris été comme hiver : 5 h UTC (été) et 6 h UTC (hiver) ;
+    # le script ne garde que le passage qui tombe après 6 h 45 à Paris (GitHub peut décaler de quelques minutes)
+    - cron: "0 5,6 * * *"
   workflow_dispatch: {}
 
 permissions:
@@ -32,6 +32,8 @@ jobs:
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: cd scripts && python fiches.py
+      - name: Chiffres clés (une fois par semaine par entreprise)
+        run: cd scripts && python chiffres.py
       - name: Publier
         run: |
           git config user.name "lincoln-bot"

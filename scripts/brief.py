@@ -1,7 +1,7 @@
 """Brief quotidien de Lincoln.
 
 Pour chaque action du catalogue (data/catalogue.json) :
-1. récupère les titres d'actualité des 12 dernières heures (Google Actualités, flux RSS) ;
+1. récupère les titres d'actualité des 16 dernières heures (Google Actualités, flux RSS) ;
 2. récupère le cours et sa variation (Yahoo Finance) ;
 3. s'il y a des titres, demande à Claude s'il y a une vraie nouvelle sur l'entreprise,
    un résumé très court et une note sur 100 (0 = très mauvaise nouvelle pour le cours, 50 = neutre, 100 = excellente).
@@ -9,7 +9,7 @@ Pour chaque action du catalogue (data/catalogue.json) :
 Écrit data/jours/AAAA-MM-JJ.json et met à jour data/index.json.
 Usage : python scripts/brief.py [--sans-ia] [--planifie]
   --sans-ia  : teste la collecte sans appeler Claude
-  --planifie : lancement automatique du matin ; ne fait le brief qu'une fois par jour, à partir de 7 h 15 (Paris)
+  --planifie : lancement automatique du matin ; ne fait le brief qu'une fois par jour, à partir de 6 h 45 (Paris)
 """
 import email.utils
 import json
@@ -30,8 +30,8 @@ MODELE = os.environ.get("LINCOLN_MODELE", "claude-haiku-5-5")
 UA = "Mozilla/5.0 (compatible; LincolnBrief/1.0)"
 MAX_TITRES = 15
 JOURS_GARDES = 60
-FENETRE_H = 12          # une nouvelle de plus de 12 h n'est pas prise
-HEURE_BRIEF = (7, 15)   # le brief automatique ne part pas avant 7 h 15 à Paris (cron à 7 h 30 été comme hiver)
+FENETRE_H = 16          # une nouvelle de plus de 16 h n'est pas prise
+HEURE_BRIEF = (6, 45)   # le brief automatique ne part pas avant 6 h 45 à Paris (cron à 7 h 00 été comme hiver)
 
 # Libellé d'une note sur 100 : (borne haute incluse, libellé)
 LIBELLES = [(19, "Très négatif"), (39, "Négatif"), (46, "Plutôt négatif"), (53, "Neutre"),
@@ -97,7 +97,7 @@ def cours(action):
 
 
 SYSTEME = """Tu es l'analyste de Lincoln, une appli qui donne chaque matin une actualité boursière ultra-synthétique.
-On te donne les titres de presse des 12 dernières heures qui mentionnent une entreprise cotée.
+On te donne les titres de presse des 16 dernières heures qui mentionnent une entreprise cotée.
 
 1. Décide s'il y a une VRAIE nouvelle sur l'entreprise : résultats, chiffre d'affaires, prévisions, contrat, acquisition ou cession,
    produit, enquête ou décision réglementaire, procès, dirigeants, dividende ou rachat d'actions, changement de recommandation
@@ -159,7 +159,7 @@ def analyser(client, action, titres):
         max_tokens=4000,
         output_config={"effort": "low", "format": {"type": "json_schema", "schema": SCHEMA}},
         system=SYSTEME,
-        messages=[{"role": "user", "content": f"Entreprise : {action['nom']} ({action['id']})\n\nTitres des 12 dernières heures :\n{lignes}"}],
+        messages=[{"role": "user", "content": f"Entreprise : {action['nom']} ({action['id']})\n\nTitres des 16 dernières heures :\n{lignes}"}],
     )
     if reponse.stop_reason == "refusal":
         return None
@@ -175,7 +175,7 @@ def analyser(client, action, titres):
     return {"resume": resume, "points": [p.strip() for p in r["points"]][:3], "note": note,
             "libelle": libelle(note), "pourquoi": r["pourquoi"].strip(),
             "sources": [{k: s[k] for k in ("titre", "source", "url", "date")} for s in sources],
-            # date de la nouvelle = la plus récente des sources retenues ; l'appli la retire de « Ma bourse du jour » après 12 h
+            # date de la nouvelle = la plus récente des sources retenues
             "date": max(s["date"] for s in sources)}
 
 
@@ -212,9 +212,9 @@ def main():
     jour = local.date().isoformat()
     fichier = DATA / "jours" / f"{jour}.json"
     if planifie:
-        # le cron tourne à 5 h 30 et 6 h 30 UTC : on ne garde que celui qui tombe à 7 h 30 à Paris
+        # le cron tourne à 5 h et 6 h UTC : on ne garde que celui qui tombe à 7 h à Paris
         if (local.hour, local.minute) < HEURE_BRIEF:
-            print(f"{local:%H:%M} à Paris : trop tôt, le brief du matin part à 7 h 30.")
+            print(f"{local:%H:%M} à Paris : trop tôt, le brief du matin part à 7 h.")
             return
         if fichier.exists() and json.loads(fichier.read_text(encoding="utf-8")).get("planifie"):
             print(f"Le brief du {jour} a déjà été fait ce matin.")
