@@ -1,5 +1,5 @@
 /* Service worker : toujours la dernière version en ligne (le cache n'est qu'un secours hors ligne). */
-var CACHE = "lincoln-v8";
+var CACHE = "lincoln-v9";
 self.addEventListener("install", function () { self.skipWaiting(); });
 self.addEventListener("activate", function (e) {
   e.waitUntil(caches.keys().then(function (cles) {

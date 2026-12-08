@@ -2,8 +2,9 @@ name: Brief du matin
 
 on:
   schedule:
-    # 5 h 05 UTC = 6 h 05 à Paris en hiver, 7 h 05 en été (GitHub peut décaler de quelques minutes)
-    - cron: "5 5 * * *"
+    # 7 h 30 à Paris été comme hiver : 5 h 30 UTC (été) et 6 h 30 UTC (hiver) ;
+    # le script ne garde que le passage qui tombe après 7 h 15 à Paris (GitHub peut décaler de quelques minutes)
+    - cron: "30 5,6 * * *"
   workflow_dispatch: {}
 
 permissions:
@@ -26,7 +27,11 @@ jobs:
       - name: Préparer le brief
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-        run: python scripts/brief.py
+        run: python scripts/brief.py ${{ github.event_name == 'schedule' && '--planifie' || '' }}
+      - name: Fiches entreprise (seulement celles qui manquent ou ont plus de 90 jours)
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: cd scripts && python fiches.py
       - name: Publier
         run: |
           git config user.name "lincoln-bot"

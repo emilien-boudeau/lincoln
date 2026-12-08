@@ -22,6 +22,14 @@
     var h = Math.round((Date.now() - new Date(iso).getTime()) / 3600000);
     return h < 1 ? "il y a moins d'1 h" : h < 48 ? "il y a " + h + " h" : "il y a " + Math.round(h / 24) + " j";
   }
+  var DUREE_JOUR = 12 * 3600000; // au-delà de 12 h, une nouvelle passe dans l'historique
+  function dateActu(x) {
+    if (x.date) return x.date;
+    var d = (x.sources || []).map(function (s) { return s.date; }).filter(Boolean).sort();
+    return d[d.length - 1];
+  }
+  function fraiche(x) { var d = dateActu(x); return !!d && Date.now() - new Date(d).getTime() <= DUREE_JOUR; }
+  function heure(iso) { var d = new Date(iso); return d.getHours() + " h " + String(d.getMinutes()).padStart(2, "0"); }
   function nombre(n, dec) { return n.toLocaleString("fr-FR", { minimumFractionDigits: dec, maximumFractionDigits: dec }); }
   function prix(e) {
     if (e.prix == null) return "";
@@ -51,7 +59,7 @@
   function sourcesCourt(actu) {
     var noms = [];
     actu.sources.forEach(function (s) { if (s.source && noms.indexOf(s.source) < 0) noms.push(s.source); });
-    var d = actu.sources[0] && actu.sources[0].date;
+    var d = dateActu(actu);
     return esc(noms.slice(0, 2).join(" · ")) + (d ? " · " + ilya(d) : "");
   }
 
@@ -61,21 +69,21 @@
     var entete = function (sous) { return tete(sous, "Ma bourse du jour"); };
     if (!mes.length) {
       return entete("Bienvenue") +
-        '<p class="intro">Chaque matin, Lincoln résume en une phrase les nouvelles des dernières 24 h sur tes actions et leur donne une note sur 100 : plus elle est proche de 100, plus la nouvelle est bonne pour le cours. Pas de nouvelle ? Rien ne s\'affiche.</p>' +
+        '<p class="intro">Chaque matin, Lincoln résume en une phrase les nouvelles des 12 dernières heures sur tes actions et leur donne une note sur 100 : plus elle est proche de 100, plus la nouvelle est bonne pour le cours. Pas de nouvelle ? Rien ne s\'affiche.</p>' +
         '<div class="empty" style="padding-top:6vh"><div class="ec">📈</div><b>Choisis tes actions</b><span>Sélectionne dans la bibliothèque les entreprises que tu suis. Ton choix reste sur cet appareil.</span><a class="btn" href="#actions">Choisir mes actions</a></div>';
     }
     if (!dernier) {
-      return entete("Bientôt") + '<div class="empty"><div class="ec">🌅</div><b>Premier brief demain matin</b><span>Lincoln prépare l\'actualité de tes actions chaque matin vers 7 h.</span></div>';
+      return entete("Bientôt") + '<div class="empty"><div class="ec">🌅</div><b>Premier brief demain matin</b><span>Lincoln prépare l\'actualité de tes actions chaque matin à 7 h 30.</span></div>';
     }
     return brief(dernier).then(function (b) {
       if (!b) return entete(cap(dateJour(dernier))) + '<div class="empty"><div class="ec">⚠️</div><b>Brief indisponible</b><span>Réessaie dans quelques instants.</span></div>';
-      var label = cap(dateJour(b.jour));
-      var avec = mes.filter(function (id) { return parId[id] && b.actions[id] && b.actions[id].actu; });
+      var label = cap(dateJour(b.jour)) + " · mis à jour à " + heure(b.genere_le);
+      var avec = mes.filter(function (id) { return parId[id] && b.actions[id] && b.actions[id].actu && fraiche(b.actions[id].actu); });
       avec.sort(function (x, y) { return Math.abs(b.actions[y].actu.note - 50) - Math.abs(b.actions[x].actu.note - 50); });
       var vieux = Date.now() - new Date(b.genere_le).getTime() > 36 * 3600000;
       var alerte = vieux ? '<div class="sum">Dernière mise à jour ' + ilya(b.genere_le) + ". Le prochain brief arrive demain matin.</div>" : "";
       if (!avec.length) {
-        return entete(label) + alerte + '<div class="empty"><div class="ec">☕</div><b>Rien de neuf aujourd\'hui</b><span>Aucune nouvelle sur ' + (mes.length > 1 ? "tes " + mes.length + " actions" : "ton action") + " ces dernières 24 h.</span></div>";
+        return entete(label) + alerte + '<div class="empty"><div class="ec">☕</div><b>Rien de neuf pour l\'instant</b><span>Aucune nouvelle de moins de 12 h sur ' + (mes.length > 1 ? "tes " + mes.length + " actions" : "ton action") + '. Les précédentes sont dans l\'<a href="#historique">historique</a> ; prochaine mise à jour demain à 7 h 30.</span></div>';
       }
       var n = avec.length, t = mes.length;
       var resume = '<p class="resume"><b>' + n + " nouvelle" + (n > 1 ? "s" : "") + "</b> sur " + (t > 1 ? "tes " + t + " actions" : "ton action") + "</p>";
@@ -110,7 +118,30 @@
         '<div class="box sec srcs"><h3>Sources</h3>' + x.sources.map(function (src) {
           return '<a href="' + esc(src.url) + '" target="_blank" rel="noopener">' + esc(src.titre) + "<small>" + esc(src.source) + (src.date ? " · " + ilya(src.date) : "") + "</small></a>";
         }).join("") + "</div>" +
+        '<a class="box lien-fiche" href="#fiche/' + encodeURIComponent(a.id) + '">' + logo(a) + "<span><b>Découvrir " + esc(a.nom) + "</b><small>Activité, secteur, opportunités et menaces</small></span><i>›</i></a>" +
         '<p class="note-legale">Résumé et note générés automatiquement par une IA à partir des titres de presse. Ce n\'est pas un conseil en investissement.</p>';
+    });
+  }
+
+  var fiches = {};
+  function vFiche(id) {
+    var a = parId[id];
+    if (!a) return '<button class="back" data-retour>‹ Retour</button><div class="empty"><b>Entreprise introuvable</b></div>';
+    var f = fiches[id] || (fiches[id] = json("data/fiches/" + encodeURIComponent(id) + ".json").catch(function () { return null; }));
+    return Promise.all([f, index.jours[0] ? brief(index.jours[0]) : null]).then(function (r) {
+      var fi = r[0], e = (r[1] && r[1].actions[id]) || {};
+      var tetePage = '<button class="back" data-retour>‹ Retour</button>' +
+        '<div class="row dh">' + logo(a) + '<div class="nm"><div class="l1"><b>' + esc(a.nom) + "</b>" + (prix(e) ? '<span class="dh-px">' + ICO_COURS + esc(prix(e)) + "</span>" : "") + "</div>" +
+        '<span class="seance">' + esc(a.code) + " · " + esc(a.place) + "</span></div></div>";
+      if (!fi) return tetePage + '<div class="empty" style="padding-top:8vh"><div class="ec">📄</div><b>Fiche en préparation</b><span>La fiche de cette entreprise sera prête après la prochaine mise à jour.</span></div>';
+      var liste = function (t) { return "<ul>" + t.map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("") + "</ul>"; };
+      return tetePage +
+        '<div class="fiche-tete"><span class="secteur">' + esc(fi.secteur) + '</span><p>' + esc(fi.resume) + "</p></div>" +
+        '<div class="box sec"><h3>Son activité</h3><p>' + esc(fi.activite) + "</p></div>" +
+        '<div class="box sec"><h3>Ce qu\'elle vend</h3>' + liste(fi.offre) + "</div>" +
+        '<div class="box sec"><h3>Comment elle crée de la valeur</h3><p>' + esc(fi.valeur) + "</p></div>" +
+        '<div class="duo"><div class="box sec op"><h3>Opportunités</h3>' + liste(fi.opportunites) + '</div><div class="box sec me"><h3>Menaces</h3>' + liste(fi.menaces) + "</div></div>" +
+        '<p class="note-legale">Fiche rédigée par une IA à partir de ses connaissances générales, mise à jour tous les trois mois (dernière : ' + dateJour(fi.genere_le) + "). Ce n'est pas un conseil en investissement.</p>";
     });
   }
 
@@ -122,7 +153,7 @@
       var html = "";
       liste.forEach(function (b) {
         if (!b) return;
-        var avec = mes.filter(function (id) { return parId[id] && b.actions[id] && b.actions[id].actu; });
+        var avec = mes.filter(function (id) { return parId[id] && b.actions[id] && b.actions[id].actu && !fraiche(b.actions[id].actu); });
         if (!avec.length) return;
         html += '<div class="jour">' + cap(dateJour(b.jour)) + '</div><div class="box hist">' + avec.map(function (id) {
           var a = parId[id], x = b.actions[id].actu;
@@ -136,6 +167,7 @@
   function vActions() {
     return tete("Bibliothèque", "Mes actions") +
       '<input class="srch" id="srch" type="search" placeholder="Rechercher : nom ou code…" autocomplete="off" aria-label="Rechercher une action">' +
+      '<p class="astuce">Touche une entreprise pour découvrir sa fiche.</p>' +
       '<div id="listes">' + listes("") + "</div>";
   }
 
@@ -145,7 +177,7 @@
     var suivies = mes.map(function (id) { return parId[id]; }).filter(function (a) { return a && ok(a); });
     var autres = catalogue.filter(function (a) { return mes.indexOf(a.id) < 0 && ok(a); });
     var ligne = function (a, on) {
-      return '<div class="li">' + logo(a) + '<div class="tx"><b>' + esc(a.nom) + "</b><span>" + esc(a.code) + " · " + esc(a.place) + "</span></div>" +
+      return '<div class="li"><a class="li-lien" href="#fiche/' + encodeURIComponent(a.id) + '">' + logo(a) + '<div class="tx"><b>' + esc(a.nom) + "</b><span>" + esc(a.code) + " · " + esc(a.place) + '</span></div><span class="chev" aria-hidden="true">›</span></a>' +
         '<button class="tog' + (on ? " on" : "") + '" data-tog="' + esc(a.id) + '" aria-pressed="' + on + '" aria-label="' + (on ? "Ne plus suivre " : "Suivre ") + esc(a.nom) + '">' + (on ? "✓" : "+") + "</button></div>";
     };
     return '<div class="s">Suivies (' + mes.length + ")</div>" +
@@ -199,10 +231,11 @@
   function rendre() {
     var h = location.hash || "#aujourdhui", m, contenu, onglet;
     if ((m = h.match(/^#actu\/([^/]+)\/(\d{4}-\d{2}-\d{2})$/))) { contenu = vDetail(decodeURIComponent(m[1]), m[2]); onglet = precedent.slice(1).split("/")[0]; }
+    else if ((m = h.match(/^#fiche\/(.+)$/))) { contenu = vFiche(decodeURIComponent(m[1])); onglet = "actions"; }
     else if (h === "#historique") { contenu = vHistorique(); onglet = "historique"; }
     else if (h === "#actions") { contenu = vActions(); onglet = "actions"; }
     else { contenu = vAujourdhui(); onglet = "aujourdhui"; }
-    if (h.indexOf("#actu/") !== 0) precedent = h;
+    if (h.indexOf("#actu/") !== 0 && h.indexOf("#fiche/") !== 0) precedent = h;
     document.querySelectorAll(".tabbar a").forEach(function (a) { if (a.dataset.tab === onglet) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current"); });
     Promise.resolve(contenu).then(function (html) { vue.innerHTML = html; window.scrollTo(0, 0); });
   }

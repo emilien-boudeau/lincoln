@@ -171,3 +171,20 @@ body.ob-ouvert { overflow: hidden; }
 .dh .dh-px { display: inline-flex; align-items: center; gap: 4px; font-family: var(--fb); font-weight: 700; font-size: 14px; color: var(--ink); white-space: nowrap; }
 .dh .dh-px .ico-cours { width: 13px; height: 13px; }
 .dh .nm .seance { display: block; font-size: 13px; color: var(--muted); margin-top: 2px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+/* Mes actions : ligne cliquable vers la fiche */
+.li-lien { flex: 1; min-width: 0; display: flex; align-items: center; gap: 12px; color: inherit; }
+.li .chev { color: #b7bdc6; font-size: 20px; margin-right: 4px; }
+.astuce { margin: -4px 22px 4px; font-size: 13px; color: var(--muted); }
+/* page fiche */
+.fiche-tete { margin: 0 22px 14px; }
+.fiche-tete .secteur { display: inline-block; background: var(--accent-soft); color: var(--accent-ink); font-size: 12px; font-weight: 800; padding: 4px 10px; border-radius: 7px; }
+.fiche-tete p { margin: 10px 0 0; font-size: 16px; line-height: 1.45; font-weight: 600; }
+.sec ul { padding-left: 18px; }
+.sec li + li { margin-top: 4px; }
+.duo { display: grid; grid-template-columns: 1fr; }
+.sec.op h3 { color: var(--pos); } .sec.me h3 { color: var(--neg); }
+@media (min-width: 560px) { .duo { grid-template-columns: 1fr 1fr; gap: 0; } .duo .sec:first-child { margin-right: 6px; } .duo .sec:last-child { margin-left: 6px; } }
+.lien-fiche { display: flex; align-items: center; gap: 12px; margin: 0 18px 12px; padding: 12px 14px; }
+.lien-fiche span { flex: 1; } .lien-fiche b { display: block; font-size: 14.5px; } .lien-fiche small { color: var(--muted); font-size: 12.5px; }
+.lien-fiche i { font-style: normal; color: #b7bdc6; font-size: 20px; }
+.empty a { color: var(--accent); font-weight: 700; }

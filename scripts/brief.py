@@ -1,13 +1,15 @@
 """Brief quotidien de Lincoln.
 
 Pour chaque action du catalogue (data/catalogue.json) :
-1. récupère les titres d'actualité des dernières 24 h (Google Actualités, flux RSS) ;
+1. récupère les titres d'actualité des 12 dernières heures (Google Actualités, flux RSS) ;
 2. récupère le cours et sa variation (Yahoo Finance) ;
 3. s'il y a des titres, demande à Claude s'il y a une vraie nouvelle sur l'entreprise,
    un résumé très court et une note sur 100 (0 = très mauvaise nouvelle pour le cours, 50 = neutre, 100 = excellente).
 
 Écrit data/jours/AAAA-MM-JJ.json et met à jour data/index.json.
-Usage : python scripts/brief.py [--sans-ia]   (--sans-ia : teste la collecte sans appeler Claude)
+Usage : python scripts/brief.py [--sans-ia] [--planifie]
+  --sans-ia  : teste la collecte sans appeler Claude
+  --planifie : lancement automatique du matin ; ne fait le brief qu'une fois par jour, à partir de 7 h 15 (Paris)
 """
 import email.utils
 import json
@@ -28,6 +30,8 @@ MODELE = os.environ.get("LINCOLN_MODELE", "claude-haiku-5-5")
 UA = "Mozilla/5.0 (compatible; LincolnBrief/1.0)"
 MAX_TITRES = 15
 JOURS_GARDES = 60
+FENETRE_H = 12          # une nouvelle de plus de 12 h n'est pas prise
+HEURE_BRIEF = (7, 15)   # le brief automatique ne part pas avant 7 h 15 à Paris (cron à 7 h 30 été comme hiver)
 
 # Libellé d'une note sur 100 : (borne haute incluse, libellé)
 LIBELLES = [(19, "Très négatif"), (39, "Négatif"), (46, "Plutôt négatif"), (53, "Neutre"),
@@ -93,7 +97,7 @@ def cours(action):
 
 
 SYSTEME = """Tu es l'analyste de Lincoln, une appli qui donne chaque matin une actualité boursière ultra-synthétique.
-On te donne les titres de presse des dernières 24 heures qui mentionnent une entreprise cotée.
+On te donne les titres de presse des 12 dernières heures qui mentionnent une entreprise cotée.
 
 1. Décide s'il y a une VRAIE nouvelle sur l'entreprise : résultats, chiffre d'affaires, prévisions, contrat, acquisition ou cession,
    produit, enquête ou décision réglementaire, procès, dirigeants, dividende ou rachat d'actions, changement de recommandation
@@ -155,7 +159,7 @@ def analyser(client, action, titres):
         max_tokens=4000,
         output_config={"effort": "low", "format": {"type": "json_schema", "schema": SCHEMA}},
         system=SYSTEME,
-        messages=[{"role": "user", "content": f"Entreprise : {action['nom']} ({action['id']})\n\nTitres des dernières 24 h :\n{lignes}"}],
+        messages=[{"role": "user", "content": f"Entreprise : {action['nom']} ({action['id']})\n\nTitres des 12 dernières heures :\n{lignes}"}],
     )
     if reponse.stop_reason == "refusal":
         return None
@@ -170,7 +174,9 @@ def analyser(client, action, titres):
     sources = [titres[i - 1] for i in r["sources"] if 1 <= i <= len(titres)][:3] or titres[:1]
     return {"resume": resume, "points": [p.strip() for p in r["points"]][:3], "note": note,
             "libelle": libelle(note), "pourquoi": r["pourquoi"].strip(),
-            "sources": [{k: s[k] for k in ("titre", "source", "url", "date")} for s in sources]}
+            "sources": [{k: s[k] for k in ("titre", "source", "url", "date")} for s in sources],
+            # date de la nouvelle = la plus récente des sources retenues ; l'appli la retire de « Ma bourse du jour » après 12 h
+            "date": max(s["date"] for s in sources)}
 
 
 def traiter(client, action, debut):
@@ -199,9 +205,20 @@ def traiter(client, action, debut):
 
 def main():
     sans_ia = "--sans-ia" in sys.argv
+    planifie = "--planifie" in sys.argv
     maintenant = datetime.now(timezone.utc)
-    debut = maintenant - timedelta(hours=24)
-    jour = maintenant.astimezone(PARIS).date().isoformat()
+    debut = maintenant - timedelta(hours=FENETRE_H)
+    local = maintenant.astimezone(PARIS)
+    jour = local.date().isoformat()
+    fichier = DATA / "jours" / f"{jour}.json"
+    if planifie:
+        # le cron tourne à 5 h 30 et 6 h 30 UTC : on ne garde que celui qui tombe à 7 h 30 à Paris
+        if (local.hour, local.minute) < HEURE_BRIEF:
+            print(f"{local:%H:%M} à Paris : trop tôt, le brief du matin part à 7 h 30.")
+            return
+        if fichier.exists() and json.loads(fichier.read_text(encoding="utf-8")).get("planifie"):
+            print(f"Le brief du {jour} a déjà été fait ce matin.")
+            return
     catalogue = json.loads((DATA / "catalogue.json").read_text(encoding="utf-8"))
 
     client = None
@@ -215,11 +232,12 @@ def main():
     brief = {
         "jour": jour,
         "genere_le": maintenant.isoformat(timespec="minutes"),
+        "planifie": planifie,
         "fenetre": {"debut": debut.isoformat(timespec="minutes"), "fin": maintenant.isoformat(timespec="minutes")},
         "actions": {e.pop("id"): e for e in entrees},
     }
     (DATA / "jours").mkdir(exist_ok=True)
-    (DATA / "jours" / f"{jour}.json").write_text(json.dumps(brief, ensure_ascii=False, indent=1), encoding="utf-8")
+    fichier.write_text(json.dumps(brief, ensure_ascii=False, indent=1), encoding="utf-8")
 
     fichiers = sorted((DATA / "jours").glob("*.json"), reverse=True)
     for vieux in fichiers[JOURS_GARDES:]:
