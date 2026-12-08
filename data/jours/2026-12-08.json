@@ -1,0 +1,523 @@
+{
+ "jour": "2026-12-08",
+ "genere_le": "2026-12-08T05:57+00:00",
+ "fenetre": {
+  "debut": "2026-12-07T05:57+00:00",
+  "fin": "2026-12-08T05:57+00:00"
+ },
+ "actions": {
+  "AI.PA": {
+   "prix": 195.0,
+   "devise": "EUR",
+   "variation": 0.17,
+   "seance": "2026-12-07",
+   "nb_titres": 15
+  },
+  "AIR.PA": {
+   "prix": 198.46,
+   "devise": "EUR",
+   "variation": -2.16,
+   "seance": "2026-12-07",
+   "nb_titres": 15,
+   "actu": {
+    "resume": "BNP Paribas maintient sa recommandation neutre sur Airbus et relève son objectif de cours de 210 à 220 EUR.",
+    "points": [
+     "Recommandation neutre maintenue",
+     "Objectif de cours relevé de 210 à 220 EUR",
+     "Hausse des livraisons constatée en novembre"
+    ],
+    "note": 58,
+    "libelle": "Plutôt positif",
+    "pourquoi": "Le relèvement d'objectif par une banque est un signal favorable, mais la recommandation reste neutre, ce qui limite l'effet attendu. La hausse des livraisons en novembre soutient aussi la perception.",
+    "sources": [
+     {
+      "titre": "Airbus : BNP Paribas maintient sa recommandation neutre et relève son objectif de cours de 210 EUR à 220 EUR.",
+      "source": "Zonebourse",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOU2F1NkxneTg5R1kyS1BROEIzSTFIYUUyYi12ZG95NlVwR0wtUGNuZVZhdGY0bkxTbmwwXzctX21yYWpKWDFNUDFTaUlqM1FwSUk3Q0RyOXRPdnJZWmpNcmNvaTJmT042eXRzVkVpV3ltbnhHU0VlWks1czcyRGJHZ0xycXFGSjRKYWd4SkhudUczWUVER2dpTTBWdWJfOTU3ZXNjaW15ZzZDblBGMjBSb2VjTlBUQ0lxVkFIcklrV2tPTndvUUEtaTFzSmF6cHo2S3RWM2lXQVVwd1RpUzBfUUxUQXFBVVVETk9yWnBRaEc?oc=5",
+      "date": "2026-12-08T04:43+00:00"
+     },
+     {
+      "titre": "Airbus enregistre une hausse de ses livraisons en novembre",
+      "source": "Zonebourse Suisse",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcFMta1NZaERlTENTT2lLNWpSVGNUcG1sRGtsYS04MHJfLTZSRzFUV1hZam04enlMOFRodnVQajZGV0pmbFNWV2JWZVRVbV9XajRVb2tzU24yZ2M0RVo1dFlVdF92QjA2NkpJU19ENEI2d3Ntei1oaXViR2tRQmh3bE90T1Q2S3FhOGZPbXdvWVR3aG1nNnJJeDdBNUEzLW1fSGUydTY4alNDOEdta1pxdlU2UDE1ckJ2N3c?oc=5",
+      "date": "2026-12-08T04:15+00:00"
+     },
+     {
+      "titre": "Airbus face à un défi record de livraisons en décembre : 161 appareils nécessaires pour atteindre l’objectif 2026",
+      "source": "AeroMorning.com",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNVUt1eTNtcEt0SlE3TlN5UDBJd3VyVVNieFVxQmx1Y1gxMUpGS2lFSU1hMG05eGtjNkxHREREUDlNUHBNX0pkdHdUOWw4YW5DS2hOVF81Z0JDS1VOZW5nR0d3VVVBZHNuaURfN2ZGQUNiLVYtRnVKQ1FEbTlrZ0RMcGp2TVZraFNtX0ptX2NraE9fMUJIODZUVGRkeWJsVkNrTFdBNW9mTm9wNHFFLS00YXh6cXlpaXY3Mzdmc3dDX1I4UHZjT0NjQm9iaVoxUHg2?oc=5",
+      "date": "2026-12-07T21:38+00:00"
+     }
+    ]
+   }
+  },
+  "AAPL": {
+   "prix": 349.46,
+   "devise": "USD",
+   "variation": 1.04,
+   "seance": "2026-12-07",
+   "nb_titres": 15,
+   "actu": {
+    "resume": "Apple enquête sur un scintillement PWM de son MacBook Pro OLED.",
+    "points": [
+     "Enquête Apple sur le scintillement PWM du MacBook Pro OLED",
+     "iPhone 20 Pro jusqu'à 80 % plus résistant (châssis titane, rumeur)",
+     "Production de l'iPhone Duo en ralentissement"
+    ],
+    "note": 45,
+    "libelle": "Plutôt négatif",
+    "pourquoi": "Une enquête sur un défaut produit pèse légèrement sur l'image de qualité, tandis que les informations sur l'iPhone 20 Pro restent des rumeurs à effet limité.",
+    "sources": [
+     {
+      "titre": "Apple enquête sur le scintillement dû à la PWM sur le MacBook Pro OLED",
+      "source": "Notebookcheck.fr",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdE9XSTNCN09EMl9jQVoxOXR1VFc5VHI3anAySUh6d2ZrNXVOcVBHN3lnd2JtZHlaZXV1aG03dXF5LXVzT1h5RDh0UVh6ZXhPdWZkT29VMHl3NUFFczhpQ0d5MmFBMU1MSTFZNHRMcHdZRHhWNFVscjNXelFKTlQ3RUdxQXZyU2V0VTN6aGdFVUx4Wm1zMzBDbVRXR0dTbEZralhURU5FbFI3SVV0akM4aEs1TWgxdw?oc=5",
+      "date": "2026-12-08T02:44+00:00"
+     },
+     {
+      "titre": "L’iPhone 20 Pro d’Apple pourrait être jusqu’à 80 % plus résistant grâce à son châssis en titane",
+      "source": "Notebookcheck.fr",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQT25lVzZ6ME9pLURsNk93ZDVvd28xeFpwR2REUXV4eXlYM0c1YXFPVS1hTFNsdWF0TnpYZUM4RE1wQnFOS2Jya2VLbU1JVlZHb1l6ZlozR0QwajNjNldaTXhOMjF0NHhKVktNNnNSNHRESy0yN3o2bk04SzFtTUgwVS1teGFZbHpIclR6enZFckFrS3VOMWxBLWtqZ3BtdzlJQlBVbERqNlhoRTZHa29BOWQwZVU5WnBTZEZCaWFIX3NoWjEwclBDYWN5d1J6RTF6b2tYeQ?oc=5",
+      "date": "2026-12-08T02:32+00:00"
+     },
+     {
+      "titre": "La chaîne de production de l'iPhone Duo ralentit.",
+      "source": "Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAyQmhGdGtFNklFS3ppWDlXY0FRTUtZSDhHNzNUbk5JYW5TVHJyeE5wMnlBZmwwVHZ1azhLa2lyVTBpNmFLYTZZNkhDQ2tJMTc3SmlxSEdPNEpGNm1rWHBOOTc5bWJoSmJLUF9YLUF1NWRqb3M?oc=5",
+      "date": "2026-12-08T03:53+00:00"
+     }
+    ]
+   }
+  },
+  "CS.PA": {
+   "prix": 47.15,
+   "devise": "EUR",
+   "variation": 2.41,
+   "seance": "2026-12-07",
+   "nb_titres": 15,
+   "actu": {
+    "resume": "AXA annonce un succès de son plan d'actionnariat salarié « Shareplan 2026 », signe d'engagement interne.",
+    "points": [
+     "Shareplan 2026 : succès de l'offre d'actionnariat salarié",
+     "Axa Climate crée deux nouvelles structures dans son organisation"
+    ],
+    "note": 55,
+    "libelle": "Plutôt positif",
+    "pourquoi": "Opération interne sans chiffrage connu sur les résultats ; signal positif de confiance des salariés, effet faible sur le cours.",
+    "sources": [
+     {
+      "titre": "AXA : succès du « Shareplan 2026 »",
+      "source": "Atlas Magazine",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBaaTVQcHRvT1Y1WDYwZ3BocTRseWxPOVZQX3dyeXF2QUM3amI2WTRXaDQ5eUF2UjhkZFVxQXlsQ2x6dXVkN1BZcmR3WTZpcFIxeks5VnotWU4xNHFJbVNvUmxEaVFzcFJHempBcWtpYjN3cEU?oc=5",
+      "date": "2026-12-07T14:16+00:00"
+     },
+     {
+      "titre": "Axa Climate fait évoluer son organisation avec la création de deux nouvelles structures",
+      "source": "L'Argus de l'assurance",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNeVBSVmZKZTkxdk5aR1ZkTkFBUG50eHVrUkQxbmN0NF80RTVlSURhYk1JMTFpeFdGRWxLUUpldWU1ZjR6Vkpoai1ncllCd1FpaHV5WGNpWXJXMnVveDZRTElad3h6U2RKcDQzUldDdjl1Tl9DRmtzTVFMMFRfVzFXTDgzSVpwckI5VEJJTWxxM29oRDZZVjE2cnZuYnktMWZhMTN5RHFxSUZYdmlEQk02LTRaWTVYS0JyNEdoYzdnUVZDOFJnN29iV3Rfb25CRWpqcDJUeVZoS1JJbzUzWmhrdFhBWTJzM3htMGdpdGZVazJEYks0Uk1vNndPZ24?oc=5",
+      "date": "2026-12-07T15:22+00:00"
+     }
+    ]
+   }
+  },
+  "BNP.PA": {
+   "prix": 94.24,
+   "devise": "EUR",
+   "variation": 0.79,
+   "seance": "2026-12-07",
+   "nb_titres": 15,
+   "actu": {
+    "resume": "BNP Paribas déclare ses rachats d'actions propres réalisés du 30 novembre au 4 décembre 2026.",
+    "points": [
+     "Déclaration de rachats d'actions propres",
+     "Période : 30 novembre au 4 décembre 2026"
+    ],
+    "note": 54,
+    "libelle": "Plutôt positif",
+    "pourquoi": "Information réglementaire courante sur le programme de rachat, qui soutient légèrement le cours sans changer les fondamentaux.",
+    "sources": [
+     {
+      "titre": "BNP Paribas : Déclaration des transactions sur actions propres du 30 novembre au 4 décembre 2026",
+      "source": "Zonebourse",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNOWFtbVpCVGpXTXc2MWRUMzNYUTY5OXVMU0cyUFFTZnBOOFVERVg0c2RZWklwUWFaQUVEa2ZHRFZES2ZKbkxMVWwybUFWWGtkOFJCTndoQTlxbnFweVVCZkJwRjVXalpZcWpWV1JPVHJFOER2RU8yd1UteUZEbE1jcmZ6Y0IzSm1tZjJOWlJ2cFBXTzZ0VURla3pFamZLZGpNenBiU2d2a3hFaEZkMDktc3lPSHFwcnE1ZjBBa3QtS2lBZ3k0VFZBdlhHQUljTC1NTDdyeEY3ei1NQ0oyUVhBV3hEYmRrcGExc21B?oc=5",
+      "date": "2026-12-07T17:00+00:00"
+     }
+    ]
+   }
+  },
+  "EN.PA": {
+   "prix": 45.48,
+   "devise": "EUR",
+   "variation": 0.89,
+   "seance": "2026-12-07",
+   "nb_titres": 15,
+   "actu": {
+    "resume": "Le rachat de SFR s'enlise dans les négociations sociales, six mois après l'accord, et son calendrier est décalé.",
+    "points": [
+     "Négociations sociales freinent le rachat de SFR",
+     "Accord conclu il y a six mois",
+     "Calendrier de Bouygues, Free et Orange perturbé"
+    ],
+    "note": 38,
+    "libelle": "Négatif",
+    "pourquoi": "Un retard sur une opération structurante comme le rachat de SFR crée de l'incertitude et pèse légèrement sur la perception du titre, sans remise en cause annoncée.",
+    "sources": [
+     {
+      "titre": "« On n'a pas signé » : six mois après l'accord, le rachat de SFR s'embourbe dans les négociations sociales",
+      "source": "Les Echos",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPQzVubkpEaGtxQlZubkFodTQ5S3JkSGJxTkRQVEMybVQ1VE1CaTZpV1gxd1B6MGl4VkRxU3ZHSjY4UXNBamE3NkJkODVUd1NaMHBHem40VE8zeTJaTUtGNklSbjRUNFZlTlFnaFNqOHg2RUNlcmR5VHRvZEgwX3FFb0NqSlZFMXduSGRGTnB4dHpaVmlJYWRJS25Ic1VmYy1iMWkxcVdYTTVPYmgxQzRwOFZlWFVEbTJ5MFdjdWg4dkdWTWZJX0pIeHdGT2ladVdJTnRmX09qSDUyaWNPZ3BWamM2TQ?oc=5",
+      "date": "2026-12-07T13:42+00:00"
+     },
+     {
+      "titre": "Rachat de SFR : les négociations sociales viennent perturber le calendrier de Bouygues, Free et Orange",
+      "source": "Univers Freebox",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNREVLdmhmWVQ0ZFE3UWhXbVBGR091OVRKR212cTN1dEhvc09hc255cXBCMEU0WDU0UnJCTEZxU3BfblY4Q1hZaC0wV1JKOVhnNUFQWVYzM1MtSmRieDMzWFlzcXFQR1BtSFg5Mzc0eHBVNTA4azNoT1lMZjhtYkJZdWVTaW02UUplY29TUlAxT21xYXNxeFFNWHNNbHZGcUVJSlVNUmYxd2ozYlRsbG16UzZZVGItN2tKSTNYaEZZaWRndXFYSWdCaVBGMmRRdkZ0QlB1aVJEaXRncWgwdXfSAeMBQVVfeXFMTVRuMUNMTU5rdmRzaUNkZE9NSVJuYUo1WXU1VERUUGg5a3FFbkR6Q1diYWdPNERqUlRsbzJSTUFsVUMtYUl1cnhmZUpUT2JfQ2QtTGtjVHAzWkp1ZjEtZzM2MUh0ZGE0Xy10UW0ta045VFlfY0JSTDhZVVdLUWE1d0R5QTE2WFFPRDJrMkJpNm0zOWxqdC1lM2VWSTV2bllCbW5zdkFvTUVqUW4xOHB1QUVRSWp5TXVkNEp5dklYallMdzNWM2Nvd0xiaE1yUS1tMnFsaXBybUxlSVh4cXpGTEJ4dE0?oc=5",
+      "date": "2026-12-07T13:30+00:00"
+     }
+    ]
+   }
+  },
+  "AVGO": {
+   "prix": 310.22,
+   "devise": "USD",
+   "variation": -2.19,
+   "seance": "2026-12-07",
+   "nb_titres": 13,
+   "actu": {
+    "resume": "Broadcom publie ses résultats mercredi, attendus au cœur d'un marché tech sous pression liée à l'IA.",
+    "points": [
+     "Résultats Broadcom annoncés mercredi",
+     "StoneX abaisse son objectif à 425 $ (craintes IA)",
+     "Secteur tech fragilisé par le recul de Nvidia"
+    ],
+    "note": 45,
+    "libelle": "Plutôt négatif",
+    "pourquoi": "La publication de résultats est un événement majeur, mais le contexte est incertain : un objectif de cours abaissé par StoneX pèse, tandis que les titres ne donnent pas de chiffres sur les résultats eux-mêmes.",
+    "sources": [
+     {
+      "titre": "Marchés : début de semaine prudent avant la FED et Broadcom mercredi",
+      "source": "Orange Actualités",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQNnU5NmdjdjVFaWFnU2YzX1Nnc1MyaTZsZF9JWGw4cjRXc2F5anBRbldneG5NbGJKSHNQOXJoVDg3NllNUkUwTVpER2ZyVmFZRjhNa0x6czYyWlFNLXZMaGdOa2M5RmxKUVdSOEFETmVaVVlyUUg0SmpYZWpaQjVjRHAxaDRqd3kwaTgycFZ6em5kVmxaWVRXMXVVcTh0N3NUUjRVQ0JudXllWHU4MjhiR0N2blYyRDRVaVkyVThRQlM4QVE?oc=5",
+      "date": "2026-12-07T08:37+00:00"
+     },
+     {
+      "titre": "StoneX abaisse son objectif de cours sur Broadcom à 425$ en raison des craintes liées à l’IA",
+      "source": "Investing.com France",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxORVNYQ3BMdHZsZzkyeGhZWGVMQnZZMzl1a2ZSWC13dUlSZ0hvQi1YdWhINklPQ2h1M1ZKeVlzZ2pid2VZSEZpWVp3V2JLWkliOUtwRk5lXzNlZGttUUVDbXJESjFUNDI2QlVoVnVoSWFWRTZ1ZXRkcTRnaElrRXB3ZTJYanliSXhMVXJpMzlkT1NILXdkdndwUktTSGdma3hpVzh4ekFEOGNzaGJqT0h0ZDkySDJKZU1BMjV0anl2d2pUUnFoSDhSSVE0djBPbGJJTXFnMlZBS1k4MUR4VGc1YWRYWQ?oc=5",
+      "date": "2026-12-07T14:53+00:00"
+     },
+     {
+      "titre": "Action MU à 727 $ : Fed, Broadcom et 10-Q de Nvidia tous le mercredi",
+      "source": "FinanceFeeds",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQUEQ5OFYxTlREdURrOEN3R1J0SmVaMm92QUk5QkU4bjQ4REh5cEU3cEVDOERUZnFyMTVEb3EwdWVTNVNzc0RLdTM1eHkwdFVCTFM1SkVNVVhRSllmRVJ6ZkFsX0IxVUVnNGpqQmNGTjJVSVFEd0l5T3ZmekowYUxPUVlR?oc=5",
+      "date": "2026-12-07T08:18+00:00"
+     }
+    ]
+   }
+  },
+  "KO": {
+   "prix": 96.34,
+   "devise": "USD",
+   "variation": 0.65,
+   "seance": "2026-12-07",
+   "nb_titres": 11,
+   "actu": {
+    "resume": "Morgan Stanley relève son objectif de cours de Coca-Cola à 108 $ ; RBC confirme sa recommandation d'achat.",
+    "points": [
+     "Objectif de cours Morgan Stanley relevé à 108 $",
+     "RBC Capital Markets à l'achat",
+     "Berkshire Hathaway perçoit 2 Md$ de dividendes par an"
+    ],
+    "note": 62,
+    "libelle": "Positif",
+    "pourquoi": "Un relèvement d'objectif et une recommandation d'achat répétée par RBC sont des signaux positifs pour le cours, mais l'effet reste modéré.",
+    "sources": [
+     {
+      "titre": "Morgan Stanley relève l’objectif de cours de Coca-Cola à 108$",
+      "source": "Investing.com France",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbkdhQURxMmxjbXlxTWFRcjFEVk1rVW93b1E4a3IyVnVsc3IxbTdYZTc2LW02SmdLR19XZjlUVUdpRlZ2cGRoYU95bTlGaTVsM1NydER2Rl8wZVhMLWRxWVRGcmJQRHhrd2I5SkZzeXhWVEdYNWhOc0ZGNG43YmpoT0VISjBOb0d3QVJaWks2TE1ZU0xMQlNfZTlOaXM2TXZ5a2V0OC1fdExGMVV0SFFlMENDMXo3X1FS?oc=5",
+      "date": "2026-12-07T12:15+00:00"
+     },
+     {
+      "titre": "The Coca-Cola Company : RBC Capital Markets à l'achat",
+      "source": "Zonebourse Suisse",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSXctNi03YUZmNnFCTU5tUzFJZllhOWNTYmhqaFM3LXBzQzViYmw5SDNaa3cwWF81MC1qcFJ4ekltSUktQTRad2NtRGlYSy1tWGl5UGZfWHJYa3dFVkNxLUdoRDZGd3A5TkVteXBjR2tmbEVXbkNQWlo3QkZPY3dvRkZ6eXpMdEFYT1AxZmpoS2Q4WUUxQmlhWnRwWWNheGVuSWRCS2hpOEhyWHkwYWhhTg?oc=5",
+      "date": "2026-12-07T13:12+00:00"
+     },
+     {
+      "titre": "Coca-Cola, Bank of America and Chevron Pay Berkshire Hathaway $2 Billion a Year in Dividends",
+      "source": "TIKR.com",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQajZBSGxCVWJ1d0w3YXBjZVMxS2ZNNHpLaGNCWGdmUWVtNE5BNlVoZGZOVUsxcEVjSHpaY01TUkxwcEVyT0FFQVlZZDYyMEZjeWI5RGxwRXNLZDBTUW1ndkhndkM2Mm1PTHhPaDl0UklLTWpVMzJHT0xuVXMyd1diRTNMa3R1OUx4STU4ZWdLbk8tUkRoekVvR3hxbE1NYzJyS0d4ZVdQUWtnc0FUTlhhTmMxTmRzSHF5LUJ5dA?oc=5",
+      "date": "2026-12-07T20:33+00:00"
+     }
+    ]
+   }
+  },
+  "BN.PA": {
+   "prix": 68.82,
+   "devise": "EUR",
+   "variation": 0.79,
+   "seance": "2026-12-07",
+   "nb_titres": 7,
+   "actu": {
+    "resume": "Danone mise sur ses usines pour reconquérir le marché américain du yaourt, selon Idéal Investisseur.",
+    "points": [
+     "Reconquête du marché américain du yaourt via les usines",
+     "Déploiement de l'IA, de la création produit au commerce agentique"
+    ],
+    "note": 58,
+    "libelle": "Plutôt positif",
+    "pourquoi": "Il s'agit d'orientations stratégiques sans chiffres, donc un effet modéré et positif. Le sujet américain touche directement le principal enjeu de croissance.",
+    "sources": [
+     {
+      "titre": "Danone : la reconquête du marché américain du yaourt passe par les usines",
+      "source": "Idéal Investisseur",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRk9IQzc5X3NsaGxVMDd2WHk2VzJYTTdPdVJtNzZzWFA5T3AzNkg3YlNZZU9SZ1JrVzBYeFVoZTRON2QxZkl5REh0MTUxVGNUSHNFREM2emJVTkJfcU5OZ2RtWE5WNnBaTmlSNHFnc2RrSU15a0J2YjhpMXRiUVFFNVJFRjZrREl6dm5jd3VwY3VfOTRENFR3YUVEanVCT3RKZzNtakJmOVQ0VWZtb0JJY25uMVc1VHlybXhDeE9uUlZCSEpt?oc=5",
+      "date": "2026-12-07T13:32+00:00"
+     },
+     {
+      "titre": "L’IA chez Danone, depuis la création des produits jusqu’au commerce agentique",
+      "source": "La Revue du Digital",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbFhzbHVyN2xEQk43YnlBRGYtZnc3ZFJDY0xicGdPeGpFM2luNE9INW92SndraE9PSlhsdFhpSXFOWk9qRWFBYUp0UmkwSTJlNG1PejRDelVvWWxOX0g2UlFCZ2lxTnVyUE9NX2VvV3lXbTlKZHhJTWVackpjM2luR0Rpb24wb2JqRTM3Szc3bTJpTFRVSUxtRnlrR2ZZbXVtLUhSb1V2cVFjTElq?oc=5",
+      "date": "2026-12-07T17:22+00:00"
+     }
+    ]
+   }
+  },
+  "HIVE": {
+   "prix": 1.3,
+   "devise": "USD",
+   "variation": -3.7,
+   "seance": "2026-12-07",
+   "nb_titres": 15,
+   "actu": {
+    "resume": "HIVE a publié son 2e trimestre fiscal 2027 : chiffre d'affaires stable malgré la baisse du bitcoin, activité GPU en hausse.",
+    "points": [
+     "Bitcoin en baisse de 27%",
+     "Chiffre d'affaires quasi stable",
+     "Activité GPU en croissance"
+    ],
+    "note": 55,
+    "libelle": "Plutôt positif",
+    "pourquoi": "Les résultats trimestriels montrent une activité GPU en progression qui compense la baisse du bitcoin, ce qui est un effet net mais modéré.",
+    "sources": [
+     {
+      "titre": "Bitcoin Fell 27%, Revenue Barely Moved: Inside HIVE Digital Technologies' (TSX:HIVE) Two-Engine Quarter",
+      "source": "kalkine.ca",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNMnNOdU5QempzQXpOUVVReXFNWHgwT0pZeDlxU0dkRENQb1ZmQzRZNUVRX3JSOXJMZ0x3MC1Yc0xWdi1JS0lENlBKZ3NCRmlLNTZvUVo0a3BXbEc0YzgybzdrNHRjd2QyaEQ5eFlrcWtSSDc1WGNhLU92MmM2YjhFM0l0cmZPdDRaTFBKczdxQjhmUTJfOWhSaWNCWlpQX3NPLXhJYTlBbFlrZzFPZnBIRXRLZFh2WlV0Vmg0SzJZVXA2ZmJiUGYxclo5MA?oc=5",
+      "date": "2026-12-07T16:45+00:00"
+     },
+     {
+      "titre": "HOW Did HIVE Digital Technologies Perform in Fiscal Q2 2027 as Its GPU Business Grew?",
+      "source": "kalkine.ca",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZGhzdU5PYXhaQmRJdU1Rd0NWaGlrM3ZuX1RITzU1OTkwYU04aDhiRC1SM1pYYkladE0xbU9WQjRjeHV5cWdhUjFleERwQTVRanFZbzN4Nkd2dVk5VkRQRFBEWUN2QlNPc3hQY1FZdG5pVG9tUmVHM2RZSHVDdTlIbzlsbXlCVGp4NFZUUWlfTklWbkh5cmlBeXJZdjV3ZTdTV1F1c2FhZUlYSVpoUjgtelpycHRobXBvMlkw?oc=5",
+      "date": "2026-12-07T10:31+00:00"
+     }
+    ]
+   }
+  },
+  "MC.PA": {
+   "prix": 399.0,
+   "devise": "EUR",
+   "variation": 0.05,
+   "seance": "2026-12-07",
+   "nb_titres": 15,
+   "actu": {
+    "resume": "Deutsche Bank Research n'est plus positif sur LVMH, un changement de recommandation d'analyste qui pèse sur le sentiment.",
+    "points": [
+     "Deutsche Bank Research n'est plus positif sur le titre",
+     "Challenges (filiale médias) : 20 postes supprimés en un an"
+    ],
+    "note": 40,
+    "libelle": "Plutôt négatif",
+    "pourquoi": "Un changement de recommandation d'analyste pèse sur le sentiment, avec un effet modéré. Les suppressions de postes chez Challenges restent une information secondaire.",
+    "sources": [
+     {
+      "titre": "LVMH : Deutsche Bank Research n'est plus positif",
+      "source": "Zonebourse Suisse",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOV3hRRmV5VEpfY0laUlZLZ0F4RWMxUTdGUkdZX1BfYllZNTNJSldFTHZieU5KZUx6VTR3di1NTHpNSW8wVDR0cGlBOWNvaWdWTXhuMzZWVmh5aDlyX2JGTGZTUkdtX3R5RTdmTTFyYlFTTmhSam1LSUhkQjBvd0hOa25OaEZxY3BkTUF4X3V1SWRlU0RfNkU5Znhva0gtV3dkWlg3bkx1LXFjQQ?oc=5",
+      "date": "2026-12-07T14:03+00:00"
+     },
+     {
+      "titre": "Coup dur pour Bernard Arnault : 20 postes supprimés en un an... Les salariés du magazine Challenges inquiets \"pour leur santé et la pérennité de leur titre\" après le rachat par LVMH",
+      "source": "L'Indépendant",
+      "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNMUcybTY4UmtLeWlWTHhaRTBmQW96aFVsSDlFTVl2ams3cG9GLUtoUEVreG1GOXV0RlR6QnltaU9XejRfV3U3U3IxYU5ZYW42dFJIa0pvOUpJX3RsNFJ0YzdBMXVEMlBIdTlSQUFNUVJIby13MlhXYzAzWDRmQzFXWjVvaUlIS0tDd3BSTG1UTnM0MDBlbVhVZ1ZDa215eHV0WnVKVjF4TWhWNkxMRnNMYWxka1dOcmhQZmpkZHZ5RTg2TXpISmM0RURCaFdlaGdRUlo4U1c5N09uN2ZYTHNqMVNPUzVMVVdsWV9iV2hadGRPa0lZUWNOZTRYX2ZoRGRxNkNnZlBwemhYQnRMN3p2dWJQX1hUYWpyXzd1Y3pXajZpYm9JRmgwSg?oc=5",
+      "date": "2026-12-07T17:56+00:00"
+     },
+     {
+      "titre": "Un an après le rachat par LVMH, la rédaction de Challenges réclame des moyens",
+      "source": "The Media Leader",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMU15TFVTRW9kY1BjdUd5SUJHYV9IYkpTUlVBQjc2MG9GdTBuY2t3cEtucDVQQ2p0U01FN2VMYl90UDRidEg1aTcyYzE3eHhVZHhYV0FRNG03UjdnRVJxRzk2elJtTjNVTGR6VFNIOHhob0ZTU2s5SC0taW9nZUpQN3ZIQ0ZELUpwcnB5X29UUEkybW9tcDJEV3VMQUp0MVl1LWZGSmd6SUZEUWc?oc=5",
+      "date": "2026-12-07T22:52+00:00"
+     }
+    ]
+   }
+  },
+  "NVDA": {
+   "prix": 130.87,
+   "devise": "USD",
+   "variation": -5.72,
+   "seance": "2026-12-07",
+   "nb_titres": 15,
+   "actu": {
+    "resume": "Un dirigeant contredit Jensen Huang au sujet de Megaspeed.",
+    "points": [
+     "Certains administrateurs veulent reporter le dépôt du 10-Q",
+     "Un dirigeant contredit sous serment Jensen Huang sur Megaspeed",
+     "Nvidia engage l'avocat Neal Katyal pour défendre Jensen Huang"
+    ],
+    "note": 40,
+    "libelle": "Plutôt négatif",
+    "pourquoi": "Les doutes sur la date de publication des résultats et les contradictions sous serment créent une incertitude juridique et de gouvernance, ce qui pèse modérément sur la confiance des investisseurs.",
+    "sources": [
+     {
+      "titre": "Certains administrateurs de Nvidia veulent plus de temps pour le dépôt du 10-Q",
+      "source": "Investing.com France",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQZ1BTYlNFWm1MX3BzRm1tM0dqSmlLN0o2RlhJLWdXX3hvVkozejMwSFNRQXdlVWNYOFd0TFVTMFZETEVVNGJZbmJqX2pHcTltU1JzVTJ3NVprVVNOVVlqVWU4bFJySVlrZmQ5Z1d5cnJCV3hvc0hNS245aFhySHEzb2dmYjh5ZmQ1anpKSTctb3k3ZmhQNjEtWUlJN2hhc2tZbnFMRXA5VUFQYlctZ0lBWl9Eblp3SVVZUmNKOWh3UDJvc1BHT29CNDlwQ2djUQ?oc=5",
+      "date": "2026-12-08T02:57+00:00"
+     },
+     {
+      "titre": "Un dirigeant de Nvidia contredit sous serment les déclarations de Jensen Huang sur la société singapourienne Megaspeed",
+      "source": "Ouest-France",
+      "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxPVWRkRmtKaldtWkZfalBXR2YxbWdfYjVicGpQSDVNSjQyblk3dFpvb2pPbWFuSnhmNnJWQjlic1VQWjlDUDdCSkJ3ZlJjajB2LURsVWpyWHc4cUVHbmIxemVEdEhObV94VGpqdERrUklxZy01MzRWRUZUaWdQaGFuU194cjYtV1ZxYmQtOXFsUFdQN0VCb3dxbWVPNmlPRGhjbElxaHdjRHNnOUhOQ0FlVGlabzJ5bWloZ29JcGMxcFBRZ0I3azl0ZEE2OWRxejlhXzBnVVV2NmtOWXdTN1FHcXE1MFphNzd6ZV9GdEpwVlJ0R3BLMC16blVHOVNzOWZ2M1dEU0V2a3htZDcyMF9ueUJJeVhDYzJkLVBLczR5NndhZVhCRGRvU2RCZkRiSW13dTl0TmRmUS1oT2RzVzJzVw?oc=5",
+      "date": "2026-12-08T00:49+00:00"
+     },
+     {
+      "titre": "Nvidia engage le célèbre avocat Neal Katyal pour défendre Jensen Huang.",
+      "source": "Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPaFY5a3Y3OG5iWFJMZy04MjZOeUFSYW9QcjBSVVRaR01OUjVpSlNjNGh4ZGVDRDFxODZ4Z3hXa3JoN2pRRkFoZllxbXBJY3ptZm5RNkNfcG9qeHZmbUJWMUcxVFFhd2E4NF9CWHpISGNtdGZfanlqNmZ4TnNjWXRhRnRjVXQtU3N3Z0NabklZYU4?oc=5",
+      "date": "2026-12-08T02:55+00:00"
+     }
+    ]
+   }
+  },
+  "ORA.PA": {
+   "prix": 15.38,
+   "devise": "EUR",
+   "variation": 2.71,
+   "seance": "2026-12-07",
+   "nb_titres": 7
+  },
+  "SAN.PA": {
+   "prix": 99.02,
+   "devise": "EUR",
+   "variation": -1.41,
+   "seance": "2026-12-07",
+   "nb_titres": 15,
+   "actu": {
+    "resume": "Sanofi avertit d'une pénurie mondiale de Xenpozyme, un traitement, jusqu'à la mi-2030.",
+    "points": [
+     "Pénurie mondiale de Xenpozyme annoncée",
+     "Durée estimée jusqu'à la mi-2030",
+     "Impact possible sur les revenus du produit"
+    ],
+    "note": 38,
+    "libelle": "Négatif",
+    "pourquoi": "Une pénurie d'un médicament de spécialité prolongée sur plusieurs années pèse sur les ventes et l'image de Sanofi, sans effet massif sur le groupe.",
+    "sources": [
+     {
+      "titre": "Sanofi : avertit d'une pénurie mondiale de Xenpozyme jusqu'à la mi-2030",
+      "source": "Boursier.com",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOS1FCR3NEVUdURUZsaWJPQ3ZISFRLdGhVQ00wY2JBcG9uZDNENHp6djBES3BYTzlnSS00UlZ5UnktY0pIZUUyNEk2LUI5SVBEX21MWXowRlJqUTR6bWxrSVV4aFdCUXhBeE9rMVZzQUxldkd6aG5VVUI5QTFROE13ZXpLUi1jRjliR0dFNXpyX3dvMnQ4bUsybnVTNkVSb1FoWkdZdTNzZmhkbFlqWS12dmxzdWlPMFYwNFpyek1hZEE5dEhaLVVER0dB?oc=5",
+      "date": "2026-12-07T15:42+00:00"
+     }
+    ]
+   }
+  },
+  "SU.PA": {
+   "prix": 228.05,
+   "devise": "EUR",
+   "variation": -4.14,
+   "seance": "2026-12-07",
+   "nb_titres": 15,
+   "actu": {
+    "resume": "Bruxelles a tranché sur l'opération Schneider-Legrand, parmi cinq décisions marquantes en concurrence.",
+    "points": [
+     "Décision de concurrence rendue par Bruxelles",
+     "Opération Schneider-Legrand concernée"
+    ],
+    "note": 52,
+    "libelle": "Neutre",
+    "pourquoi": "Décision antitrust touchant une opération du groupe, mais le titre ne précise ni l'issue ni les conditions, donc effet probablement faible.",
+    "sources": [
+     {
+      "titre": "Schneider-Legrand, Alstom-Siemens… ces cinq décisions marquantes de Bruxelles en matière de concurrence",
+      "source": "Les Echos",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPdG5iLXg1cDNMblpKTy1Ua2E1aGtVWTdiTFc3WHBZb0pBNDlLcExwMDV2RDhCa2NELWhTVkUzRkcxSGZtY2lwTjFVWnFIY20zaHB6QjZBbGYwamFQZUdQZDJsSFhSN2Z2MEIwaUxzcVFzR25NWHFWRTNVMWFjMDRLcl9ibTlGM2djejZieFpkWklIRzF4eVJGbFNiUDJXZ0NieDIyT2hxd3BRRGdRaXJIVDNLMS0yRWc5RTAySWhLQl9lTWw0VS1xdy03MHd4UjFzeVNiVl9KdlRsb1Bwa1M2SjJJbGJMaVUyWUYta2twVENWWk9pNTRQUGZqQzBDZw?oc=5",
+      "date": "2026-12-07T17:12+00:00"
+     }
+    ]
+   }
+  },
+  "TTE.PA": {
+   "prix": 81.05,
+   "devise": "EUR",
+   "variation": 0.16,
+   "seance": "2026-12-07",
+   "nb_titres": 15,
+   "actu": {
+    "resume": "Le PDG menace de geler ses licences éoliennes en Allemagne et de poursuivre l'État.",
+    "points": [
+     "Gel possible des licences éoliennes allemandes",
+     "Poursuite envisagée contre l'État sur les futures règles éoliennes"
+    ],
+    "note": 36,
+    "libelle": "Négatif",
+    "pourquoi": "Menace de gel de projets et de procédure judiciaire contre l'État, ce qui pèse sur la visibilité de la branche éolienne allemande. Ce n'est pour l'instant qu'une déclaration du dirigeant.",
+    "sources": [
+     {
+      "titre": "TotalEnergies pourrait geler ses licences éoliennes allemandes et poursuivre l’État au sujet des règles éoliennes envisagées, selon son directeur général",
+      "source": "Zonebourse Suisse",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNd2dXckVpTThlclV4YV9qYkhDUmhYWGdyNExZMFNlemUyOEVmd24zS252RGdHdG9XOXNDa2ZiVVFRaGdSaFdQWmZuazUweHVUV0ZRWTdMNUxRWlp5c2dpM0lSdXVPS2xBUWZ0WkRmU3lxc2JsektrZGl1WkJsTzBNdk5HNFJmUi1TOTUzSGoxS29uYXhoT0lyVzVHMHc1aTFjT2EzMEQ2RVZWUGxfOUcxb1Z3WEpMUXVLLU5kZnk5LXFic3VNczJSM3dhM29lRFFtRXdIcVBWV0k5ekV4MjU5OHc2WG9INWVkaXkxMXc1cGc?oc=5",
+      "date": "2026-12-08T05:51+00:00"
+     }
+    ]
+   }
+  },
+  "DG.PA": {
+   "prix": 118.2,
+   "devise": "EUR",
+   "variation": 0.13,
+   "seance": "2026-12-07",
+   "nb_titres": 15,
+   "actu": {
+    "resume": "Vinci Energies rachète l'américain Infratech, spécialiste des réseaux électriques.",
+    "points": [
+     "Acquisition d'Infratech finalisée",
+     "Renforcement sur les réseaux électriques américains",
+     "Montant non précisé dans les titres"
+    ],
+    "note": 58,
+    "libelle": "Plutôt positif",
+    "pourquoi": "Acquisition ciblée dans un marché porteur des infrastructures électriques, effet positif mais modéré faute de chiffres communiqués. Vinci Energies est une filiale de Vinci.",
+    "sources": [
+     {
+      "titre": "Vinci Energies finalise l'acquisition de l'américain Infratech",
+      "source": "Bourse Direct",
+      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNX2JISVQ0ODlzSXVVenh2bkVFRVhMQlliLXRHTnB0YkxHbjBPSzRXRkthazFkb3FjZ2Y5TU1EWFF0STRIYkM4RHdPVjc5bndiZFU1NEdvRVJhQWpuY2ZFQTNRNng1cmRJQUFON1FNYThOUU1tRzVSdkRnNzJKMWdaUDZtaWpldUQyV2NBLU0zNG9MSUhJU1I5QmJZOGl5dHVYMVFEQmt1R2FHSjhlU2RBaTBvWUE5cnc2bzcxdjN1MXdfWlZINEJsa0VoY0NXUlZPd0VuT1owTzhhNnQ5Z2cxUzE5LU1tSTZHSlpLUU1YSXpORVdOLWZNVGNaa1Z1UlNPTTRYbU5tSXRCdFUxZzlCeQ?oc=5",
+      "date": "2026-12-07T16:56+00:00"
+     },
+     {
+      "titre": "Vinci Energies boucle l'acquisition de la société américaine Infratech",
+      "source": "Boursier.com",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPbzdfaEZfNUg2aGpYNGlhLWNaQ1dyTk5HWHQtZlFaQjlGNDc5WjFLRTMyY1RwUi1PUkl3SXd4blJ0OHJySHhvQUdjYVhURFVBZzZzZDlyS1Q0b0hLaTdfWDJjRXliN0lGMEZCRFNZVXBKQXk2YWwwN2hpR1daYW4yQzVxNHQzN1ozOThfdWtRSWxOTFl1SWI1cmpaakFZNGVMRjh2M0NuLUNMWDNyNDB0OTVJLW5VU0ZScVZYM1U4U0xDc19OckNBbGViTQ?oc=5",
+      "date": "2026-12-07T16:47+00:00"
+     },
+     {
+      "titre": "VINCI Energies a finalisé l’acquisition de la société américaine Infratech",
+      "source": "Yahoo Finance France",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbkZKMHRYWGwteDJ0UUZQUy1sdnU4QjVPZUpQNm9xRVVXMDhXM2lDYi1MQ0RQVHVzSjR4Q2xoVXlrNlVyMDB5azQ3Q3RqLUhTNE1rSmZFbFkxTE1zbUNWdkhxSXZVTG9kVm80XzVkYUttY1pZMFVzdnJPMjgxS0JPNkhMREhNZHdtVllWV0R5Y1Zkd0xULTFKQ3gwM19Jdw?oc=5",
+      "date": "2026-12-07T16:45+00:00"
+     }
+    ]
+   }
+  },
+  "V": {
+   "prix": 433.56,
+   "devise": "USD",
+   "variation": 0.6,
+   "seance": "2026-12-07",
+   "nb_titres": 3
+  }
+ }
+}
