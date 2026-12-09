@@ -1,0 +1,540 @@
+{
+ "jour": "2026-12-09",
+ "genere_le": "2026-12-09T06:30+00:00",
+ "planifie": true,
+ "fenetre": {
+  "debut": "2026-12-08T14:30+00:00",
+  "fin": "2026-12-09T06:30+00:00"
+ },
+ "actions": {
+  "AI.PA": {
+   "prix": 193.86,
+   "devise": "EUR",
+   "variation": -0.21,
+   "seance": "2026-12-08",
+   "nb_titres": 13,
+   "actu": {
+    "resume": "51 emplois supprimés à Sassenage via un PSE, qui suscite une vive opposition locale.",
+    "points": [
+     "51 emplois supprimés à Sassenage",
+     "Plan de sauvegarde de l'emploi contesté",
+     "RBC maintient une recommandation neutre"
+    ],
+    "note": 42,
+    "libelle": "Plutôt négatif",
+    "pourquoi": "Une restructuration locale de 51 postes pèse peu sur l'ensemble du groupe, mais le conflit social ajoute un léger risque. La recommandation neutre de RBC confirme l'absence de changement de view.",
+    "sources": [
+     {
+      "titre": "Air Liquide. 51 emplois supprimés à Sassenage : vent de fronde contre le PSE",
+      "source": "Travailleur alpin",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbVVsUXdVYklPN1pYZmpfelNOOVFJLVdEQTNfUXg4SktxYUx2ckdieXdaOFNOYjFZaDNTM3hhUnZHN0h0ekZ1aW5ERFpNdjd2V2dET2loRDV6eDR6ZnhMdHBLS1RQbld5MUF3dXJFTGtjX3ZScDd2dUdFTW1MSjJBVnNtUEU3VVdURXp2bWJQbGl4U0NPS1lsakNkQzBEMDl5RHl5S0Y5eS1SSVdQXzBMc2h6dFg?oc=5",
+      "date": "2026-12-08T20:19+00:00"
+     },
+     {
+      "titre": "Air Liquide : RBC maintient sa recommandation neutre",
+      "source": "Zonebourse Suisse",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVlNfYTFHNkNsNlJRRFlRUFNVTEFBT2haTTdxUmNtLWpsUXBTLTVjQjZvOWoyaDdRaEM0V2xaWGkxLWZ0cDZTc0N2WEZoYzNrNGt4alBJQ0xHaE9PanBxc0dJUDRtYzhCMmVpNTBqNFo2N2VkcUtBV0haOFRKaHZ3Y01yRjR3Q2tGNXRVWm5Jemlaek9oMmM5cEV0d2FqTDRrT3hOcWMyWUplb1dmMTRF?oc=5",
+      "date": "2026-12-08T14:31+00:00"
+     }
+    ],
+    "date": "2026-12-08T20:19+00:00"
+   }
+  },
+  "AIR.PA": {
+   "prix": 196.78,
+   "devise": "EUR",
+   "variation": -2.03,
+   "seance": "2026-12-08",
+   "nb_titres": 15,
+   "actu": {
+    "resume": "Airbus signe une commande de 150 A321neo par flydubai pour 24 milliards de dollars, et 63 Airbus pour China Southern.",
+    "points": [
+     "flydubai : 150 A321neo pour 24 Md$",
+     "China Southern : 63 Airbus avec moteurs CFM LEAP-1A",
+     "Plus de 500 A320neo toujours immobilisés (moteurs)"
+    ],
+    "note": 68,
+    "libelle": "Positif",
+    "pourquoi": "Commande majeure qui renforce le carnet de commandes, mais les immobilisations persistantes de A320neo pèsent sur les livraisons et la rentabilité.",
+    "sources": [
+     {
+      "titre": "Airbus fait tomber un bastion Boeing : flydubai commande 150 A321neo pour 24 milliards de dollars",
+      "source": "Air Journal",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOTDF4bzg1X1E3R3VzenZXaG1NcDR1eVdlVFVfYU9VQkE1cjZscjZ5dlJBdkpoS1NuY0Z4ZDZwM0c5WHhobVYxdnlsTmRFNFFLLUVRQnlYVjhTXzl5cFRJQUNfM3FtN0prOW5LZlg5MXFHOHkxaVRJS0d4OXRzWk1TOUZ1NnN4cUlPTlUxSVFROW5xNVN6NkQ2WTlHNE03X256WUphWXltdUg5OC1MUi1OV3hJc3VtY0w3WG96bXlaUmt6d0VQQnBObW9NMjZQd21NV2FOM0QxQUx5aDBQVXlB?oc=5",
+      "date": "2026-12-09T06:00+00:00"
+     },
+     {
+      "titre": "China Southern Airlines choisit le CFM LEAP-1A pour 63 Airbus",
+      "source": "AeroMorning.com",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQQmw1d2VxeHRab2kzTnF1dlpuOWN4SlRkNHN2LTBhbGNsOXFJaTdLRFZkVF9vczl1aTkyVFduT0ZIT0dGaE1yYktJQTVXV3dvUHlyeDBpN3FjT3l0X1E0MlBFVXBLeDRrcGtYWURGd01jbmJld05zMjQ1T0NjSEJhZzlTVEY0TjdzQXp6STNRNnJpMk03OUg5d1dsU3dtamhDTjZaSnJZWThjc1VUUjUwRGVYeHJiazlOMFdHOWpUTTZqRkEwY3Y4dF9IOHQxalVZWnZSUHRYd1lLNjJPNXF6Ti0wVDcyTEZx?oc=5",
+      "date": "2026-12-08T17:38+00:00"
+     },
+     {
+      "titre": "Airbus : toujours plus de 500 A320neo immobilisés au sol en raison des problèmes persistants de moteurs",
+      "source": "La Tribune",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOTE1hbHdSNVNGeGFNdEZSUGlBZjVMTWtmZnBvNjkxenZKR2NJMGJ4blpncU91SVE3bkEyQzNYeTNWakJOSGFUdkRhZldQV3JCWXIyZjE4ajJLYUtYSUs4TkJhalIzcHRWUTJQMWs1Z284c09kcjg3YWUwYmV6Z1pnaktMZkdVbU15SlVtUGRkcWtkWG54WjQzOGpfLTY2ZzV0XzQyNzB0ekVIRklGUlNlcGdGT0txajZQNk9qMlBMYWdBRER0MkhlZ19KbWFDMjFDZjRkV2FaNmVtMGRqZ1dwZVRDeXg4MGtWckZuSFBFdUpwSlFH?oc=5",
+      "date": "2026-12-09T05:30+00:00"
+     }
+    ],
+    "date": "2026-12-09T06:00+00:00"
+   }
+  },
+  "AAPL": {
+   "prix": 354.05,
+   "devise": "USD",
+   "variation": 1.31,
+   "seance": "2026-12-08",
+   "nb_titres": 15,
+   "actu": {
+    "resume": "Apple vend désormais des batteries pour réparer ses claviers, souris et trackpads Magic.",
+    "points": [
+     "Batteries vendues séparément pour les accessoires Magic",
+     "Réparation possible par l'utilisateur"
+    ],
+    "note": 55,
+    "libelle": "Plutôt positif",
+    "pourquoi": "Nouvelle de réparabilité et de service, favorable à l'image d'Apple mais d'impact financier limité sur le cours.",
+    "sources": [
+     {
+      "titre": "Apple vend enfin des batteries pour réparer les Magic Keyboard, Magic Mouse et Magic Trackpad",
+      "source": "iPhoneSoft",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTEtZWjE3ZXZmaHc0LUs3c1pPbW9rN0p4Y0hMam40aVIxOGRlX2RtS1pPdE9jVm11ZGpfSXV5VlZrQWNId29aU2pVUERCN0UwSmRFSS1ZZ2hDZV9NT3RGVmZBOTJ2NXV6WkFkUGFFV3c5N2k4Rk51elhOTUhrWW1ocHhMMFB2Z3RFbUNQMnZZeXRCMXBXY3EtdmFWLWtBUGc4S195emxfZw?oc=5",
+      "date": "2026-12-09T00:50+00:00"
+     },
+     {
+      "titre": "Vous allez enfin pouvoir réparer vous-même votre souris et votre clavier Apple",
+      "source": "Mac4Ever",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRnJqOEZSeEVNelZ2emRKY0tYUFZaR21QOHJDaW1USFA4MjEzREQ2R2ItcjRIWGlCQkx6T2I0V3hqZXlOQ1A2UFp0azNHQ1ROYWluRWR4bG9seW85OWl0Z2p3aFdjWEp0TW1EcDJ1ZWF2bWZZTzRqYzhEMWpUOXJXdjU5VWtVNDNPU2VwOU1pbDBFX0J5aGxJS2Z4OS1idHNuZ2hIdThIa0xTQlFENUhERGJTbkczRWRh?oc=5",
+      "date": "2026-12-09T06:21+00:00"
+     }
+    ],
+    "date": "2026-12-09T06:21+00:00"
+   }
+  },
+  "CS.PA": {
+   "prix": 47.57,
+   "devise": "EUR",
+   "variation": 2.54,
+   "seance": "2026-12-08",
+   "nb_titres": 14
+  },
+  "BNP.PA": {
+   "prix": 93.88,
+   "devise": "EUR",
+   "variation": 0.47,
+   "seance": "2026-12-08",
+   "nb_titres": 15,
+   "actu": {
+    "resume": "Christophe Genthon nommé directeur aux Antilles-Guyane ; Su Yang promu Chief AI Officer de CPBS.",
+    "points": [
+     "Christophe Genthon nommé directeur de BNP Paribas Antilles-Guyane",
+     "Su Yang promu Chief AI Officer de BNP Paribas CPBS"
+    ],
+    "note": 50,
+    "libelle": "Neutre",
+    "pourquoi": "Changements de dirigeants dans des entités du groupe, sans effet financier chiffré attendu. Les recommandations de BNP sur d'autres sociétés ne concernent pas BNP elle-même.",
+    "sources": [
+     {
+      "titre": "Christophe Genthon nommé directeur de BNP Paribas Antilles-Guyane",
+      "source": "guadeloupe.franceantilles.fr",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQUm5GWU5MWkl4b2JKaHd2cnNVbm1icVBGR1ZNUkpWbTlrY0pRMFk5VlB1RjlObjluUWZMQzdPQ1M2NEdoczZveGJKY2tsQm55MVVJVHBvZEFWRV9JQ0wydnZYT3Iybktjc1FXMDkwVUFKdXZfSHRZa0xaNnRLcWlrMGY3NVVpVVREYzMwNGZQdmV1Y0J6TmdmZlIyckUzelhDWVgwcGdGeGE0eTRIbkNJUzJUd2NuQS1BWnJ1V3VjR0x6dUJMNHZZTHg3ajFnRGh2alJz?oc=5",
+      "date": "2026-12-09T05:36+00:00"
+     },
+     {
+      "titre": "Su Yang promu Chief AI Officer de BNP Paribas CPBS",
+      "source": "https://www.republikgroup.com/",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNbm1fMmFLdDRYRzk1dHRpR2JvWllLME9tX1BTWndDdDdGUnhWeGZDN2Z0bFdhektNQkE4VVcxcU10TURpZ0REOTkxQXJPbUpXVkdzNzBnX1BKLUJGZVEzRk1VbHQwemhlclNrMTY1MWtibFJGSWVrTmI5WF9NMmpDQjFndlNMZUx2eWhMV0FTZWNqak00TjIteFhhUVBpSHVDUnJGRlMxY3AxdExvOHlub01Yd005Umd0c1RneXZ6UXViZkJS?oc=5",
+      "date": "2026-12-09T05:33+00:00"
+     }
+    ],
+    "date": "2026-12-09T05:36+00:00"
+   }
+  },
+  "EN.PA": {
+   "prix": 45.5,
+   "devise": "EUR",
+   "variation": 1.77,
+   "seance": "2026-12-08",
+   "nb_titres": 12,
+   "actu": {
+    "resume": "Test concluant d'une IA d'Ericsson sur la 5G de Bouygues Telecom : débits en hausse de 13 %.",
+    "points": [
+     "Débits 5G en hausse de 13 %",
+     "Déploiement prévu en 2027"
+    ],
+    "note": 57,
+    "libelle": "Plutôt positif",
+    "pourquoi": "Avancée technologique positive pour le réseau de Bouygues Telecom, mais effet limité sur les résultats, le déploiement n'étant prévu qu'en 2027.",
+    "sources": [
+     {
+      "titre": "Bouygues Telecom a testé l'IA d'Ericsson sur son réseau 5G, avec des débits en hausse de 13",
+      "source": "lefilia.fr",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPb1ZlaGNFNU5VYmZSVTJFaGxQUExzY2VyMVVmSE03QVd3Vkp5WmhMajZpMEVfbjNJRG5iVGhrekFuTEt5eC1EOVNXUjFGeXNtY2gzS01fZ2ZtRDBZa094VW0xVDUzNnp6WjM1aEVmM0F5TVVyLTBobGZMQk1RQzZXc0lqSXM5aGdlZmV1NUFwUkN4RnBUNzVTcWg3bTZ3VEZfTE42UGpYSFU4elNHNUVuSnVNeWdIYlVHdWk4U3ozb3dRZUFEdmZwQw?oc=5",
+      "date": "2026-12-08T14:34+00:00"
+     },
+     {
+      "titre": "Bouygues Telecom et Ericsson ont testé une IA logicielle qui accélère la 5G, déploiement prévu en 2027",
+      "source": "lefilia.fr",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOOHZRblh5bUZVYjJWelBhR003cVZodDBGbF8zT2lmWWE0X01TX0hMN1VBSXBYWGd1UFhwZmNOaFo3T0dCMTJoUGxKQ0IyYXM2QUt3a0lKVnFfbkZmd1FsSGhFcU9hWDBrZzIwS2dPQkxyMHNOX2ZXc29EY0lDNjlBY3daMzAtVDdUc0lSRHlCMkczUFJvejA0WGc2dGoxbEZwZ3ZDdU0zYW51NXZUSTdoanBxME1Vc3hxLUdtTXM2YlFDWGJhMDhoYXlXbDQySXF2dXNqQkFvMA?oc=5",
+      "date": "2026-12-08T14:30+00:00"
+     }
+    ],
+    "date": "2026-12-08T14:34+00:00"
+   }
+  },
+  "AVGO": {
+   "prix": 312.04,
+   "devise": "USD",
+   "variation": 0.59,
+   "seance": "2026-12-08",
+   "nb_titres": 8,
+   "actu": {
+    "resume": "Broadcom publie des résultats trimestriels en hausse de 94 % de chiffre d'affaires.",
+    "points": [
+     "Chiffre d'affaires attendu en hausse de 94 %",
+     "Résultats très attendus, valeurs IA sous surveillance"
+    ],
+    "note": 62,
+    "libelle": "Positif",
+    "pourquoi": "Une croissance annoncée très forte est positive, mais les attentes sont probablement déjà élevées, ce qui limite l'effet net sur le cours.",
+    "sources": [
+     {
+      "titre": "Résultats Broadcom : un chiffre d'affaires attendu en hausse de 94 %",
+      "source": "XTB.com",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNaEIyWmgyZHoyOWlCUndmVXpyVnpCRDFCSmNINmlLdXVJSF9qQmFSa2IxaUZtdW9HOWpSQVFzWVlmSjlqNUxRNTNoUlNaM2R3VlFzX2c3aTloY1ZGRUxydks5ckJPOGxnVGZDMmpsYXlVWXA0akkzbmRYWmwwMlVnT1N1UlJERWIyRU1MSA?oc=5",
+      "date": "2026-12-08T19:00+00:00"
+     },
+     {
+      "titre": "Les résultats de Broadcom vont-ils relancer les valeurs de l’IA en bourse?",
+      "source": "L'Echo",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWjl4eDlEdnpHN0VRQmozaUtvZ2E3eDB3QzFNa3NzOHJtT3FlRS0wTDYyVDlXdVI1OG9NSGtudGNIMHUzaXV1ZFhQb1ZZT0wxMHN6MThJdDJpaFBMNm10WVlpMjJCVVBnRkprLW5PVTRjVnlYLUlDTktMWGgzamNtbmR3S25HeW90UjNUWXI0bkwwZElmS1FBOWIySGlkUkhTM3llQ3E5SEl1Z1F0cFhIUzlsVy1MUEp5X1RCY21zb1RJQjNpMThCek95TUVkQQ?oc=5",
+      "date": "2026-12-09T04:02+00:00"
+     },
+     {
+      "titre": "Adobe, Broadcom, la Fed... Ce qu’il faut suivre ce mercredi 9 décembre",
+      "source": "L'Echo",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRnRmUHVpNTFXLUpndzg4ckJpRXo2d2o1N1dXNGFZTUEycmRPZUlrNXYya1RpcVQ0SXJLSmdDaFJIVGs2OVVWRWRmYUdoam9Vc0FGWmtDeFRUeWhxamlIRmhMNF91VnBWSlU0bHRxUmhCOGFVZDhaeUpvdFZ4ZlpKNmFOSjZqNTEtcnRqUHBHREJYcEoxQWN4c1NkZ2pVcnhBbXlVS0hveUZ3Ukc3Mk9KM1UzZGZSbXlvRzI4?oc=5",
+      "date": "2026-12-09T04:04+00:00"
+     }
+    ],
+    "date": "2026-12-09T04:04+00:00"
+   }
+  },
+  "KO": {
+   "prix": 97.05,
+   "devise": "USD",
+   "variation": 0.74,
+   "seance": "2026-12-08",
+   "nb_titres": 7,
+   "actu": {
+    "resume": "Renouvellement du partenariat avec la FRMF jusqu'en 2030, de l'équipe A aux sélections de jeunes.",
+    "points": [
+     "Partenariat reconduit jusqu'en 2030",
+     "Couvre l'équipe A et les sélections de jeunes"
+    ],
+    "note": 57,
+    "libelle": "Plutôt positif",
+    "pourquoi": "Reconduction d'un contrat de sponsoring, avec un effet financier limité pour un groupe de la taille de Coca-Cola.",
+    "sources": [
+     {
+      "titre": "La FRMF renoue avec Coca-Cola, de l’équipe A aux sélections de jeunes",
+      "source": "Le Desk",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNellTUXNQTnlobC1wbFR0cVluVlY5S0VzaG9XN3hDMDk0MzY5aFVMTWhZYkF5bERGbWtaMXNxRzhQSzA5XzVWbTZBVVNJRmJocExGXy02N1N4dzhtbGNCTjd4MEZxcEhtZ185OUhfNURwaTBGYnMzY0poZTRYc1VwMUIxZllteU5jSkh6WG5mNVgwUmJSTXJuYnl5RXE?oc=5",
+      "date": "2026-12-08T19:56+00:00"
+     },
+     {
+      "titre": "La FRMF et Coca-Cola Maroc reprennent leur partenariat",
+      "source": "الجامعة الملكية المغربية لكرة القدم",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOYi1KaC05VHlrdkh3d2FiODE3ckVIVEhOeVZoUUV0UGZrN0M2RHR3V1VYMnpjQV9NbDZpekhwX0x6d2tKRjBxTDVCYWotR0Vyb29hQldjazQ3MEQtQjRTV3FwYXpwMVFib0tRVXotWTFjUXlBejVEN0JVMU9YWFdqZTczcnVaTUtCZ0E?oc=5",
+      "date": "2026-12-08T19:43+00:00"
+     },
+     {
+      "titre": "FRMF–Coca-Cola : Signature d'un partenariat pour accompagner l'essor du football national",
+      "source": "La Vie éco",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWi1fYndSc1YwbUltVnhmNkZmcGJ5eHFnV1ZZOWRmM0JrOWVfekFUdFJ1Z1NRa19faWd4Rkk1NVdyNjY1UjFGbnlpcHV6V3c4Smpsb1JaZzZTQnVyQ3ZSQUVnNzAtR0ZvUFFTUjJBM3J5SERUTFlWMEFGZndjdmhMTm1DWHVaSUwzOHNod3UtOEwxN1YyQjMtY3NsYUpUeU5TN0xfWklJUUpjVGtJclNDVkc1ZTJVOHRJcElYWjJlbw?oc=5",
+      "date": "2026-12-08T18:32+00:00"
+     }
+    ],
+    "date": "2026-12-08T19:56+00:00"
+   }
+  },
+  "BN.PA": {
+   "prix": 67.7,
+   "devise": "EUR",
+   "variation": -2.31,
+   "seance": "2026-12-08",
+   "nb_titres": 4,
+   "actu": {
+    "resume": "Bernstein passe à l'achat sur Danone, un changement de recommandation d'analyste favorable au titre.",
+    "points": [
+     "Bernstein relève sa recommandation à l'achat",
+     "Titre en recul de 1,63% sur la séance"
+    ],
+    "note": 60,
+    "libelle": "Plutôt positif",
+    "pourquoi": "Un passage à l'achat par un grand courtier est positif pour le cours, mais l'effet reste modéré et le titre recule dans la séance.",
+    "sources": [
+     {
+      "titre": "Danone : Bernstein à l'achat",
+      "source": "Zonebourse Suisse",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxONG9qZE1xemlucnlQQ19jdzhfdDd0eGJPYU5TTU0waDd1VkZMM0J0TFVBMjA5bFpmdkpoQjFiNzM4XzlfTUt4NmpQeTRYeUdDSGZUU3VEblZhOS02SUN5Z1lENnpzSTAwRHJaUnc0ZkNnSEdZLXlIcjhtUDVxcDVtUV9nUGxDQ2xUUUZQTVBNQQ?oc=5",
+      "date": "2026-12-08T18:13+00:00"
+     },
+     {
+      "titre": "Danone abandonne 1,63%",
+      "source": "Boursier.com",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOLS1nM2RZY2k2d0o0WGE1a0tzSHc1YzJrQ3Q4SE51aEhRcWRmOGRGREp1U1VoR2JYOXA1R0lLaW54dFpBbHRHQWJpZ1B0SHM4N2QtY0FNYjVuUUNUYUY4SG1VQm90cUV1WDNmLXczUkFORXdscWFpd1owQ0tlTElleXdZOHJiMU16VkE?oc=5",
+      "date": "2026-12-08T16:41+00:00"
+     }
+    ],
+    "date": "2026-12-08T18:13+00:00"
+   }
+  },
+  "HIVE": {
+   "prix": 1.25,
+   "devise": "USD",
+   "variation": -3.85,
+   "seance": "2026-12-08",
+   "nb_titres": 5,
+   "actu": {
+    "resume": "HIVE annonce un contrat de cloud IA de 350 M$ avec Nvidia, rapprochant son objectif d'ARR de 200 M$.",
+    "points": [
+     "Contrat cloud IA d'environ 350 M$ avec Nvidia",
+     "Objectif d'ARR de 200 M$ jugé à portée"
+    ],
+    "note": 72,
+    "libelle": "Positif",
+    "pourquoi": "Un contrat important avec Nvidia renforce la visibilité sur les revenus récurrents et soutient la crédibilité de l'objectif d'ARR. L'effet est net mais l'information reste à confirmer sur la durée.",
+    "sources": [
+     {
+      "titre": "HIVE Stock Surges After $350M Nvidia AI Cloud Contract Puts $200M ARR Goal Within Reach",
+      "source": "Stocktwits",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNUTJNOXRQLWdob1J1TW94R0E3LThHQXZGTWg1bUtkU2pXVVhVOXpUUHNWY0wxSkw4cThRUXJ6WmxxMFlHTmtlamRCbVpqN3lGeHJqZUZrU00yeEFQa0IyTG1fOFRtb2VfZGNWR09oNGpGTmh5TjQzNzdLcW42RmJ4Q1pKMkh5U3NSUVpoMTN1U3NxN1NhM2pFRnRzdzlmVjhpNGdnYmI4Q0lwQWVGM0hmdU12bXpZdmZGOWIxcnBGbw?oc=5",
+      "date": "2026-12-09T01:09+00:00"
+     }
+    ],
+    "date": "2026-12-09T01:09+00:00"
+   }
+  },
+  "MC.PA": {
+   "prix": 395.05,
+   "devise": "EUR",
+   "variation": -0.4,
+   "seance": "2026-12-08",
+   "nb_titres": 6,
+   "actu": {
+    "resume": "LVMH déclare les transactions réalisées sur ses propres actions, dans le cadre de son programme de rachat.",
+    "points": [
+     "Déclaration de transactions sur actions propres",
+     "Opération de routine liée au rachat d'actions"
+    ],
+    "note": 54,
+    "libelle": "Plutôt positif",
+    "pourquoi": "Un rachat d'actions soutient légèrement le cours, mais cette déclaration réglementaire courante n'apporte pas de information nouvelle sur les résultats ou les perspectives.",
+    "sources": [
+     {
+      "titre": "LVMH : Déclaration des transactions sur actions propres",
+      "source": "GlobeNewswire",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNRTdISU13VkJlb2hjVWdOdW9EamFnWjBjR1ZUMzQySFJraGlleEwxZHd0dXJDNjlEV0stMFRPZV9MdkJBWjFNcG9icks0OV9ZWERPckFjeTdfYXJZSzMwRHpQWU9WZ05rYlo2UXRoRlRrd2xQek1WSlpLa2txUFl5RWliYWFTdEFpOWQ1MWRaaHV1VVVkU05lSFMzbExUOFNLc0VFVUZkR2NTMnZDWTdkdl9sYl9tUTBldTJiOVFqTFZMdEdmODQ0RTJ3?oc=5",
+      "date": "2026-12-08T16:46+00:00"
+     }
+    ],
+    "date": "2026-12-08T16:46+00:00"
+   }
+  },
+  "NVDA": {
+   "prix": 129.86,
+   "devise": "USD",
+   "variation": -0.77,
+   "seance": "2026-12-08",
+   "nb_titres": 15,
+   "actu": {
+    "resume": "Washington prépare un durcissement des exportations de puces, un risque pour les ventes de Nvidia en Chine.",
+    "points": [
+     "Washington resserre le contrôle des exportations de puces",
+     "Trafic de puces vers la Chine : un Chinois inculpé aux États-Unis",
+     "Actionnaire en procès contre Nvidia et Jensen Huang"
+    ],
+    "note": 30,
+    "libelle": "Négatif",
+    "pourquoi": "Un durcissement des exportations limiterait l'accès au marché chinois, ce qui pèserait nettement sur les ventes de puces.",
+    "sources": [
+     {
+      "titre": "Nvidia : Washington s'apprête à resserrer l'étau sur les exportations de puces",
+      "source": "Bourse Direct",
+      "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxOVEpPd3RqV3lwc3I5N1B3d3p4Q2hYWVZCV3dmZUhtZ0k1Q3ZrcHc1V0lMazNsVkVleUNydWViby1ocDNLWHdRYnVmNTBCbFpNMzVuNmFZMm4wMk5HUUszaTd0YlFTWENyUlp4bmZEcFRmVTd0NXAtZktFc0NJY28yb2dqZ1g5TzFHbmU1Rmxma21ZMXRRbldTNm9LZTh1MjhMT01MOEhHZGctOVhhUFhLUHFReW5LQjRFTnZSN2ZOWHNtRTZmd3lRRTQxenJVbWVPamVnM1F4ckx6WC1obnpYblc3NHpIVURxUy10eldVMWU0SFFDZVhfbXRNbnVlNV9fZTRwLS1mVnVuX1JLcHBKU05aN0l6am12N2ljcFV2VV9QeE50MXhkNTQtZjU?oc=5",
+      "date": "2026-12-09T01:37+00:00"
+     },
+     {
+      "titre": "Affaire Nvidia : l’inculpation aux Etats-Unis d’un Chinois lié à Megaspeed précise les contours du trafic de puces vers la Chine",
+      "source": "Le Monde.fr",
+      "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNeDU3NlRKWnpfb1FFRUh0eEpwM2cxckotZ0NaNEV6eTdZRU5WNlk2dXZ6bVVaVVpSMDEzNU5oMjd6WG5wZW9CYzUzenRkNmxJUFRxVElYMjdCS0p4ZHJTSzNsVGVzb2dMdzg2eHlJNV9ZNWtLRERIa2VCQ0tJMS1MbllOcmxXYUUtWWJnTWZ6cFJ0YzF5QTY3eExldFptb0FiMmlRVVJqMkllOUtkMzk3bEpPenpYX3BHUFVlazhRQXE1SWNKaElWbUlpbTNtLWRYMFppWGgwanc1V0tiUDZRcXQzVXVDLWRSS0xfT3hvZW9Vanh1U0pXRjQ3Y19BWlpLRFB6R1diQWFuWXhDeUFlYmkzVDNWZFFLaHkwd2otN0w?oc=5",
+      "date": "2026-12-08T23:44+00:00"
+     },
+     {
+      "titre": "Nvidia et Jensen Huang poursuivis par un actionnaire après sa réembauche controversée",
+      "source": "big-n.fr",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWmhOS0VDaHM5QnFoTF9UQ2NScEROeFNSNmJpUEtkU2ItWVF2WWVHVzRUZzBxWmx0ZS1ianJGODhkODlqQkIzdG0zWVhpazc2R2hpc09Ia2ZPMXBiMGVyZzZKSHlJUElBVVZtN3lucjJuZTd2djA3MWs5eGF4elR6ek5xVXRyQW5MQy1Fb3lLTWo?oc=5",
+      "date": "2026-12-08T23:59+00:00"
+     }
+    ],
+    "date": "2026-12-09T01:37+00:00"
+   }
+  },
+  "ORA.PA": {
+   "prix": 15.46,
+   "devise": "EUR",
+   "variation": 2.08,
+   "seance": "2026-12-08",
+   "nb_titres": 3
+  },
+  "SAN.PA": {
+   "prix": 98.83,
+   "devise": "EUR",
+   "variation": -0.8,
+   "seance": "2026-12-08",
+   "nb_titres": 5,
+   "actu": {
+    "resume": "Sanofi met fin à sa collaboration STAT6 avec Nurix, qui récupère les droits sur ces programmes de recherche.",
+    "points": [
+     "Sanofi restitue les droits STAT6 à Nurix Therapeutics",
+     "Fin de collaboration annoncée dans les titres"
+    ],
+    "note": 47,
+    "libelle": "Neutre",
+    "pourquoi": "Retrait d'un partenariat de recherche sur un programme STAT6, impact limité sur le pipeline de Sanofi, sans chiffre communiqué.",
+    "sources": [
+     {
+      "titre": "Nurix Therapeutics récupère ses droits sur les programmes STAT6 après la fin de sa collaboration avec Sanofi",
+      "source": "Investing.com France",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOMWxtN2JhNElMeTQ5bnV4ZzJ0OHYwclJPNE1vdGhNd2lxZWZ5OXhtM3lZZ3hTOHg0azBiT1dMdXVvMlZ6RTVXUTZwOFJaQ1Y3RkNtbGQ4RFlzYS1oSzBNcFRMN3FRYmxNXzF2bTl2RWVNN2xGYXVqNEhoTEo5dEpXRmhibjVZcUMzRXBScVRJemtnS0stbjJHRlMwbndEWVFySmVsMnY1YUZ2VDJ1SnlHX0RuZkZLZlBSaXhvSXhuRWk5UjNQeUh5eXJ6Z3lnSDZfZTZoQzZpblhBSWMxejYzS0VUWjlydkdWbUlkSmp3V00teEg1cEE?oc=5",
+      "date": "2026-12-08T21:19+00:00"
+     },
+     {
+      "titre": "Sanofi quitte la collaboration STAT6 et restitue les droits à Nurix",
+      "source": "Investing.com France",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMWJlWVphbG1PSzJuRDdwWmczM3Nfb1Q2dGllNUowdElaakpXaVBsMWMteGV4ZDZJMXk2YzRPQmZwbkIxa1hZWFA1VFhIVktSbkRPZGlkZ2huOGdjMUU3dnZNN0tlU0FHVExNQXJfWHFHbjJmZWV6b3JoQ2RrcTh2YjU4Qm1vcXMyLUpNTWdkWGNSdElDX2dWLVNYWXY1aHRUckdONzBoOWFKM0hoaFBDbXdvUWVoOGc5LUFHNXZQX0w?oc=5",
+      "date": "2026-12-08T21:09+00:00"
+     }
+    ],
+    "date": "2026-12-08T21:19+00:00"
+   }
+  },
+  "SU.PA": {
+   "prix": 226.85,
+   "devise": "EUR",
+   "variation": -1.92,
+   "seance": "2026-12-08",
+   "nb_titres": 13,
+   "actu": {
+    "resume": "Schneider Electric lance une OPA sur Shelly Group à 70 € par action pour renforcer son offre dans le bâtiment connecté.",
+    "points": [
+     "Offre d'OPA sur Shelly à 70 € par action",
+     "Schneider Electric passe à l'offensive sur Shelly Group",
+     "Rachat d'AVEVA par Schneider Electric également mentionné"
+    ],
+    "note": 58,
+    "libelle": "Plutôt positif",
+    "pourquoi": "Une acquisition ciblée dans la domotique et l'énergie intelligente, à effet net mais sans chiffre de montant global ni impact financier précisé dans les titres.",
+    "sources": [
+     {
+      "titre": "OPA sur Shelly : Schneider Electric ouvre l’offre à 70 €",
+      "source": "business-times.fr",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUUE3N2l6X3Zoa2lsVnFFZXJNdG95N3FyM0hvNzA3M2U5MHZBS01hYnhZMklQSTZIQUViRGJjSGZqQzRPN2x6cDFhZXF0T0xhUzJJQ1dtQ1E2Q0V6S0ExOUVOV2dNR3A3WVhFUEtTVGZlaENvdWtrQVRKMm9hU0N4OQ?oc=5",
+      "date": "2026-12-09T06:03+00:00"
+     },
+     {
+      "titre": "Schneider Electric passe à l'offensive sur Shelly Group",
+      "source": "Bourse Direct",
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQbEVhNy1kQVphTHJKWG9ZTXIxMFdGTi1rRFRnZ2FUS01ZaVF3dHl2eGVqV2ZBblhzV1FDU1FkMng5b0d2a0x2VkU3YmF1S2dtZkVLQkplLTdjNlpFVW9XY2hlYVRqTjBIcVpJaGVTQ21ZN0M1UlNlV2UzMVc1bGxod2dZeDczSzBYS3dHUF8zRVkzRktkUGZpTVBIaEJxZUUya0JMRTNTSm1icGdSNXU5ZXlYX0lUMUx2Y2Q2dnRNU2c3OV9wUnVQZ25HVTNqU25uRU1Ib3hmcmtqdWlIVDZwS2c2OFFiVXNmQTFRcUM3aFBTT29TZE9HR0lzUFFyaUZPSUFEMHpqaw?oc=5",
+      "date": "2026-12-08T15:34+00:00"
+     },
+     {
+      "titre": "Action AVEVA : rachat par Schneider Electric et alternatives",
+      "source": "EduBourse",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1scHZwWW02cElmV3VxSEM2RWh6YnpwYWMyWjM5WHFiQ0pXcnplZmhSWWxJSGdIUHFFVW5pS0hrR0dEZUNpblZXSFNXU2NWOG5HR3M2ZmJpMDNjTE9Gd1NuQTRUaDk5WHdYR1FrdzZB?oc=5",
+      "date": "2026-12-08T17:04+00:00"
+     }
+    ],
+    "date": "2026-12-09T06:03+00:00"
+   }
+  },
+  "TTE.PA": {
+   "prix": 80.46,
+   "devise": "EUR",
+   "variation": -0.11,
+   "seance": "2026-12-08",
+   "nb_titres": 6,
+   "actu": {
+    "resume": "Le président gabonais exige plus d'investissements de TotalEnergies ; une grève menace sa filiale.",
+    "points": [
+     "Pression du Gabon sur les investissements et l'emploi",
+     "Risque de grève chez TotalEnergies EP Gabon"
+    ],
+    "note": 42,
+    "libelle": "Plutôt négatif",
+    "pourquoi": "Les demandes politiques et le risque de grève pèsent légèrement sur l'activité au Gabon, sans chiffre précis ni impact financier annoncé.",
+    "sources": [
+     {
+      "titre": "Oligui Nguema demande à TotalEnergies davantage d’investissements et d’emplois au Gabon",
+      "source": "Gabonactu.com",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNaUxNRGUxeWFjRUVVQUJSZnU1R3J0YzNmRlRfMl8wU2hDN19yNFVVY1N5aTlDUUVrZkdhR2pVbG5RU2V3OEdPUDlOS3h5RDNEc2VxVFFHRlpEVEtSZ3hndUNxOHN0QVBaWWVNS3laMktxdmZXbWZjN1BRM2FSUDJla2lqZkFfMW1oWUxnMEttbkF2d1pxblFhbG1wdk5zci00anAtaHVxekVoZFNpZ29RN1VNWnpWMktfZFp0XzRUTTYtQQ?oc=5",
+      "date": "2026-12-08T21:54+00:00"
+     },
+     {
+      "titre": "Pétrole: Odeur de grève à TotalEnergies EP Gabon -",
+      "source": "Gabonactu.com",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPcVhPZ3Rwc3NsUGo4WnpPaDltMmRIVTRPUDBpZVNwa0dsSnhGb2VuMDhPb0x3cFR6MW95WEFUYzFsU19CVkFEN2VZTndHRWQ5TFd3R29QeDQwVHhZUWNjZUJpN3pmd1R1Q25Pd2lvd3JRSktFYkpxV05TSDdRMTlPMmtCNEc?oc=5",
+      "date": "2026-12-08T17:38+00:00"
+     },
+     {
+      "titre": "Un an après, les gains limités de la cotation américaine de TotalEnergies",
+      "source": "L'Agefi",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWm5weXhVaWlkd2hHdXU1alFOaU1DVUF3dXJCemdaNFJuYTc2aTdhc0Y4OUpoa3Z5RFlEU09nWld1R0xrNnlVZmxsRlFmZ3I0ek1WN2ZyMnNDekxmVldSTGNndllia1M1cThKOTZnRXBFZ3RiNkRDcVgxZk4zZ0pia1hucU42VHNvWWcwNzA2QTNlci01bDNGS2pLblp4TnBVY2hfbFZTUnFiaVpsVnVn?oc=5",
+      "date": "2026-12-08T15:39+00:00"
+     }
+    ],
+    "date": "2026-12-08T21:54+00:00"
+   }
+  },
+  "DG.PA": {
+   "prix": 118.4,
+   "devise": "EUR",
+   "variation": 0.55,
+   "seance": "2026-12-08",
+   "nb_titres": 12,
+   "actu": {
+    "resume": "Finalisation du rachat de l'américain Infratech par Vinci Energies, qui renforce ses activités aux États-Unis.",
+    "points": [
+     "Acquisition d'Infratech finalisée (États-Unis)",
+     "Omexom rejoint par TranzCom (énergie ferroviaire)"
+    ],
+    "note": 56,
+    "libelle": "Plutôt positif",
+    "pourquoi": "Croissance externe ciblée dans l'énergie et les infrastructures, sans montant ni chiffre d'affaires indiqué dans les titres, donc effet modéré.",
+    "sources": [
+     {
+      "titre": "Vinci Energies finalise l'acquisition de l'américain Infratech",
+      "source": "Bourse Direct",
+      "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPbU9URG1sVmhpeWlNdi1RZG1MR3puT1lzanYtd3hZSlFNdjBEdFBhZUd4Ny1fS1BXbmRxNFhWRjBFV1E3Y19KR1FLcnZKTHZzMTNZNGpOLUcyTjEtSGhYcU11LXEyWXA3THpFbDRlVnRGb3dZRzJBbmViSlNPb0o5bGthZXB1ZG1Ma1liS0VQVFZoOU5vbXhrZ1lPUTFPcFRMeldtTXFKMnZ4NlJ3dnN0S3d3cXRrYnR2ZXR4d0c2T1c0QzkwSGp1dGk5SFo2YXN3cGdSZzNXcTI3YkF0SVVkZ0w1TnNScnVFbTAxdEFxUDFISzhEWU1fUVFPOTNaLW1KSkh4eVRKMHZ1ajR3MS1mS2VZdHJBakx4cVE?oc=5",
+      "date": "2026-12-09T02:14+00:00"
+     },
+     {
+      "titre": "TranzCom, spécialiste de l'énergie ferroviaire et industrielle, rejoint Omexom",
+      "source": "news.evokepr.be",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOLTdvU1dJT3c0X0NoVDAzOHBMX04yWnhHRWQ1Ri0tOTlSSG80RUhxYzY5RFM1UzgwenNNQmdzV3A2OHd1MmtLbWphZHdORlNOTGdudXJsSEVvYXJ6cXUzbUNoSUpoOElsNkYzbnUzUGllSm1FT2FqN3NXR0s5VHlITGJQZEZXZlBaeVhpRzlIQUZyRjF6bS1kNTZpOVctTUlh?oc=5",
+      "date": "2026-12-08T17:18+00:00"
+     }
+    ],
+    "date": "2026-12-09T02:14+00:00"
+   }
+  },
+  "V": {
+   "prix": 437.47,
+   "devise": "USD",
+   "variation": 0.9,
+   "seance": "2026-12-08",
+   "nb_titres": 3
+  }
+ }
+}
