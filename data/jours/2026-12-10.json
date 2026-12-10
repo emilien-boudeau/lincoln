@@ -1,0 +1,508 @@
+{
+ "jour": "2026-12-10",
+ "genere_le": "2026-12-10T06:38+00:00",
+ "planifie": true,
+ "fenetre": {
+  "debut": "2026-12-09T14:38+00:00",
+  "fin": "2026-12-10T06:38+00:00"
+ },
+ "actions": {
+  "AI.PA": {
+   "prix": 192.96,
+   "devise": "EUR",
+   "variation": -1.05,
+   "seance": "2026-12-09",
+   "nb_titres": 15
+  },
+  "AIR.PA": {
+   "prix": 201.7,
+   "devise": "EUR",
+   "variation": 1.63,
+   "seance": "2026-12-09",
+   "nb_titres": 15,
+   "actu": {
+    "resume": "Une compagnie aérienne des Émirats arabes unis commande 150 Airbus, pour une valeur de 24 milliards de dollars.",
+    "points": [
+     "Commande de 150 avions",
+     "Valeur annoncée : 24 Md$",
+     "Barclays garde « surpondérer » mais baisse sa cible de 260 à 240 EUR"
+    ],
+    "note": 66,
+    "libelle": "Positif",
+    "pourquoi": "Grosse commande ferme qui soutient la visibilité de production. Le rappel d'interrupteurs et la baisse de cible de Barclays pèsent légèrement.",
+    "sources": [
+     {
+      "titre": "Une compagnie aérienne des Émirats arabes unis commande 150 avions Airbus d'une valeur de 24 milliards de dollars.",
+      "source": "Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORklSV0MtZVJoUVNLekNLbVMwZ2lXTzB5UElQOUNqYWllbFJFRkVSTHVXOS1Ub2Zia3EtQXE5TGdZZFpscDFhNWxoT1pTcXJhdXdyaGdCVF84bkhVQWFZMU90eGpnSXB3ZlVvRk5XV2pZNEZFSDRSeUlPWDFwZTJuOWcyaE9jVm1HQXVZRDhkcWdFMVlB?oc=5",
+      "date": "2026-12-10T00:09+00:00"
+     },
+     {
+      "titre": "Airbus : Barclays maintient sa recommandation de surpondérer et abaisse son objectif de cours de 260 EUR à 240 EUR.",
+      "source": "Zonebourse",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOSi1NSXg4cFJ0SzBfNWRRRFRCbkw1UHdqR25mczYwVm5ud1F6LUpWbUFZdk02Y3ZfNmF6Y3JVMzJGMDVZRnpfbnhJS2ZieHRLX3lZS3NITUtLc1ZfeGljbE9aUzJ0SmpwVzU5Rmd1RFljNG9YaURfQjdlckFuaWg2dnlENUw5cmpZdzFQdnNtVmZBb1Z6TGcxMVA5Y05iUHJJdTZ5ZmpRcWVMQnNZV2k2d3doUGVORWw3ekNXNVNxZ2x6TGtTLXlkbEg3SUNoYU5pMmN1Z3MtcEZ2WUdQdHRLQXpMNkVBSk5lckUzSEJTbzk?oc=5",
+      "date": "2026-12-10T05:25+00:00"
+     },
+     {
+      "titre": "Interrupteurs coupe-feu : Nouvelle-Zélande, Airbus et l'EASA sommés d'agir après un arrêt moteur, plus de 13 000 avions concernés",
+      "source": "Air Journal",
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPdURFX2ZDWkFBT2c0ejNRTmtzX3pYMGY1TlJOakoxNk9uazZmUlhsRENPQVlBbk9lWVJERWhlTGF2WXFkX2YxZHJqZE1RVDNfX1lWaTRTNVFNbWJFaU1PQTlqcmxTVGJyRXJ3b2VhaEZhNXJMOHhFZW81WnlvUGt2YWxpT2FOQ0NGRFhyeE5pNFpwR3RhalNCN1Juc1U1V3Myek1hS3VsYzN4VEV6aDZyQ0M4MnE4NnJUQl9tTC1MNG1aQ1BtRHZMaDRtbmdLbllVYUgtRlVVSDlpQmRDejlsQkh0RkFVcFBkSi1zU1NWMy1JeDhMcHJLdUhjaUNfZDFYMGVHTQ?oc=5",
+      "date": "2026-12-10T06:00+00:00"
+     }
+    ],
+    "date": "2026-12-10T06:00+00:00"
+   }
+  },
+  "AAPL": {
+   "prix": 352.27,
+   "devise": "USD",
+   "variation": -0.5,
+   "seance": "2026-12-09",
+   "nb_titres": 15,
+   "actu": {
+    "resume": "Apple accélère le robot HomeView, visant un lancement fin 2027 malgré des craintes de report à 2028.",
+    "points": [
+     "Lancement visé fin 2027",
+     "Craintes de report à 2028 écartées",
+     "Nouveau produit de la maison connectée"
+    ],
+    "note": 58,
+    "libelle": "Plutôt positif",
+    "pourquoi": "Un calendrier de produit clarifié et une nouvelle catégorie potentielle sont positifs, mais l'effet reste limité à ce stade, le produit étant encore lointain.",
+    "sources": [
+     {
+      "titre": "Apple accélère le développement du robot HomeView et vise un lancement fin 2027 après des craintes de report à 2028",
+      "source": "www.tmgm.com",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPejQxZmtHeE5uem9CcU9HdnRWamY5czFoNmpma1NiM1NTQk9VVldUWUVzU1ZNclh4bXBMczVnNnVYV1Nudmt1Z2dwWUdOLWRxX1E5eVNVQThhUnVNUzEyWHlZenZ5MXZzcC15Rm1TRWUxd2FNNVJnZEF3ZHVfUGRNeUFuU2o0NE0?oc=5",
+      "date": "2026-12-10T03:55+00:00"
+     },
+     {
+      "titre": "Nouveaux produits, pénurie de composants… Les premiers défis d’Apple sous l’ère John Ternus",
+      "source": "Le Parisien",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOUDN3b2xaWUhyOXB1aXEyMnBtVVlma1FxV0s5bkV2cTk3MTJkXzh0cjhQdjRpa2NjemFLZWFxSXlMUHJtOHdFdG1uZlNtWXN4THUwSmZId2g0UDFqN2hVVFJrU25WSWJOU0RPOFdpYldlQkJpUERGSUhJNXNzZzJHZmxtblRFVHlpWVBzeVNxd3VfTHcteTJ1S1NOdTVJOUtianhEWDVzUUJRV0gtTDQ4MlZ5V3pIdWhNMlo3RUpBQ0ZCSVRrZmpQMlA0MFc2ZHpVdnhQN1hfVXVrV0dzSVUzWjY2UHowZVFvLU1XMkg0MXZPSGxnSERxRQ?oc=5",
+      "date": "2026-12-10T03:30+00:00"
+     },
+     {
+      "titre": "Apple contre OpenAI : Tang Tan doit réexaminer 600 fichiers",
+      "source": "Brief IA",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNeTBISTRQVF9jZzVSendCQVJTRWRZN29oYkNnQnRvQ2VFWVRIVk9EckNwUXZHMTczeGI3dkJpRlVRWXpNOHZWYmtoWGp2M2VHZUdqVDFFcjJqT2tlVUtfOHhsLXFBZDlfcDFPeG10SEdtdkd3bUNUdXdac3Q4Sk1TcWNpRHdxdW1fcTIxZU1YWXZ1UQ?oc=5",
+      "date": "2026-12-10T00:11+00:00"
+     }
+    ],
+    "date": "2026-12-10T03:55+00:00"
+   }
+  },
+  "CS.PA": {
+   "prix": 47.54,
+   "devise": "EUR",
+   "variation": 0.83,
+   "seance": "2026-12-09",
+   "nb_titres": 5
+  },
+  "BNP.PA": {
+   "prix": 94.79,
+   "devise": "EUR",
+   "variation": 0.58,
+   "seance": "2026-12-09",
+   "nb_titres": 15
+  },
+  "EN.PA": {
+   "prix": 45.79,
+   "devise": "EUR",
+   "variation": 0.68,
+   "seance": "2026-12-09",
+   "nb_titres": 15,
+   "actu": {
+    "resume": "Bouygues, TF1 et RTL entrent en négociations exclusives pour racheter M6, valorisée 1,9 milliard d'euros.",
+    "points": [
+     "Valorisation de M6 : environ 1,9 milliard d'euros",
+     "Négociations exclusives signées entre Bouygues, TF1 et RTL Group",
+     "Projet de rapprochement TF1-M6 relancé après quatre ans"
+    ],
+    "note": 58,
+    "libelle": "Plutôt positif",
+    "pourquoi": "Opération de consolidation stratégique impliquant Bouygues via TF1, avec effet net mais encore au stade de négociations, sans montant final ni garantie de réalisation.",
+    "sources": [
+     {
+      "titre": "Bouygues, TF1 et RTL Group entrent en négociations exclusives pour créer un acteur français de référence dans l'audiovisuel et le streaming gratuit",
+      "source": "Boursier.com",
+      "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxOX1JhUmdvTks2di1TMGVieGhQcm92LUJJakVrb1U1SDZsWFNzaDdlZ2k3Z204b2xwVjhwYXBvaUU4dlBVRWJkQ3liZEo1RGk1X0xxeWZVVThBUTBWSTJJR2NPVzhPMXRpTmlHMXJ2Ml9jSFpGX2pWbUtnVlFYQWplU1NmSk5kcnI3ZkI0TkVjSjFUQWNRc1ZHVldYOVd5QmRzaWZmaXgySENHR0hFdE9iU0hIVWxxYmExalhzYXNwMGZvZTY1dko4ZG9rUFVGSmoycEFNU3pHcVhWamJRY09tWFgwb2FXVmxYSk5Gb1dYSWhHa0k2NW90MC1PSS1hSUplYjZ1dk1uZDRBM2o5ZUlKX2VxWDl5dmVIcUVwWFM4TklCVEg1QVV4bGdlbWVPbDRR?oc=5",
+      "date": "2026-12-10T06:08+00:00"
+     },
+     {
+      "titre": "Bouygues, TF1 et RTL Group entament des négociations exclusives en vue de rapprocher TF1 et M6, une opération valorisant M6 à 1,9 milliard d’euros",
+      "source": "Zonebourse Suisse",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNbmpodEx2TmpZTWJwYzR3Qk5Rdzh3Y2VrU3FfY0lQYi1YOWV3LWxCQXNrc29wWXBXOW1ZQmdyYlJrSDBMOXpWS01WOV9lR1NqWlBlWkMwdTJmaGl2NVJHUEp3VWVBS1Q5OE5nMzk5NXFpblNZcGg3UGRGSlVyZWJOR1p0SXhYNXdDb3FhOHNkeXVEVWY1dFRObkxTOEFVM1JaRkRVUTJqUnpUUDdoenJOQVdDdEduUEROTGoxeG1laWp1V1hzcjRiUnlJTnFRZTE1SUdlTGtHdWtTZ1l2QXN6a2h5VFUwcHpNU1R5clZB?oc=5",
+      "date": "2026-12-09T22:13+00:00"
+     },
+     {
+      "titre": "Le groupe Bouygues, le groupe TF1 et RTL Group signent un protocole d'accord d'entrée en négociation exclusives pour créer un acteur français de référence dans l'audiovisuel et le streaming gratuit",
+      "source": "Yahoo Finance France",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdHV0dlRsNnRKdlFCeWtvTkQ4VVJ5NGdCY1gtUmFmdXFoVUJ3clotNVhIUE90QXpYMDVYUWxXVkEtUzNUckVpOGF6TVZQZlQ3clRVVkpmelhjbGZVNTlQakNjUGRSTDlHc3ZzcVNCYkpjVDFRc3M1elB1cVhIbURmRUtXcVI2R0ZkWnF5RFRR?oc=5",
+      "date": "2026-12-09T22:00+00:00"
+     }
+    ],
+    "date": "2026-12-10T06:08+00:00"
+   }
+  },
+  "AVGO": {
+   "prix": 316.37,
+   "devise": "USD",
+   "variation": 1.39,
+   "seance": "2026-12-09",
+   "nb_titres": 15,
+   "actu": {
+    "resume": "Broadcom dépasse les prévisions du T4, son chiffre d'affaires IA bondit de 245 % et il relève sa prévision IA pour 2027.",
+    "points": [
+     "CA puces IA en hausse de 245 %",
+     "Prévision IA relevée pour l'exercice 2027",
+     "Prévisions T1 2027 au-dessus des estimations"
+    ],
+    "note": 78,
+    "libelle": "Positif",
+    "pourquoi": "Résultats au-delà des attentes, prévisions relevées et hausse du dividende : une nouvelle très positive, proche du seuil de nouvelle majeure.",
+    "sources": [
+     {
+      "titre": "Broadcom dépasse les prévisions du T4 2026 et relève ses perspectives IA",
+      "source": "Investing.com France",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPMVV1RmNseWRuNGRqYnhoV1R1eWRxMlRJekkwYTJNbVBOUmNxb21aSGx2ZEhLX1BzNVZrdFRXVlRTbG9qNjhUbWRHcHNOU2dOY2lQdHJSMnl3QVV5NFBFeHF6QzV5Unh4V0laMFRTQ0ZPYzBnOFlnblZndWU0aTRDNDhRSWxuNzhocmE0bm9IaS00N0JLUVRXMUFsT3I0cXlvcXB2alc3cVJSc0VKWlE1ODFIMVBWS2E2TzJLcU5TZTgtbmhWNmc?oc=5",
+      "date": "2026-12-09T23:23+00:00"
+     },
+     {
+      "titre": "Broadcom relève sa prévision de chiffre d'affaires dans l'IA pour l'exercice 2027 grâce à une forte demande de",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQdFloX1VUVTFkXzFyRk9PZVlwcTJNUFRvZVRWdkJyTXlQdi1GeEpuX01ENkMwR2dUSThDaF9qZTFrYWxRZzFKelpRSFNLWXgyVjRFVW1lTFpJd0RYN2MwaTl5Z3pBMmFyc1lBWHZGTEp3T04zdmY0Snp4WjNGUTFGR1VudFEwWkd5N205dW4tdlQ0T0pESmJnbVBoRUhUTE1sODQ0YUFsTWFERklJTW5lM25CY05meUFsM0h4dmJ0c1Rab3hPRWZ3SFE1cWdWNGZYMHlqVGhva2JrNTAwb0Y2eTBGVGNvdlJOMHRqMHpkb19xNHkyOXl4Yl9ZVzhObDgxZUM3eFlNQl9weDlzVnNkYWJMMGVuT1JvY1FTbHc3b9IBpAJBVV95cUxOX2k4Ny1oQVc5VkRTNDlMU2MyZElTcUl0ZnV1NGQ3SDNDbHZlQW1FMU0yVjJjWVNVVldJc1hJRzB6MnlkMm5FVHNiSnR6RVlreGp5aExhY19sdXhISFJHMWE1MkphTEpEYmxEY3lqRzJwVEl5YnZuUG85YjZETzk0eUhXaGl3T3dDRVJjZGdOQ3MxR3Yxd2xZVW51Y3dnbHVFU191X2RfdXVueFVnODdwYjE5cWdmdzI2ZmhJQmVHSjlPQXlQd1RFNEljVUxnYUxwTEpFaXpZVEhPNkNQb180cTNTeDlNS3o2LXhZdFFpMVVULXFQOEtSSnh4Vlc1dUxsWjJZaE1ObXBiN09GS2NYakZIaGlsZTdQY1o5N0s2Y0cxLWRD?oc=5",
+      "date": "2026-12-09T23:51+00:00"
+     },
+     {
+      "titre": "Le chiffre d’affaires des puces d’IA de Broadcom bondit de 245 % tandis que les ventes trimestrielles frôlent le doublement",
+      "source": "Securities.io",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQS3QtbHJ2Z0lvRzNMV3pWOXpDdHZRSDlGOEI5RjVXN29Hd1J4Vm5tMWVYMGhZVHBBUTdNWmxQZklESk1ZNkZUY3U4VFFENE9hbjB3eEtYamh0YUhudTlqdFBzM1NJZmRjcVhOdE1BQzFnekJGczdGWkpmRWpMTUZWc29ocF9LdVB0RDBQM3NHM0RKQ0pCdm15MDAxZVZoOU0?oc=5",
+      "date": "2026-12-09T22:10+00:00"
+     }
+    ],
+    "date": "2026-12-09T23:51+00:00"
+   }
+  },
+  "KO": {
+   "prix": 96.08,
+   "devise": "USD",
+   "variation": -1.0,
+   "seance": "2026-12-09",
+   "nb_titres": 11,
+   "actu": {
+    "resume": "Investissements en hausse en Afrique, retour comme sponsor officiel de la FRMF au Maroc et nouvelle saveur Creamy Vanilla.",
+    "points": [
+     "Annonces d'investissements en Afrique multipliées en 2026",
+     "Retour comme sponsor officiel de la FRMF",
+     "Lancement de la saveur Creamy Vanilla en Belgique"
+    ],
+    "note": 55,
+    "libelle": "Plutôt positif",
+    "pourquoi": "Investissements et partenariats renforcent la présence commerciale, mais sans chiffres financiers ni impact mesurable annoncés, l'effet reste faible.",
+    "sources": [
+     {
+      "titre": "Boissons : Coca-Cola multiplie les annonces d’investissements en Afrique en 2026",
+      "source": "AGENCE ECOFIN",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOZXpaLVUyVzZCRnVfTlpvNG5NVlIwLXJndlFxSnMxM0pFWjQyNEprR2FGVFBIR2RrTTFPZm1ZQ2pYUU9GanhFdlZtUHI3bUtmbklXLVB5dkUtRGhBYWpLSno2aUphaEVlMTc5SXRGNUQwR1Ezd3lCTlFiN0NhNTlpQXMzSlJyTFlSVjliMDJOOWNGVEtYbWV1c1JVelAxUVp6aXJMaGZNZVRuVU8ycE9QeENUN3lEazMwWFUtOWU1NkFwd0c1MEVpd0FadElDTklQ?oc=5",
+      "date": "2026-12-10T04:32+00:00"
+     },
+     {
+      "titre": "Football : la FRMF et Coca-Cola Maroc renouent leur partenariat",
+      "source": "Maroc Hebdo",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQaEtVOHJvOWZ0QkdGV0otcUtyQTBLOW5rZk5qcnc0NW9iZGxDd0xHcmRyakNDN0VPaWJxZFRUbkd3R1FlOXVacU1jLVVhSDBKb0JGRWdBdUdkUTNhaXdfOTdYSVZRalJKdjlvQ1A4YzFRa0t2dWhLZVdZMlVsNUNXYTI4TUF4LS1DNV93ajRuS2tYQkVkYk9NV1paUDFtUQ?oc=5",
+      "date": "2026-12-09T15:27+00:00"
+     },
+     {
+      "titre": "Coca-Cola dévoile la saveur Creamy Vanilla en Belgique : une nouvelle expérience gustative pour les fêtes de fin d'année",
+      "source": "Coca-Cola",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdi05Q1ROS3RISGdGQUNPWXFlVTg2cXRTVVd0SHlYZ0g5NHg3dGdTUDdRcFRMZTl3SC1DRjhmSVRPejlYeTNVMl9MRzh5b0lkeV96eF9SMlBxQnFoNzFiWndvS0VpbzBVSjVKYklpeE1iYnQ2RzNOelM1WGZCM3o1WUVlek90LVVQUDd0bXFDbFk?oc=5",
+      "date": "2026-12-09T20:48+00:00"
+     }
+    ],
+    "date": "2026-12-10T04:32+00:00"
+   }
+  },
+  "BN.PA": {
+   "prix": 68.34,
+   "devise": "EUR",
+   "variation": -0.7,
+   "seance": "2026-12-09",
+   "nb_titres": 3
+  },
+  "HIVE": {
+   "prix": 1.41,
+   "devise": "USD",
+   "variation": 12.8,
+   "seance": "2026-12-09",
+   "nb_titres": 6
+  },
+  "MC.PA": {
+   "prix": 395.85,
+   "devise": "EUR",
+   "variation": -0.79,
+   "seance": "2026-12-09",
+   "nb_titres": 10,
+   "actu": {
+    "resume": "LVMH ouvre une usine texane promise à Donald Trump ; le point sur son avancement et ses enjeux pour le groupe.",
+    "points": [
+     "Usine Louis Vuitton au Texas, projet promis à Donald Trump",
+     "Famille Arnault de nouveau première fortune de France"
+    ],
+    "note": 52,
+    "libelle": "Neutre",
+    "pourquoi": "Le point sur l'usine texane est une information d'exploitation sans chiffre annoncé, donc effet faible. Le classement des fortunes ne touche pas directement le cours.",
+    "sources": [
+     {
+      "titre": "Louis Vuitton | Où en est l'usine texane promise à Donald Trump ?",
+      "source": "Glitz",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdmFrRUtRWG5SdXRpNnZnYTJqNW5VM1B6LXUyUUJLa3VWcER5M3ZQUzZsSEh3Qk1TY01xQmFUSmhtTFJKMnJ5dk93NGRyNEpvWE5mMDNuVVlYUkxiQmpoOGZyLUZjMUZ4Y2E4NmdJcENxdU95bFhGeldzUTIwNE1HM2xPMVM3MEc5UEJWU2pUOUUwQ0lMRDRZcENYVTY2Si1xYUpyQnpDcnFpd2s?oc=5",
+      "date": "2026-12-10T05:00+00:00"
+     },
+     {
+      "titre": "La famille Arnault retrouve la première place des plus grandes fortunes de France",
+      "source": "https://horticulture-abadie-pyrenees.com/",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE01LXBLWmZBelNha3paMkJ0TTZsdUdWOFgtMGo0QnA3eW9MSVFtN3ZfSEZ2RW5ERTJxX003NEo2cTFNRnhIUmFDSkhNclhNNXpINGZ2Y3d0Vm8yMHJUVDA2eGUxODNTdG5vbE9j?oc=5",
+      "date": "2026-12-09T14:51+00:00"
+     }
+    ],
+    "date": "2026-12-10T05:00+00:00"
+   }
+  },
+  "NVDA": {
+   "prix": 132.82,
+   "devise": "USD",
+   "variation": 2.28,
+   "seance": "2026-12-09",
+   "nb_titres": 15,
+   "actu": {
+    "resume": "Jensen Huang ramène son salaire à 1 dollar par an jusqu'en 2028 et renonce à 189 millions de dollars d'actions.",
+    "points": [
+     "Rémunération passée de 50 M$ à 1 $ par an jusqu'en 2028",
+     "Renonciation à environ 189 M$ d'actions",
+     "Un administrateur vend pour 56 947 $ d'actions"
+    ],
+    "note": 55,
+    "libelle": "Plutôt positif",
+    "pourquoi": "La décision de gouvernance est largement relayée et peut être perçue positivement côté alignement des intérêts, mais elle n'a pas d'impact direct sur les résultats ou les perspectives de l'entreprise.",
+    "sources": [
+     {
+      "titre": "Nvidia : la rémunération de Jensen Huang va passer de 50 millions à 1 dollar annuel jusqu'en 2028",
+      "source": "L'Indépendant",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQY082dXU2dFRLN0JHNmpOeUZVWXVkN3NGYVlRUmYweVhXTFBFNHhqaHRFeVRjU1dtOVA3YWFSRUZjalJEMWMxRU1TWnJLZVA2STVXVXZhdTZTaURaeFBvazZrcXI0VnF5SDVlZFJXeng0d0JPVlBqRUUtMTM2X1V6ZDROMmxGc1hDVVcwNDRUUXNZQXo2bDhFOTZodjFjNEkwckR3cW5fWmhIN3lkVWN5Q1p5V2VpRDFNSGlOa0x5SHhPeFI5SktwRUdwVDBIckhlWW8zTlJ4NVBHVlJpcVRB?oc=5",
+      "date": "2026-12-10T06:34+00:00"
+     },
+     {
+      "titre": "En réintégrant Nvidia, Jensen Huang a réduit son salaire à 1 dollar par an et rénoncé à 189 millions de dollars d'actions (une goutte d'eau dans sa fortune déjà évaluée à 116 milliards de dollars)",
+      "source": "BFM",
+      "url": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxOUFRibjNoZEVJYThIWnJkcHNldjI5OE9neHNtc2tNN0QwSmtaUWNZWURFcGMtNkRkYzJYZUMxMGdkR0M0WDIycmNrV2VzQnZpT0kxNmk0VDk5Rk5GcG9FdTBfS080bk9tOVBqdmh2UWlJVjB0S0Z5ZEhmXy1yb3YxNHhsT0w2RWRXY3BqbzVKVDhtNmhZZTdRdXhSeHdmUGVzXzdISWJwNEFuV1BsY29JTlZMSGxtOEowVE11cE1FQm56TWQyYk5neGxwTmRBTEs3Sk5TSTVFa25JTXlxeDNreEVvdjRFcllBRHFZWDN1SXB3LW56X210X29vMkRTeTlIeXFWTUpBMmh4TXBLdG1xdFZfcU1SX2E5a25RSXNjeEFhOThJbUQzaC02RFhIOHZwSVV0eklFMGtZNjMxSkpFdVVWX0FmNHdXdjJzVHBwZzdUa2xvOEdoeW9SRzNydw?oc=5",
+      "date": "2026-12-10T06:07+00:00"
+     },
+     {
+      "titre": "Un administrateur de Nvidia vend des actions pour 56.947$",
+      "source": "Investing.com France",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQR2pCbVJSWTBJRGw1N3ZQamhzYkV3M3Z2UDhNUEV1bUJHM2QzUVNjU2ZfOWpXbm1YNFZMOFJTSEtCN0VzS25RaEduWm1NRENSWVFocTlib2VPX3BEa3BLbktPNzFNWnhqWkJOY1ViMUgzRHZKZWlERDRHb2FXYVZCVklsRGZ6Q1lraE13TkdZbmNpTnJSeXdMWElDcmo0Y0U1aW1rYU12RzJ4VFRXSU1FWUtpU3loeGxDckhV?oc=5",
+      "date": "2026-12-10T06:16+00:00"
+     }
+    ],
+    "date": "2026-12-10T06:34+00:00"
+   }
+  },
+  "ORA.PA": {
+   "prix": 15.49,
+   "devise": "EUR",
+   "variation": 0.78,
+   "seance": "2026-12-09",
+   "nb_titres": 3,
+   "actu": {
+    "resume": "Orange nomme Luc Héraud directeur de sa zone Gers et Hautes-Pyrénées, sans impact financier notable.",
+    "points": [
+     "Nomination d'un directeur régional",
+     "Pas de chiffre financier communiqué",
+     "Clôture boursière à l'équilibre"
+    ],
+    "note": 50,
+    "libelle": "Neutre",
+    "pourquoi": "Un changement de dirigeant régional est une information d'organisation sans effet significatif sur les résultats ; la clôture à l'équilibre ne traduit pas de nouvelle propre.",
+    "sources": [
+     {
+      "titre": "Orange : Luc Héraud nommé directeur dans le Gers et les Hautes-Pyrénées",
+      "source": "ladepeche.fr",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNODRmY3lEeHRITmpKTkFObEV1djJyd3dESUk4NFdsaXZucXVpTURQSHNxa1lkMVozVVQ1MDBfOHRJTFRWYVBsMFNrc2otY3ZmWlhMNXZrOWxJN0paVDdTQ2licGcyV2NTLWVXWXF6OVpFczY4NDMyRE90OWdocGxwd1Q2VnJ1bWl5OThxdTllWFgwZkpmRDc5Rmw5cGlTOXh6VHNFbXlIX0tyMXk2RjlnRTVYZU9SZHJCeGc?oc=5",
+      "date": "2026-12-09T17:24+00:00"
+     },
+     {
+      "titre": "Orange termine à l'équilibre",
+      "source": "Boursier.com",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNN2p0ZUpkY05LcGRVUGFNRHU0RG01SElaYnZVNjNTZU5CeVRFZ19VaFhoWmZpQnU0akxqWGVDOG1UUGJROXBlSDJpX1o2WkRhZmoxOU5zY0RRa0REMnR2bGZjdXZvSDRNVEFBcWpLQWJ3dFhiM0tGZGxmSmVxYlJQRndCU01oSlBUUTNwQVgySVlKN1E?oc=5",
+      "date": "2026-12-09T16:42+00:00"
+     }
+    ],
+    "date": "2026-12-09T17:24+00:00"
+   }
+  },
+  "SAN.PA": {
+   "prix": 98.89,
+   "devise": "EUR",
+   "variation": -0.13,
+   "seance": "2026-12-09",
+   "nb_titres": 12,
+   "actu": {
+    "resume": "Sanofi recentre sa R&D, abandonne certains programmes (cancer, neurologie) et vise 65 Md€ de CA en 2030.",
+    "points": [
+     "Recentrage R&D : arrêt cancer et neurologie, dont Alzheimer et Parkinson",
+     "Objectif de CA de 65 Md€ en 2030",
+     "HSBC relève son objectif de cours à 125 EUR (achat)"
+    ],
+    "note": 58,
+    "libelle": "Plutôt positif",
+    "pourquoi": "La réorganisation vise à améliorer la productivité de la R&D et à fixer un objectif de croissance ambitieux, ce qui est plutôt positif. Les abandons de programmes et le recul sur les maladies neurodégénératives limitent toutefois l'effet.",
+    "sources": [
+     {
+      "titre": "Sanofi veut améliorer la productivité de sa R&D et vise 65 milliards d'euros de chiffre d'affaires en 2030",
+      "source": "Les Echos",
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNcG9IVzVaSV9YZHdfZHBWaTgwbjVYSzRabXdGNF9GUjE0VlE4bmZfQ2xwWnpBb2dFRm5FNHluemJNbmRxbG1TdDV2NWZjWUxOMmVydThlVG9LMXdFZHZQSDd2QUF5S1E1ZC1DV0lzdTZNWXFCeDI1X3NBeUtpRTVJeWs2anJHLTZPZmh4M0RNOTRNeVM5LWl1R3FocXhOOEFabWcwbTl1dGdFYk01bU5QMzctaXk2U19ubVowNVVtdDFqOTN1Z2tOSWFrVUtXSGQ4ZGVCVU1CLWZ5ZnNKMFN4Z1Q4N3dTLVNuV3JIZ0hQNkdieElXVVRfczVNbHhvTHNJUjlXaUdIaw?oc=5",
+      "date": "2026-12-09T17:08+00:00"
+     },
+     {
+      "titre": "Sanofi se retire du cancer et de la neurologie dans le cadre d'une réorganisation de sa R&D",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPTnB1WFlLQXo1V3lBdF9FMWFnTHhrbnc4UmtJTjNET3RLSTRkUlFUZ0gyR1BRYW15d0NuLXZLZkZlNEN6UkcxR1ZSeV9qVEtKTEJwbHcwSFRPTkNzdUZ6V2d3al9rOWFqVll6SU9wUWJFd3NQU21kTV90Y3ZyQk8xNWptQ3FBdFc2djh3dzRzU1FFQjZmWWliRTFqOHBHMWRxX1ZLU29oMGpiUHIwVmJXOXY3cy1rZEM1em5kUXhMX2xQQVZCNnZUeXQ4cUEzQk50NThGQUhSZkpRaDBQcTJiaUNrei16Y2V6TFN1dmxFRDdLZ19iMnlCVXR0LUs1QdIBgwJBVV95cUxNeDBQZG5Ca3dVTVJic0JXWXdPTXRZWkEyWEhvd01EdExQcXpvWGxRYXNVdHZJcl9ndXJZREdLSFotMzNLVG1mRDVxQnlZYWhUalVMaWpkT0lpUnllNGJNYk1Ecm5EQWhiYU1PdmZkRlBRdlZNR3oySXNSeVc1OUpmYTR5NllVZllVeG0zSlhhV0p6S29zZEd1NEV0UnZYU3piY0pibFg4V2o5a2JUbi1fOEZjVlpVWFVLN0FqbG1JYkh1QmpkNnpabS1NUm5zY0lHbnJDZGRDMW02UUt3cjFncVJNY0xNTldKdHBpV3RmM3c5UmNNRHhYXzBrOV9zTjNrMWdv?oc=5",
+      "date": "2026-12-09T17:13+00:00"
+     },
+     {
+      "titre": "Sanofi : HSBC maintient sa recommandation d'achat et relève son objectif de cours de 110 EUR à 125 EUR.",
+      "source": "Zonebourse",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQVHlRdWg2c3ltNUk3U3V6ekp2WE5OUERSX1lmTlFoN0x0MkpsT0Zma045NGt4WFAzSU5PQzhQeE1McGIzSEtPdVNPOHF5SS1iR0drSF9yWjZybTE5RV9qTTd2ME1ldHRwYXU0QWUyaHRsNGNrUzJ4TUxpWXN1Rmtfazc4SnFuT3JZQnQ2TzNKZFpici1ncXZWQVJONVV5LVRscjZ3eVUwaFA4cjF6dU9uU01FM2ExV3hhTl95OXBWR2pRZ014c3RxU3R3cEhiczl5WWw2aWxrd1hPMUJUTFhBeWhzNENMRl92bFhLUWpWV1A?oc=5",
+      "date": "2026-12-10T05:46+00:00"
+     }
+    ],
+    "date": "2026-12-10T05:46+00:00"
+   }
+  },
+  "SU.PA": {
+   "prix": 229.9,
+   "devise": "EUR",
+   "variation": 0.81,
+   "seance": "2026-12-09",
+   "nb_titres": 15
+  },
+  "TTE.PA": {
+   "prix": 80.89,
+   "devise": "EUR",
+   "variation": -0.2,
+   "seance": "2026-12-09",
+   "nb_titres": 6,
+   "actu": {
+    "resume": "Vallourec décroche un contrat de TotalEnergies pour développer un champ gazier en Azerbaïdjan.",
+    "points": [
+     "Contrat remporté par Vallourec auprès de TotalEnergies",
+     "Projet : développement d'un champ gazier en Azerbaïdjan",
+     "Inauguration d'un deuxième parc de batteries à Feluy (Belgique)"
+    ],
+    "note": 58,
+    "libelle": "Plutôt positif",
+    "pourquoi": "Un nouveau contrat gazier et une mise en service d'actifs de stockage d'énergie sont des signaux positifs modérés pour TotalEnergies, sans impact chiffré annoncé.",
+    "sources": [
+     {
+      "titre": "Vallourec remporte un contrat auprès de TotalEnergies pour développer un champ gazier en Azerbaïdjan",
+      "source": "ABC Bourse",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdnAxRnFwQVB2bkNTWVY4WkZSRy1HTFI2UTMyZ2tpZFV0QVZrN1U4ajg3S3JVWkUxbXprdEd3VnFXZ1haWWIzbHpuckd2YjZiWmF1M0p2S19CcGR4SUp5Z05ab3pKTWItYXBoUU5DTGdsVEE2WVFhcWZqUXZXMDNmckw5RnJINTNBdzZoM0JfOHVVbUhPT21jdnVZNVRPX3paZXhCdU8ya0wzTG5QeFhzUHNsVzFtcUNnenBtNUR3?oc=5",
+      "date": "2026-12-09T16:48+00:00"
+     },
+     {
+      "titre": "TotalEnergies a inauguré à Feluy son deuxième parc de batteries en Belgique: \"Une fierté\" pour TotalEnergies",
+      "source": "L'Avenir",
+      "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxPb1NJUnRWLXdnOHFiblNEaVk4UHVnLVg2TkZRM00xLUpxekFzZHpwR1U2SzdRTEJTM1lqQUdCckVUVGxwWXBzZTd2bGhRd1hQVllobHFidEVXaFVLRThkRHdzRDRVaFU1VVV0MkQwRnl6WXlHa1RNVU0xSHpYRmxRX0Y0cDdnVTZaMkdEUFVTUUpKZk9KZjh6WGRnbVkzZnJVYk0yVWF5b2dEQ0h1eWhsRVRLTGhHcTE5REZjeUhmVHpfSDFGQVdhdjNzZV9nQURDVC1IRGF3ZnhWOUxCTWY1cnFsWmVrTklFTS1DVTN6Rll0cmJ2dDducS1wWlo5WmVnYk9mOVBMd2I5UUQwTlhpV0otWlZKOGlfV3ZMNG9n?oc=5",
+      "date": "2026-12-09T15:32+00:00"
+     },
+     {
+      "titre": "TotalEnergies inaugure son deuxième parc de batteries belge à Feluy",
+      "source": "DHnet",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxONlJUMkp4REhLYjRENjJtMS03UG1BdzExaTNtMGJLTVZGUnVmZDBQYTI5UmtlY19iMUtIYl9WX1dpZXJBMmJZQ095aldvWnV3aVF2bktEb2h3NFdtOHJwOVhLNUtRakxON09welBfaVNCUHlqT3UtVXJob2xZQ2p6d3VVN3ZLdGk2cUhtVmVoMnJZRmNMM3NnNVBtMG5DakZjemtzTVVWNk1JY2JUcm00YlRfMHRnVFhvbmhIUnNWVlBYVUlBNi1tSXVYOWRpcmJTQVVFaE5IOWJFUQ?oc=5",
+      "date": "2026-12-09T15:01+00:00"
+     }
+    ],
+    "date": "2026-12-09T16:48+00:00"
+   }
+  },
+  "DG.PA": {
+   "prix": 118.8,
+   "devise": "EUR",
+   "variation": 0.51,
+   "seance": "2026-12-09",
+   "nb_titres": 9,
+   "actu": {
+    "resume": "Vinci signe avec l'État le contrat de concession de l'autoroute A154-A120 (Rouen-Orléans), long d'environ 100 km.",
+    "points": [
+     "Concession signée avec l'État",
+     "Liaison A154-A120, axe Rouen-Orléans",
+     "Environ 100 km de nouvelle autoroute"
+    ],
+    "note": 63,
+    "libelle": "Positif",
+    "pourquoi": "Un contrat de concession autoroutière majeur sécurise des revenus de construction et d'exploitation à long terme pour Vinci, sans que le montant financier ne soit précisé dans les titres.",
+    "sources": [
+     {
+      "titre": "Vinci signe avec l’Etat le contrat de concession de la future liaison autoroutière A154-A120 sur l’axe Rouen-Orléans",
+      "source": "Le Moniteur",
+      "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPMmNDRGcwWWlWY1gwSWtsV25MaDRoYUc0bVlhbVg4bG1hSDRTQmZYWl9UT1l0R21FYmhKNHhDR2Q5WTBrNk9ISy1BNGNLcWIxT2RzUDd1eGtXT2VoRkd6ZDBha3cxR2NQb2lvNl9HSXRGRHVkeFdOc2pkS1VOQTQ3aWNpajlsbkNCaEtqcGNMb1N3MWZ6VHQycnFBYXo3dXltTEhNZUphZW8zXzNwSFJ3NVl4d05acEh0X0tBNzJLRzVqWWNGa1p6aFVQUk1jLXF6dUNxOUk3bUVYaVllcmFaZF8tc184RloyM2NlRm9HeVoxcnVFV21oY0NuaG9pOVNMUHFZVm43VG0zR1dJTExiNlAyMjdXYk9xNHlSag?oc=5",
+      "date": "2026-12-09T15:16+00:00"
+     },
+     {
+      "titre": "Vinci construira une nouvelle autoroute française de 100 km de long.",
+      "source": "Construction Briefing",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNTmdrZVJTOFk0NnFwX25aOXVOTHVVTnVtU3pLRU1ReTViaUVieFNTaHBuSWd3bXJTY244WTl0eUdZcnhRODFPZnB1VXFJQzZYbVFHdjQ2ZTNWZ0pTS3hYbmNpZ0xrQnJ5LU9tRkFtaFhycTlUc1hEVXN3VW1fbHAzQzNLZWRNTjFIanhiWHQ2U01uY0FDODRseHVzeEZiSGpZeEQ2QThXOFk1MXNNQkM2WTlISEg4MktFTXpQYi1qU2Z5c3huQXVn?oc=5",
+      "date": "2026-12-09T16:02+00:00"
+     },
+     {
+      "titre": "Vinci remporte un important contrat autoroutier en France",
+      "source": "Bourse Direct",
+      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQVEZZbVd2VGt1b3ZTYUdLb2RPbmpVbnBCeXFWNHo0R2tPUDg4S000allwQU84QUtEeGVJUWdoODdiUmZ1NW8tUlNDaWdyOU95VGhzeFBPRERiUVduRWlNY005XzFaRHRpTzdtek9McVBhS1dyWi05UjZsN1d3eXVhTkZvaDF4a2prTVZNNUk5eVVTbWNiY3c4WXhsRkxEMm9maWxqWnN2RzNWYzA3YW8xSFM1OFNUYWpLOE9OLTNCSFdqU3lEdDJKYzZqTU1WOXBrdnAyVVJkelpheEhMNTZaRVlkdWxZSi1VY3JLaVJTTDZDX1hEUHM3eHZ1VnBvSmU4R2VIcHNBSVhDdw?oc=5",
+      "date": "2026-12-09T15:14+00:00"
+     }
+    ],
+    "date": "2026-12-09T16:02+00:00"
+   }
+  },
+  "V": {
+   "prix": 439.72,
+   "devise": "USD",
+   "variation": 0.51,
+   "seance": "2026-12-09",
+   "nb_titres": 8,
+   "actu": {
+    "resume": "L'UE donne son feu vert à l'euro numérique, une alternative européenne qui pourrait concurrencer Visa et Mastercard dès 2029.",
+    "points": [
+     "Feu vert de l'UE à la création de l'euro numérique",
+     "Lancement visé en 2029",
+     "Alternative européenne aux géants Visa et Mastercard"
+    ],
+    "note": 42,
+    "libelle": "Plutôt négatif",
+    "pourquoi": "Le projet d'euro numérique est un risque de concurrence de long terme pour Visa, mais son lancement est lointain et son effet immédiat reste faible.",
+    "sources": [
+     {
+      "titre": "Feu vert à la création de l'euro numérique, alternative européenne à Visa et Mastercard",
+      "source": "France 24",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPOV80U3Faalpmc2kza1pzQUN1N19fbVpubzFmYzZIOUd3M0VhbjZmbFNlWlBKNlFQWklEcGoyZTR2U2ZhUGIzVG5UTFFKZEZvS3RKa1VCcDZvN1hEN3d0R2ZrdkozX0dQTVZrWURrZW1ERmRBeVcyUUVHR0ZlbXpMZldNOHpSV1Y3X0pONDJkMVQwNFdCc2hNOHpzVkNQeUNvYnMyN2hLZXZJYVQwQ09yNXNyaU9VR1ZMNzI0MUliSlJGaFVsaUkxbkJoMHF1Y1ZfLUxSeXVOaGJlaHlMSFVlSkd2d0hWUHU3WXdQWGZKTkJQTVU1bllB?oc=5",
+      "date": "2026-12-10T06:21+00:00"
+     },
+     {
+      "titre": "Un accord européen ouvre la voie au lancement de l’euro numérique en 2029",
+      "source": "20 Minutes",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPeU90ZndlWUZuV2RzRzlyVzBseWZweTVFQ3o1SHNnZDRYbDdVdXZzVnFOR2otenhIanhzSkR2WTNtUXROZTEtekxfdWRfQzdqUWpCZUlxWHhIU1QtaEtkaW5WTkhnbFl4VF9rYzZpbzhVX2pMZUtZeWNyOXROVUJyQ1U0MXQyRUxrY0pBUXRNNnR5d2tPM19fbVFuV1BiUTlzZU1KTS1HSTFUTXc1T05RVUtRckhtY1h0d2c?oc=5",
+      "date": "2026-12-10T06:19+00:00"
+     },
+     {
+      "titre": "L’Union européenne donne le feu vert à la création de l’euro numérique, une alternative européenne à Visa et Mastercard",
+      "source": "Ouest-France",
+      "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxOdVVoV0hwVmhYNTFkMTR4U0RRMnRRYlZmcFRINUQwdmpHZzNUb1lnSUs2U3JCUlVtSU5HeFVMb2N5WVhhSW9ESjE0TXowOXZHWVh5U1QwMFJQNDlsV01tR2R4aUx2clVaQ0RfVFJTNWxxSlZOODZlNTJCUy1velhrM0NVck5JUUw1ZUlqOVB5SUJXMWtmakI0MUUzLThnZFVBX2VYMzhDWDZkUnRERWxBUFpob1FoMXpqcXdkeWMyNDJFV0ZCazE5ZzVETFZxU2U0cnNvM3RwNzFCUEtUaWljc1V5MXpIOElrMGtVMmhwYU5QdGVERlpFQ2RKejhDa19VcFFxNlFDWW5mQlVsYmpjelhBbUhsa1lpbjJwR19naDRwRHVHaUsxSFY5LUNEV3hCTUJNX29JM2RXZWZs?oc=5",
+      "date": "2026-12-10T06:08+00:00"
+     }
+    ],
+    "date": "2026-12-10T06:21+00:00"
+   }
+  }
+ }
+}
