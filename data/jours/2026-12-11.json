@@ -1,0 +1,514 @@
+{
+ "jour": "2026-12-11",
+ "genere_le": "2026-12-11T06:27+00:00",
+ "planifie": true,
+ "fenetre": {
+  "debut": "2026-12-10T14:27+00:00",
+  "fin": "2026-12-11T06:27+00:00"
+ },
+ "actions": {
+  "AI.PA": {
+   "prix": 186.62,
+   "devise": "EUR",
+   "variation": -3.73,
+   "seance": "2026-12-10",
+   "nb_titres": 15,
+   "actu": {
+    "resume": "Mizuho maintient sa recommandation de surperformance sur Air Liquide et relève son objectif de cours de 200 à 215 EUR.",
+    "points": [
+     "Recommandation de surperformance maintenue",
+     "Objectif de cours relevé de 200 EUR à 215 EUR"
+    ],
+    "note": 63,
+    "libelle": "Positif",
+    "pourquoi": "Un relèvement d'objectif de cours par un broker est un signal positif pour les investisseurs, mais l'effet reste modéré, sans nouvelle opérationnelle sur l'entreprise.",
+    "sources": [
+     {
+      "titre": "Air Liquide : Mizuho Securities maintient sa recommandation de surperformance et relève son objectif de cours de 200 EUR à 215 EUR.",
+      "source": "Zonebourse Suisse",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPUC1wdlloRVYyYVFQXzdSUS1iQ1FkVHlLbDhhSy1KOUI2Uy1xMXBYOEZPMnJqYV9aQnBGSmlPemk0M19US3JCakxGeVN1YzNSeDN4cjBDWWVwTmNLQWhWSUtzSTMzM0hNMHhlbDJnNUlmd0ZvcENpZ0VIOUdoNWZwVlhZcnllc1o2WjZzanA3YlRhbTYxRHVQSmZnMEM1eEpNRkE5YWx3XzhBLVNtbWU3S0ZhSGlWZTZRRDk0TG80dmNORmpIaVZpQ3VMMHR4Y1JaQkd1OXRJbUhEWFphSEd2MlFEeGR3OXBCYnJqbnNiUQ?oc=5",
+      "date": "2026-12-11T05:45+00:00"
+     }
+    ],
+    "date": "2026-12-11T05:45+00:00"
+   }
+  },
+  "AIR.PA": {
+   "prix": 201.15,
+   "devise": "EUR",
+   "variation": 2.22,
+   "seance": "2026-12-10",
+   "nb_titres": 15,
+   "actu": {
+    "resume": "Une recommandation de sécurité vise plus de 13 000 appareils, mettant Airbus et Safran sous pression.",
+    "points": [
+     "Plus de 13 000 appareils concernés",
+     "Airbus et Safran sous pression"
+    ],
+    "note": 30,
+    "libelle": "Négatif",
+    "pourquoi": "Une recommandation de sécurité aussi large peut entraîner des coûts de contrôle et des retards de livraison ; l'ampleur réelle de l'impact reste incertaine.",
+    "sources": [
+     {
+      "titre": "Airbus et Safran sous pression après une recommandation de sécurité visant plus de 13.000 appareils",
+      "source": "재경일보",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8yTTRSWkNxZmstbDdtbjA3UHdLWWdzaU5McDVpdzAtT0t1Y29NVU92QVBzbzhIYmdnclVQVlBpV1hDNV9CYV9XUlhxWGVvQnRReS11a1lrVmp4Zk0xY3JFcA?oc=5",
+      "date": "2026-12-10T18:03+00:00"
+     }
+    ],
+    "date": "2026-12-10T18:03+00:00"
+   }
+  },
+  "AAPL": {
+   "prix": 341.43,
+   "devise": "USD",
+   "variation": -3.08,
+   "seance": "2026-12-10",
+   "nb_titres": 15,
+   "actu": {
+    "resume": "Apple bloque des applications iPhone pour factures impayées.",
+    "points": [
+     "Applications iPhone bloquées",
+     "Cause : factures impayées",
+     "Impact limité sur les ventes"
+    ],
+    "note": 45,
+    "libelle": "Plutôt négatif",
+    "pourquoi": "Information réelle sur une décision de la plateforme, mais l'impact financier semble modeste et les détails manquent.",
+    "sources": [
+     {
+      "titre": "Apple bloque des applications iPhone pour cause de factures impayées",
+      "source": "Notebookcheck.fr",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZnVVZGx4VWIwaDNqQk1pVXFVLVB3dklQRHRPaG5pNkp4YnJzazFLOTFPclkxd1FsT0JyRFRqVGd0MlEyT3lUallyenBHWVpfTjAwZ2gxNDctV19oWUtYS0VMN2NNXzBNeGxjZTVPUVd4bGFRUVJHVGZCQ0tXdjVHT3VZREM3ZDBFQmNHM3pUUVBCTzVxaTIyMHlYNTlpSlc0X25ScFRGM0htM3doTk5raEFBOA?oc=5",
+      "date": "2026-12-11T04:38+00:00"
+     }
+    ],
+    "date": "2026-12-11T04:38+00:00"
+   }
+  },
+  "CS.PA": {
+   "prix": 46.9,
+   "devise": "EUR",
+   "variation": -1.41,
+   "seance": "2026-12-10",
+   "nb_titres": 9
+  },
+  "BNP.PA": {
+   "prix": 92.97,
+   "devise": "EUR",
+   "variation": -0.97,
+   "seance": "2026-12-10",
+   "nb_titres": 15,
+   "actu": {
+    "resume": "BNP Paribas Immobilier Promotion ouvre trois nouvelles implantations régionales.",
+    "points": [
+     "Trois implantations régionales ouvertes",
+     "Deux directeurs du développement nommés (Grand Ouest, Hauts-de-France-Normandie)"
+    ],
+    "note": 52,
+    "libelle": "Neutre",
+    "pourquoi": "Il s'agit d'une expansion de la filiale immobilière, utile mais d'impact limité sur le groupe BNP Paribas. Aucun chiffre financier n'est communiqué.",
+    "sources": [
+     {
+      "titre": "BNP Paribas immobilier promotion nomme deux directeurs du développement pour le grand Ouest et le périmètre Hauts-de-France-Normandie",
+      "source": "Ouest-France",
+      "url": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxQQ08tdkxpdVpwanBNb18zemhvZHQydlhnNHZsMkZpaWdvTlkxSVhybXNsUDJ3WG42MGp2Q2FXVFVyZllzQVZfLUhEZjFyOFJYZmFaVmEtSG0yalZhcWxuQ3d5anNYa1FpU2ZPQW1MX0JyQ19vRTU3cDRjaWtMTzJETkN5YU1NN0Mxa2lNcmFzTFlncTQ5cGRjeUVzUC15R01HLWxEdDhjT3g3QmRVdkRDQnlrcWdwTk91WS1qZk5tVUFJaVR5cVRPN0xEUFBNdkZkd1pVbTVZS3laUGFTa3d2OGpobDVsZ1ZmYjMtWDBlMlpkVkZWc3hKNk01OGlscEV2U2JfUWwwRml6Z0tUTlhFZW1SZTREVi1nYXJFbUpXbjY3aVhlSVBrSG55Q0t2NmVrUk1aVTdEVllqN0NEYkZjc2d5ajR2WTktcmR1STlsNTY4Q2tFV2F2ZVVQWUR4UmVyUU0wZDF0cHI?oc=5",
+      "date": "2026-12-11T05:30+00:00"
+     },
+     {
+      "titre": "Trois nouvelles implantations régionales pour BNP Paribas Immobilier Promotion",
+      "source": "Business Immo",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOVVMxOXpkNTFueTJEdkhxU3VOZGg1QWhtcC1qSmpkU3VFOXZTVEpwVW93b3p1akdTeFNDS1I2b0JoUXQyYmRVZGdSNFBlZVQtc01pdC1YY0ZKc193cVkzSGF2UTZsUXFJa25MbmMtV2FpTlhmLUkxSERLYXMtOGJHZlFzVm5rZzVMcjUxa2xUOTJpU2VtUmZWWGV1QVpLRmlLWUVzYlVMTE5uMFJBZkNfdWh0TWZSVXFMSU4xSU1nckFnQi0zRkhiMXZKZHl5VU1LdXc?oc=5",
+      "date": "2026-12-10T15:48+00:00"
+     }
+    ],
+    "date": "2026-12-11T05:30+00:00"
+   }
+  },
+  "EN.PA": {
+   "prix": 45.45,
+   "devise": "EUR",
+   "variation": -0.11,
+   "seance": "2026-12-10",
+   "nb_titres": 13,
+   "actu": {
+    "resume": "TF1, filiale de Bouygues, relance le rachat de M6 pour 1,9 milliard d'euros, avec un protocole d'accord signé.",
+    "points": [
+     "Rachat de M6 par TF1 : 1,9 milliard d'euros",
+     "Fusion envisagée de TF1+ et M6+",
+     "Analystes divisés sur la prime offerte"
+    ],
+    "note": 55,
+    "libelle": "Plutôt positif",
+    "pourquoi": "Opération majeure pour le groupe, mais son impact sur Bouygues reste indirect via TF1 et dépend de la prime payée et des synergies. Les analystes sont partagés, d'où une note proche du neutre.",
+    "sources": [
+     {
+      "titre": "Rachat de M6 par TF1 : un protocole à 1,9 milliard d’euros",
+      "source": "business-times.fr",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9IQVI3YndGdlg5VWtqNVk5QTVnWmJoX3ZxYmI2VDJLR18zVkxnUXctR3JEOTFlLUNKZ3lRWEhjRUotYjNWVXc5d2hRRExPbXZhbmROUnU0Y3phV1VyczAtWDh4QjJaeFR5WkhvNEdaTmozWXl5N2xsTFMyQVlkYjQ?oc=5",
+      "date": "2026-12-11T04:31+00:00"
+     },
+     {
+      "titre": "TF1-M6 : CMA CGM renonce à contre-attaquer, Bouygues sûr de son coup, les analystes divisés sur la prime",
+      "source": "The Media Leader",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNTFZ1VFlIUmdVZDRjQy1NMHBpQ2NYc1dkSVhHaGpnampncWJJczBRdVhYYWU0MTE1STZhT2NYZlZrTUdSQWJxSThEZVBwbnZENE9xLUM1QXpyUHRHZ2pUMVBYLThCNGdtT21ucFpGUnRBa05xbXJBdHVzaG1rTjViLW1DOWx5WUNkaUZRWUd4c0RDSUxDN0p5TGlNMVRfN0VSWDA2aGxGNnF2VXNENFVEVFJYdnU5VTcxclNIc0dIY0tTd1NIQmpfdHRJWQ?oc=5",
+      "date": "2026-12-10T18:55+00:00"
+     },
+     {
+      "titre": "TF1 veut racheter M6 pour 1,9 milliard d'euros et fusionner TF1+ et M6+",
+      "source": "Mac4Ever",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPN2g2d1JYSmRGUXlCb1ljQ0dBaVlfRGxrX1J0NVFKSDhFeEJ1ZXowT1RCTDlyd0lUNlBZWi10YzJTNW9ZSlg2dGFWbFd0MEhyQi1xVVk3aDlPejh6Z0VnaGZYZ1hVcVJnOHpKZUJ1dFBONlJCdm1NY1c5UkJyOWdwaERzTy1zaUp5ZnhwWTAxRkU2U2F6b0pJOFVWLWNpVWdOUS14a1NhYw?oc=5",
+      "date": "2026-12-10T15:53+00:00"
+     }
+    ],
+    "date": "2026-12-11T04:31+00:00"
+   }
+  },
+  "AVGO": {
+   "prix": 322.66,
+   "devise": "USD",
+   "variation": 1.99,
+   "seance": "2026-12-10",
+   "nb_titres": 15,
+   "actu": {
+    "resume": "Broadcom publie un CA IA en hausse de 245 % et vise 125 milliards de dollars de prévisions IA en 2027, relevées.",
+    "points": [
+     "CA puces IA en hausse de 245 %",
+     "Prévision IA de 125 milliards de dollars en 2027",
+     "Guidance de croissance de 100 % saluée, action en hausse de plus de 8 % en séance"
+    ],
+    "note": 80,
+    "libelle": "Positif",
+    "pourquoi": "Résultats et prévisions IA nettement au-dessus des attentes, avec une demande Google en hausse selon Citi ; c'est une nouvelle majeure et très positive pour le cours. Un objectif de cours abaissé à 465 $ par un courtier tempère légèrement l'élan.",
+    "sources": [
+     {
+      "titre": "Le chiffre d’affaires de Broadcom dans les puces d’IA bondit de 245 % : les puces sur mesure deviennent la deuxième voie du calcul pour l’IA",
+      "source": "www.tmgm.com",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQNTQxUVN6ay1zMk9GdEFqR0V4OW9OMUFfT0o2YzhndE11MDlaazNFcEhWZFhQUjZ2WXU4dmhpOUF4SmVvY1ZldEVwWFNiU3JIejNLR1lJTnYyeEFsaU0zQ3R5WEo0VFh6SFkwMTFWenFRbWJZSkRaZ3R2SU9ub0pKMklLUGg?oc=5",
+      "date": "2026-12-11T04:26+00:00"
+     },
+     {
+      "titre": "Broadcom : prévision IA de 125 milliards en 2027",
+      "source": "NeoTeo",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNXFJTkpXR3Q0aEZwUkRSY2JLYjFkOVprSHg1bWFYWXNod2l3c3pOMTNuTm8xNEcwTFFJT2M4VWs1NWdWUlB1dEpDbDRTRmRxV2NhYWtvZWZ0RlpHU3dvbUw2ekhIZHJiMWJIdjc5dzMzb2RIYktyMDQzMzhIOHh0cmNXV25mUGEweXdyaWZSbFRjalVjajd3cjdoeVdoNzNQVWN6S2xkdllqb2VLRE9SUm9MZw?oc=5",
+      "date": "2026-12-10T20:33+00:00"
+     },
+     {
+      "titre": "Broadcom Rises 5% on 100% Growth Guide as Citi Says “Google Demand Is Increasing”",
+      "source": "TIKR.com",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZVEwbjgtZHBBa1VaNHNUaTUzTFFuVDY1Yno3NzRyTmpiUEFmYVd4Zl9mOTRLdnIyMU85VjhNeVBHWElQZmo3UVk4RWRKX18zMGhZSEtyUUt1UUlTOFMtLW9mRW1iQnlWZVJ3NjlkXy1YNnlxaGkzc2FGRlMwbFdWVmdtOG16aUs5d2JOVVZLR1dqdDlzWEdERUMtU3VjdmFJZ00yaE9xNXFFQQ?oc=5",
+      "date": "2026-12-10T20:43+00:00"
+     }
+    ],
+    "date": "2026-12-11T04:26+00:00"
+   }
+  },
+  "KO": {
+   "prix": 95.18,
+   "devise": "USD",
+   "variation": -0.94,
+   "seance": "2026-12-10",
+   "nb_titres": 9,
+   "actu": {
+    "resume": "La Russie ne saisira pas les actifs de Coca-Cola sur son territoire, a annoncé Poutine, après une demande de Trump.",
+    "points": [
+     "Pas de saisie des actifs de Coca-Cola en Russie",
+     "Décision liée à une demande de Trump"
+    ],
+    "note": 64,
+    "libelle": "Positif",
+    "pourquoi": "Lève le risque de perte d'actifs en Russie, un effet positif mais sans impact chiffré connu à ce stade.",
+    "sources": [
+     {
+      "titre": "Poutine et Trump : accord sur les actifs de Coca-Cola",
+      "source": "Daily Beirut",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObElLUWlLZ1ZkX01lMjhtNUtuN3JoRmNHR0FYLXlrWDhxU00yMVBaWHRQSE1BMzhYQTA0NldlZGVUZHBfbHZ4cEE3TWZJcGJNcWMzTTBNX2lxT29Tc2FsMzg2NXEwS2ZRWHhBNDlNdzZ0ZzdKcDRnQTlxTzRjMnpZRUp1Q3FxTW8?oc=5",
+      "date": "2026-12-10T15:26+00:00"
+     },
+     {
+      "titre": "Poutine : nous n’avons pas saisi les actifs de Coca-Cola en Russie à la demande de Trump",
+      "source": "Kurdistan TV",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB2YURJR3J0M0FJcC16YV96MEF3WTk0ZXRXN2t4TThXNjZfUFZ3bUtkczFyY1lSd1BhVW4wcHVhQ3hiNVA3VURETm5HM2l1a0ZDWDh3MFRFRUFXRHZfSjZPeGstU1ZaQQ?oc=5",
+      "date": "2026-12-10T15:02+00:00"
+     }
+    ],
+    "date": "2026-12-10T15:26+00:00"
+   }
+  },
+  "BN.PA": {
+   "prix": 67.04,
+   "devise": "EUR",
+   "variation": -0.97,
+   "seance": "2026-12-10",
+   "nb_titres": 5,
+   "actu": {
+    "resume": "Danone arrête la collecte de lait écrémé, ce qui inquiète les producteurs de beurre de la filière laitière.",
+    "points": [
+     "Arrêt de la collecte de lait écrémé",
+     "Inquiétude des producteurs de beurre",
+     "Bernstein réitère une opinion positive"
+    ],
+    "note": 45,
+    "libelle": "Plutôt négatif",
+    "pourquoi": "L'arrêt de collecte est une décision opérationnelle qui pèse sur la filière et peut créer des tensions, mais son impact financier direct reste limité. La réitération positive de Bernstein est une nouvelle légèrement favorable.",
+    "sources": [
+     {
+      "titre": "Circuit court | L’arrêt de la collecte de lait écrémé par Danone inquiète les producteurs de beurre",
+      "source": "Action agricole Picarde",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYlh6NHJRal94Zzd0N2lNTC1IV2FwdEwyNmlfTDRRQUQtRzZuZWNrNHMyYlo2Y0RDVkpZVVpiU05neXdRRjlsd0haajg0QXB4ZnljWlpVTFU3XzdmajZxYkNwbUZvUVVlaHg0ZUZWeG1wR2Q3QV9UdGViMHJtVmRTSW1PdkdKYlY2UDRCQ1VsLW44Tlo4T3ZjSTJKeVNydThTV2lQMGNHTzVWZ2RHcUFrbUZPMDlJTFlPRmRzZ3k0TQ?oc=5",
+      "date": "2026-12-11T05:00+00:00"
+     },
+     {
+      "titre": "Danone : Bernstein réitère son opinion positive sur le titre",
+      "source": "Zonebourse Suisse",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTDc1dmh0dFJteWtOeS0zdFpMdTZmTk45UE5vRGt3eU53dzlKTksxekEydHFhUENrR1pkNjdOdnRSWXh2UnRMVUJ0TjA2cmhfaGRXcHBwT0JLR1NkZHNpcEo0TF9Sd3hCTjFpUTFWZVota1BUTlNSdU9HaFktUWp4Nl9WVjZlS0FDZDg0QUtUTnVQZUtyRUJkNjZ4eDlpYzRhWDdULXpXUjI5SVdvNzZwNjgtbnM0U1BtS0E?oc=5",
+      "date": "2026-12-10T16:38+00:00"
+     }
+    ],
+    "date": "2026-12-11T05:00+00:00"
+   }
+  },
+  "HIVE": {
+   "prix": 1.27,
+   "devise": "USD",
+   "variation": -9.93,
+   "seance": "2026-12-10",
+   "nb_titres": 5
+  },
+  "MC.PA": {
+   "prix": 386.7,
+   "devise": "EUR",
+   "variation": -2.11,
+   "seance": "2026-12-10",
+   "nb_titres": 14,
+   "actu": {
+    "resume": "Un styliste star de Dior, après 15 ans de maison, est écarté par Bernard Arnault malgré de bons résultats",
+    "points": [
+     "Décision personnelle de Bernard Arnault selon l'article",
+     "826 M€ de chiffre d'affaires cité pour ce créateur",
+     "Départ d'un visage créatif majeur de la maison Dior"
+    ],
+    "note": 40,
+    "libelle": "Plutôt négatif",
+    "pourquoi": "Le départ d'un créateur clé d'une marque phare crée un doute sur la continuité créative, même si la marque reste solide. La guerre de succession dans la famille Arnault ajoute un peu d'incertitude de gouvernance.",
+    "sources": [
+     {
+      "titre": "Après 15 ans chez Dior, ce styliste star a été écarté par Bernard Arnault malgré 826 millions d'euros de chiffre d'affaires : \"Oui, j'ai pris la décision\"",
+      "source": "Purepeople",
+      "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQcmpjZFk1Z1hRZXl1NjJhbmJnbThfYzdNZmNFb2E2eEFqcTFCNnRKYU5fSGxNVk1mQ1B2TU5aZEhxeG1MQWtWNnUtTzNOZ2I5Tk54WUxvNS1ON1FOQWxYUXhTRUdyeUs4LWZYNmd5cXYwM1BIUjc1MEFQRWRWQ0tHVXJwOWwyLW1QY0VpQXlWMW0xQzl3UTFvd3g4bWFwN0VabWZ0WGU1Sm9NZXJyQkhlb1FCSWJTWUh4TUhQMEZIOWlhOFlyN0RQeHJRalhRaGlLMGxYZEl5b2VlLXhucXRfWXpyN1U5SEFPY01YeUpvd1lSMU5kaEsxMWx2Y21ETFcyNmFRVkZaOHJnTTJnYUpIWE5FcWNVeEFicHc?oc=5",
+      "date": "2026-12-11T05:30+00:00"
+     },
+     {
+      "titre": "Admiration, rancœurs et paillettes : la guerre de succession bat son plein dans la famille Arnault et fait trembler l’Élysée",
+      "source": "lanouvellerepublique.fr",
+      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPOFBySmpobHlZTjNHOGJhOEcyVlEwaUphaTFYOEszVEpWTGF0UEdBLV8zQ0E0SlFJRWNTSjBocEpLbmVEYVZCLUlkdlJ6U0dtZEVoLTZtaVZhdmNqNnFWSmxtYXhDZjZfX0NzYU1xNzV2TkhxSzJXX015VnAzanIySko4M0lWdE9kZWN6bmFWdUQ2bU5TanJmRy1ZT3dQRlVibDZ4VEFMdUZGYnRUR2k2d2N2NjRUX0VlaENoUWExWUZrR0E2VDBwa1ItTkVUVXUzYmNPNFRCekIzUXNTSXkwdEY3enEwSEtya3U3N3BqVmJTclRnOWNPRTIzaDl5ZFJwYUhheHRNQjYtQQ?oc=5",
+      "date": "2026-12-10T19:00+00:00"
+     }
+    ],
+    "date": "2026-12-11T05:30+00:00"
+   }
+  },
+  "NVDA": {
+   "prix": 125.57,
+   "devise": "USD",
+   "variation": -5.46,
+   "seance": "2026-12-10",
+   "nb_titres": 15,
+   "actu": {
+    "resume": "Jensen Huang promet devant le Congrès de meilleurs contrôles pour empêcher le détournement de puces IA vers la Chine.",
+    "points": [
+     "Audition de Jensen Huang au Congrès américain",
+     "Élus démocrates dénoncent un échec du contre-espionnage",
+     "Des entreprises chinoises veulent louer des capacités de calcul aux États-Unis"
+    ],
+    "note": 35,
+    "libelle": "Négatif",
+    "pourquoi": "Affaire de détournement de puces vers la Chine : risque réglementaire et de restrictions à l'export qui pèse sur les ventes, mais les engagements de contrôle limitent l'impact immédiat.",
+    "sources": [
+     {
+      "titre": "Nvidia : auditionné par le Congrès, Jensen Huang promet de meilleurs contrôles pour éviter le détournement de puces",
+      "source": "Le Monde.fr",
+      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQVmtlQXk1OXFrTDhHMF9wTEdIWDUxNmVJNmZ1bkVUVkxELVFNVWt3alAwTGpiRzAwUktrQ1J5OFVpcWFneGdPTTd6YUJZM3pUbVVvZXF2dXA0dE51aG9BX1R4ZVJNdDdHTWlSclVla2N4dGhKODN1VTBzeXloUllkN0RzUzAtc0lsY08wWWt2RVc1WUhrTnRLNjM2SU96dmVlMUpZb2ZSZFNMMGFab1lSRWtaZkNtRVU3dWF6QTZFSDlFMXBYQ25YaHlZN3NTaS11R0ZZT19tX0x1cFhEZVhBeEttR1UzUFFHbFNyU2ZqRzd5Y09DbzRJU1RweTJHbllaWDRsR01mbk9QODk4WWFQcjNlV2Y?oc=5",
+      "date": "2026-12-11T00:27+00:00"
+     },
+     {
+      "titre": "Le PDG de Nvidia annonce des mesures pour contrôler les exportations de puces vers la Chine.",
+      "source": "Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRk5wNHBYTWtMLXA1cTRYZ3ROeFRKVWVCaVRmTXRmUlFibmM4ckJ5NkpuYjdWeTdqaDg4VWRoMWxyaVhydnA4N0hBbUFQTXI2QmltanpySGtHN2x1bkNpbkYzbDdSQmY0Y3ZlU1dtMnlCay1jT29yVGhLRkxrRGYzb3gzT05IaE10bHBudUR3?oc=5",
+      "date": "2026-12-11T04:44+00:00"
+     },
+     {
+      "titre": "Des entreprises chinoises cherchent à louer les capacités de calcul de Nvidia aux États-Unis.",
+      "source": "Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRExwRlJEMHlnVzNHa2VTeXY0Ty1SLVBQMFF0TU0wUEt1ekxjSktONEo1YllBUVl1VTZpa3M5a0lieGRWUGVUWnJUS1RaS0NiVUx0LUlqbFVxeFFqQlREV3hwQ1ZENWRzUk01ZlNEUUZSWXMtVXdaUTg5UF9QclJ6bzVhUkdyeEt1VHNzOFZFZUctd190OE5ibW5Ud1E?oc=5",
+      "date": "2026-12-11T00:12+00:00"
+     }
+    ],
+    "date": "2026-12-11T04:44+00:00"
+   }
+  },
+  "ORA.PA": {
+   "prix": 15.57,
+   "devise": "EUR",
+   "variation": 0.71,
+   "seance": "2026-12-10",
+   "nb_titres": 2
+  },
+  "SAN.PA": {
+   "prix": 97.3,
+   "devise": "EUR",
+   "variation": -1.55,
+   "seance": "2026-12-10",
+   "nb_titres": 3,
+   "actu": {
+    "resume": "Banco Sabadell dégrade Sanofi de « surpondérer » à « sous-pondérer » avec un objectif de cours de 100 EUR.",
+    "points": [
+     "Recommandation passée de surpondérer à sous-pondérer",
+     "Objectif de cours : 100 EUR"
+    ],
+    "note": 30,
+    "libelle": "Négatif",
+    "pourquoi": "Dégradation d'un analyste nette à la baisse, dans un contexte où Sanofi réduit ses investissements en neurologie ; effet probable sur le sentiment plutôt que sur les résultats.",
+    "sources": [
+     {
+      "titre": "Sanofi : Banco Sabadell dégrade sa recommandation de surpondérer à sous-pondérer, avec un objectif de cours de 100 EUR.",
+      "source": "Zonebourse Suisse",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPakFhU0JSLXlLUDcydURMR01ab2NBaG5UbkJfeHFFdHA3bjk3QUFnT19JLWdfOGxaSnhuc1ZvOHZfNFhCVS0wMkdNT2NhNU94OW05a2JyWUdNTWl3TTNQSzVlZzdrclRjWWNzNEcxeHlxWWVGekFCQjEyWkR0bHo2TTlrQU50QWRySGhSYk1SbnlTa2lucWFfRzFPaUVaMW4zY1lMeV82ek1ULWZwRzk4a2xqZ0hYNzdDTWtJWU1FZnY2ZmVYcnV2d0kxbVYxeldWc1JzZ0xRT1dTVXp4NmljY1l0VTdzQzZVMmVvM0d3?oc=5",
+      "date": "2026-12-11T05:46+00:00"
+     },
+     {
+      "titre": "Alzheimer et Parkinson : Sanofi réduit ses investissements, qui prendra le relais ?",
+      "source": "Le nouvel Économiste",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPeWdvc2pqN1RDV2V1MkNOUUVyZjdDNzVTSExzU19XTkFpV28tbGJYMzRRdmhOTVdyaldpN0szQ0xlUDRvSm1OaVZNaEZydDdLVE1fdVdkZzFpd2RvcmVlMmlWdDIyQXBQVVdpdndNQTZoU2Z2WWp1MVA4VG9kTTVSbkhIRjBSTGZzOEZVSldoeEQ4TFV3czV0QTk3SG5mZ3JoMVdZdmpSZXhvX0Rkc1ItMV8yVzZYdVJFMFBMVXF1c0JDYlV3Z0ZvRXVha0ptV2hXanh3VkpNRklIUXZrR1hV?oc=5",
+      "date": "2026-12-10T21:08+00:00"
+     }
+    ],
+    "date": "2026-12-11T05:46+00:00"
+   }
+  },
+  "SU.PA": {
+   "prix": 228.55,
+   "devise": "EUR",
+   "variation": 0.75,
+   "seance": "2026-12-10",
+   "nb_titres": 15
+  },
+  "TTE.PA": {
+   "prix": 79.77,
+   "devise": "EUR",
+   "variation": -0.86,
+   "seance": "2026-12-10",
+   "nb_titres": 8,
+   "actu": {
+    "resume": "TotalEnergies investit 6,8 M€ dans une nouvelle aire de services à Coëtmieux.",
+    "points": [
+     "Investissement de 6,8 M€ à Coëtmieux",
+     "Huit points de recharge électrique à la nouvelle station de la RN12",
+     "Station inaugurée entre Lamballe et Saint-Brieuc"
+    ],
+    "note": 54,
+    "libelle": "Plutôt positif",
+    "pourquoi": "Investissement local dans le réseau de stations et la recharge électrique : effet réel mais limité sur le cours. Les autres titres sont sans effet notable (commentaires de cours, polémique fiscale, sponsoring).",
+    "sources": [
+     {
+      "titre": "TotalEnergies investit 6,8 M€ dans une nouvelle aire de services à Coëtmieux",
+      "source": "Bretagne Économique",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQM1FEY0FxZ2xldmRFdXJLVUVmQzdVVzJ0WG1FREpyaElPM3RONWNzWi1PTUx0YnkzTGNvbnFnS1liNERSN0tPYTRXNUVBZG15Zk5KSG8zX3J0MkpEM3lGT2I4LTItWm9JMzg4MWNZY2pnQ0FkbmJ3R1pVakkxb093dXlPcU5ySHoyTUgxME8tWFZVU2M2SlJyVlNYNlZ5SEdYLWNNdFNHSEYyUFhGZHBZRm03Xy1xS09XR25xbWk4WGM?oc=5",
+      "date": "2026-12-10T17:54+00:00"
+     },
+     {
+      "titre": "Avec ses huit points de recharge électrique, cette station-service TotalEnergies, située au bord de la RN12, a été inaugurée en Bretagne",
+      "source": "Ouest-France",
+      "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxOc2YzeThSQnpvZ2RscGtjZllWbzMwZ2ZuNVpxeFd6UG1vMjRzWnUwRVlkTUNMSXUyTTY5ajNTYWVnU19zZWJpMTVhSkZOUUpIdjU0Z2steW9wYm45el9ZNXh5UVhXeEQwNFJHY2JIYmp2Qm9BWjctRW9uZHFWcnhoYmR0TWhWQjlDWlRoMVNRcVZZX0lDQTMyS21SZHdSbUtmdEF1cUpOVEFaazZROW1yWG54dmctR0hzcy05b1BzM0NRRDlMSngtUFJaZkNjTEgzVWZ6N2JzTzNZdmFuamZjY21UZ1hPMVIxdWVwaWdDN01tN3dpVV8td1Z0dTdsbVBRWnZWdnpvdDZVTjRNbWtTXzR6ZVhsdzhrNVlBaFlqWGl2QXpuYU1rTlo1WGM3YTFrQm9kbkpxVExfNXNHdnA0T3dtak1PX3M5?oc=5",
+      "date": "2026-12-10T19:40+00:00"
+     },
+     {
+      "titre": "TotalEnergies accompagne les transporteurs dans leur transition vers l'électrique",
+      "source": "Fédération Nationale des Transports Routiers | FNTR",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOekhFbGhFckQ5QkwtWXB3Z1FJVW5lX3Rwd1V2R1VVbnVmb3JSSkpOQVFNSW9hcDBRYkJaUTRzM3pZNE96X0I0QXB6eWVyY2dwMm1nUWlkMVVJT0hUTXpvb3VXem84QmFvUzZsejhiUzItUm5TQW5xUE5QcTN6NjhNT1BwaWFPMkJvbjg0V25yZHBKbjhoREVlZXNQS0tFM2VJX0dMejdmak9seW5rOXlTQ1JLQkxaZw?oc=5",
+      "date": "2026-12-10T15:21+00:00"
+     }
+    ],
+    "date": "2026-12-10T19:40+00:00"
+   }
+  },
+  "DG.PA": {
+   "prix": 118.25,
+   "devise": "EUR",
+   "variation": -0.13,
+   "seance": "2026-12-10",
+   "nb_titres": 15,
+   "actu": {
+    "resume": "Gatwick, filiale de Vinci Airports, va investir plus de 8 Md€ pour doubler ses capacités, un projet porteur pour Vinci.",
+    "points": [
+     "Investissement de plus de 8 Md€ à Londres Gatwick",
+     "Gatwick: 7 Md£ sur 15 ans, dont la moitié pour l'expansion",
+     "Vinci rachète OHLA ŽS en République tchèque"
+    ],
+    "note": 62,
+    "libelle": "Positif",
+    "pourquoi": "Projet d'expansion d'aéroport confié à Vinci Airports et acquisition en Europe centrale renforcent les perspectives, sans chiffre de rentabilité précisé.",
+    "sources": [
+     {
+      "titre": "Vinci : l'aéroport Londres Gatwick va investir plus de 8 milliards d'euros pour doubler ses capacités",
+      "source": "Zonebourse",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPRGptcTR1T2FLaXdLdjJZWUlUY08wQXpJdEo1WTE1c3lzU1E4bFJVdjFCVnZyRDh0TzZ5d1RaeE0xdUdCSnBOT2hTbGFTZ1J1ZmJyUzBOSklKd2Z0dWxGYnVsWDBJVVpkeGFMV1pxR05iZVB6a2YyVm1ic3lwMlRwX051R3gxc3JtNXBxNjNHczV4QnBTZGh0VkMtX3dXYWhZcjFod3Y5bHVPejVfQVQxLVBQdHRyWWpJLUpVbDI2QXNKdWZrS0pqV0QzWUp6a3UwcHRRTzk0ZU4xZlpTRS1rY09oZkc0WFBueGlQWktSSk4?oc=5",
+      "date": "2026-12-10T17:55+00:00"
+     },
+     {
+      "titre": "Vinci annonce que London Gatwick investira 7 milliards de livres sterling sur 15 ans, dont la moitié sera consacrée à son projet d’expansion",
+      "source": "Zonebourse Suisse",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQRmUxSmRMUGtWU1FYSDNmNVBkM2pZT1RLVmVWRlA5UHBGN0c0endIX2R2d2hMWkZuVDEzOHQ5clRSYW9XV3NkRWZadWtGVnc0WkhIc3FYMHJUTC1BX3VfX2NrWE1WckN0WkYzaDJLZ2Z2b0FPZ0Fma1dXOWZRQWhPOUpCN1l6TFZkMWNpUkVUcTk0RF90MTU0ZlhJdG1SLTJjeDlwaUFSWkVCMFNCdmpGMlI2dzEzRUpYU0NhXzViaEVJWFViNWxpMURLVzlxYkl5QXdQSTQxSG81UVpsQUlWV1R5MjA0RUVtTU1IM25hRzA?oc=5",
+      "date": "2026-12-10T17:22+00:00"
+     },
+     {
+      "titre": "Vinci va acquérir OHLA ŽS en République tchèque",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMkViYmg5a2ZTa2V1X2FjQ0VIc0hTcWhfbVZVdC1raFZCMFdFLU1yX3p3alU5Y0ttMFdQOUtzR2tsZ0tmSXJPMkhfNExBNF9PaHF1bVdHcjBSTWVKQnMxNjdXWlNucW40ZXg4N2xIdW9SSDB5UjFrLUQ4QWFUQU5WeFhkblJxSVFNZHo0Z0htektfWk9UUXNCMTFQb0RnUXl2c2tNU0tQUldqdTFKa0oyREFsdWhYcmZ0SnpmcTBKV2FVZlnSAcgBQVVfeXFMUHFmRVFzRjdWWVJ3SUZJRDg4Ym5XUXJhZldYTUo3R05GOWhWRGZiWERGRHBTS04yTUgtcVU1aDY4ZnZZZVpXZGRuXzhlV1VtSU9jNXJUYzYwVkRaUl9BRUwwMEtvSUhGZVhPWFM5MGNvSXZOclQySlNwMVRxcU15S1pYc3FNay0tYm9nLXlvNXprODBOQndiNlNFOHVCT1N2TzF5MmVFcmRfa3RsaFRqN0lVNkFkX3JMV3dxMGpDZXFuOFdvR2Q1dk8?oc=5",
+      "date": "2026-12-10T17:22+00:00"
+     }
+    ],
+    "date": "2026-12-10T17:55+00:00"
+   }
+  },
+  "V": {
+   "prix": 430.51,
+   "devise": "USD",
+   "variation": -2.09,
+   "seance": "2026-12-10",
+   "nb_titres": 6,
+   "actu": {
+    "resume": "L'UE valide l'euro numérique, une alternative gratuite et hors-ligne à Visa et Mastercard en Europe.",
+    "points": [
+     "Euro numérique gratuit et hors-ligne validé par l'UE",
+     "Vise à réduire la dépendance aux géants américains des paiements",
+     "BofA Securities maintient sa recommandation d'achat"
+    ],
+    "note": 36,
+    "libelle": "Négatif",
+    "pourquoi": "Le projet d'euro numérique menace à terme la position de Visa en Europe, mais sa mise en œuvre reste lointaine. Le maintien à l'achat de BofA limite l'impact immédiat.",
+    "sources": [
+     {
+      "titre": "L'UE valide la création d'un euro numérique gratuit et hors-ligne, alternative à Visa et Mastercard",
+      "source": "PhonAndroid",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQcTBMYTQ0WDRldUNxSV9OVXFGcWtpSDNKWDd2dndYX0dCenlRVlhrT2p1dHhvR3JsYWFuRklSWkRrZGpqZFRDV3FjZ1J5NmxPOHJJWF9yQmRjOEg5RHA2Z19ha3dJTzBHLVU3ZnI2VGZJMEExNXVmQkZYSFI1ZzFseGY0b2Zha3VETVN3R0M0Sk5IVEd1SlNSQU9ad0pLeDZGWWlVaVozc2x2LWhkeDJvMDB4VmV0akYwN2xfTWo4TkR5LVdsWTMzcw?oc=5",
+      "date": "2026-12-10T15:52+00:00"
+     },
+     {
+      "titre": "Fini Visa et Mastercard? Le plan européen pour chasser les géants américains",
+      "source": "Blick",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNYUpfUm9pbmZyX3VrQnppcmhsU0pRM0JXb2FFR3NWYktFSGF3a3VBY2dBVVVJRGRXbXhKWlNESmZlSWtHYnRLdlB0QjE5Mkd1SXhwOU5GbVN1M0hSZzZjSDlqRnQ1RFVUR0o0WmRVazJIWm9zb19yNmdnSFRPTUhtVGRQa3RXODY3ZFZDdEcxYy1hODdpeXU2Wm9tRUJTSVJfVHZBdWVPVm9KblNObmd1cFBhODZVMmc?oc=5",
+      "date": "2026-12-10T23:36+00:00"
+     },
+     {
+      "titre": "Visa, Inc. : BofA Securities reste à l'achat",
+      "source": "Zonebourse Suisse",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPLUxzU1lIbmhTZDNnSmUwSmhGS3BPd2dwSDNDR3lTUnhRWDE1RXEwaU5UQk5MbFhVNkRoWGhWWm92ZnJPeEZzelZDSHFkeFgzMTBDTElIajVaZUU4cXFDN2pPZmxRRlczdjliSWdKM2o3ZlVYUGd1TG1xZm93VVl3LXJVV2VVQjlTa3d3WkZtdWhUN1BTUjZoaFpFTGRfaVZUbWc?oc=5",
+      "date": "2026-12-10T16:02+00:00"
+     }
+    ],
+    "date": "2026-12-10T23:36+00:00"
+   }
+  }
+ }
+}
