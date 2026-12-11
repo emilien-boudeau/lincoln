@@ -169,39 +169,7 @@
    "devise": "USD",
    "variation": 1.99,
    "seance": "2026-12-10",
-   "nb_titres": 15,
-   "actu": {
-    "resume": "Broadcom publie un CA IA en hausse de 245 % et vise 125 milliards de dollars de prévisions IA en 2027, relevées.",
-    "points": [
-     "CA puces IA en hausse de 245 %",
-     "Prévision IA de 125 milliards de dollars en 2027",
-     "Guidance de croissance de 100 % saluée, action en hausse de plus de 8 % en séance"
-    ],
-    "note": 80,
-    "libelle": "Positif",
-    "pourquoi": "Résultats et prévisions IA nettement au-dessus des attentes, avec une demande Google en hausse selon Citi ; c'est une nouvelle majeure et très positive pour le cours. Un objectif de cours abaissé à 465 $ par un courtier tempère légèrement l'élan.",
-    "sources": [
-     {
-      "titre": "Le chiffre d’affaires de Broadcom dans les puces d’IA bondit de 245 % : les puces sur mesure deviennent la deuxième voie du calcul pour l’IA",
-      "source": "www.tmgm.com",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQNTQxUVN6ay1zMk9GdEFqR0V4OW9OMUFfT0o2YzhndE11MDlaazNFcEhWZFhQUjZ2WXU4dmhpOUF4SmVvY1ZldEVwWFNiU3JIejNLR1lJTnYyeEFsaU0zQ3R5WEo0VFh6SFkwMTFWenFRbWJZSkRaZ3R2SU9ub0pKMklLUGg?oc=5",
-      "date": "2026-12-11T04:26+00:00"
-     },
-     {
-      "titre": "Broadcom : prévision IA de 125 milliards en 2027",
-      "source": "NeoTeo",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNXFJTkpXR3Q0aEZwUkRSY2JLYjFkOVprSHg1bWFYWXNod2l3c3pOMTNuTm8xNEcwTFFJT2M4VWs1NWdWUlB1dEpDbDRTRmRxV2NhYWtvZWZ0RlpHU3dvbUw2ekhIZHJiMWJIdjc5dzMzb2RIYktyMDQzMzhIOHh0cmNXV25mUGEweXdyaWZSbFRjalVjajd3cjdoeVdoNzNQVWN6S2xkdllqb2VLRE9SUm9MZw?oc=5",
-      "date": "2026-12-10T20:33+00:00"
-     },
-     {
-      "titre": "Broadcom Rises 5% on 100% Growth Guide as Citi Says “Google Demand Is Increasing”",
-      "source": "TIKR.com",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZVEwbjgtZHBBa1VaNHNUaTUzTFFuVDY1Yno3NzRyTmpiUEFmYVd4Zl9mOTRLdnIyMU85VjhNeVBHWElQZmo3UVk4RWRKX18zMGhZSEtyUUt1UUlTOFMtLW9mRW1iQnlWZVJ3NjlkXy1YNnlxaGkzc2FGRlMwbFdWVmdtOG16aUs5d2JOVVZLR1dqdDlzWEdERUMtU3VjdmFJZ00yaE9xNXFFQQ?oc=5",
-      "date": "2026-12-10T20:43+00:00"
-     }
-    ],
-    "date": "2026-12-11T04:26+00:00"
-   }
+   "nb_titres": 15
   },
   "KO": {
    "prix": 95.18,
@@ -476,39 +444,7 @@
    "devise": "USD",
    "variation": -2.09,
    "seance": "2026-12-10",
-   "nb_titres": 6,
-   "actu": {
-    "resume": "L'UE valide l'euro numérique, une alternative gratuite et hors-ligne à Visa et Mastercard en Europe.",
-    "points": [
-     "Euro numérique gratuit et hors-ligne validé par l'UE",
-     "Vise à réduire la dépendance aux géants américains des paiements",
-     "BofA Securities maintient sa recommandation d'achat"
-    ],
-    "note": 36,
-    "libelle": "Négatif",
-    "pourquoi": "Le projet d'euro numérique menace à terme la position de Visa en Europe, mais sa mise en œuvre reste lointaine. Le maintien à l'achat de BofA limite l'impact immédiat.",
-    "sources": [
-     {
-      "titre": "L'UE valide la création d'un euro numérique gratuit et hors-ligne, alternative à Visa et Mastercard",
-      "source": "PhonAndroid",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQcTBMYTQ0WDRldUNxSV9OVXFGcWtpSDNKWDd2dndYX0dCenlRVlhrT2p1dHhvR3JsYWFuRklSWkRrZGpqZFRDV3FjZ1J5NmxPOHJJWF9yQmRjOEg5RHA2Z19ha3dJTzBHLVU3ZnI2VGZJMEExNXVmQkZYSFI1ZzFseGY0b2Zha3VETVN3R0M0Sk5IVEd1SlNSQU9ad0pLeDZGWWlVaVozc2x2LWhkeDJvMDB4VmV0akYwN2xfTWo4TkR5LVdsWTMzcw?oc=5",
-      "date": "2026-12-10T15:52+00:00"
-     },
-     {
-      "titre": "Fini Visa et Mastercard? Le plan européen pour chasser les géants américains",
-      "source": "Blick",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNYUpfUm9pbmZyX3VrQnppcmhsU0pRM0JXb2FFR3NWYktFSGF3a3VBY2dBVVVJRGRXbXhKWlNESmZlSWtHYnRLdlB0QjE5Mkd1SXhwOU5GbVN1M0hSZzZjSDlqRnQ1RFVUR0o0WmRVazJIWm9zb19yNmdnSFRPTUhtVGRQa3RXODY3ZFZDdEcxYy1hODdpeXU2Wm9tRUJTSVJfVHZBdWVPVm9KblNObmd1cFBhODZVMmc?oc=5",
-      "date": "2026-12-10T23:36+00:00"
-     },
-     {
-      "titre": "Visa, Inc. : BofA Securities reste à l'achat",
-      "source": "Zonebourse Suisse",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPLUxzU1lIbmhTZDNnSmUwSmhGS3BPd2dwSDNDR3lTUnhRWDE1RXEwaU5UQk5MbFhVNkRoWGhWWm92ZnJPeEZzelZDSHFkeFgzMTBDTElIajVaZUU4cXFDN2pPZmxRRlczdjliSWdKM2o3ZlVYUGd1TG1xZm93VVl3LXJVV2VVQjlTa3d3WkZtdWhUN1BTUjZoaFpFTGRfaVZUbWc?oc=5",
-      "date": "2026-12-10T16:02+00:00"
-     }
-    ],
-    "date": "2026-12-10T23:36+00:00"
-   }
+   "nb_titres": 6
   }
  }
 }

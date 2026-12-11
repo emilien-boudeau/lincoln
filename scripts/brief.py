@@ -115,6 +115,12 @@ On te donne les titres de presse des 16 dernières heures qui mentionnent une en
      Juge la nouvelle elle-même (ce qu'elle change pour l'entreprise), pas le mouvement du cours.
    - pourquoi : une ou deux phrases qui justifient la note.
    - sources : numéros (de 1 à N) des titres que tu as utilisés, 3 maximum.
+3. Une même nouvelle n'est publiée qu'UNE fois. On te donne les nouvelles déjà publiées par Lincoln ces 7 derniers jours
+   pour cette entreprise. Si les titres du jour ne font que reprendre, commenter, analyser ou détailler un événement déjà
+   publié (même par d'autres médias, même avec de nouveaux chiffres ou avis), réponds actualite = false.
+   Seule une étape nouvelle et concrète compte comme une nouvelle actualité (par exemple : les résultats publiés après avoir été
+   annoncés, un accord signé après des négociations, une décision officielle après une rumeur) ; présente-la alors comme la suite.
+   Si les titres mélangent un événement déjà publié et un événement nouveau, ne parle que du nouveau.
 N'invente rien qui ne soit pas dans les titres. Ceci n'est pas un conseil en investissement."""
 
 SCHEMA = {
@@ -152,14 +158,17 @@ def raccourcir(client, phrase):
     return meilleure
 
 
-def analyser(client, action, titres):
+def analyser(client, action, titres, deja=()):
     lignes = "\n".join(f"{i}. [{t['source']}] {t['titre']}" for i, t in enumerate(titres, 1))
+    memoire = "\n".join(f"- {jour} : {resume}" for jour, resume in deja) or "- aucune"
     reponse = client.messages.create(
         model=MODELE,
         max_tokens=4000,
         output_config={"effort": "low", "format": {"type": "json_schema", "schema": SCHEMA}},
         system=SYSTEME,
-        messages=[{"role": "user", "content": f"Entreprise : {action['nom']} ({action['id']})\n\nTitres des 16 dernières heures :\n{lignes}"}],
+        messages=[{"role": "user", "content": f"Entreprise : {action['nom']} ({action['id']})\n\n"
+                   f"Nouvelles déjà publiées par Lincoln ces 7 derniers jours :\n{memoire}\n\n"
+                   f"Titres des 16 dernières heures :\n{lignes}"}],
     )
     if reponse.stop_reason == "refusal":
         return None
@@ -179,7 +188,7 @@ def analyser(client, action, titres):
             "date": max(s["date"] for s in sources)}
 
 
-def traiter(client, action, debut):
+def traiter(client, action, debut, deja=()):
     entree = {"id": action["id"]}
     try:
         entree.update(cours(action))
@@ -193,7 +202,7 @@ def traiter(client, action, debut):
     entree["nb_titres"] = len(titres)
     if titres and client:
         try:
-            actu = analyser(client, action, titres)
+            actu = analyser(client, action, titres, deja)
             if actu:
                 entree["actu"] = actu
         except Exception as e:
@@ -226,8 +235,17 @@ def main():
         import anthropic
         client = anthropic.Anthropic()
 
+    # mémoire : nouvelles publiées les 7 jours précédents, pour ne jamais republier le même événement
+    deja = {}
+    for f in sorted((DATA / "jours").glob("*.json"))[-8:]:
+        if f.stem >= jour:
+            continue
+        for ident, e in json.loads(f.read_text(encoding="utf-8")).get("actions", {}).items():
+            if e.get("actu"):
+                deja.setdefault(ident, []).append((f.stem, e["actu"]["resume"]))
+
     with ThreadPoolExecutor(max_workers=4) as pool:
-        entrees = list(pool.map(lambda a: traiter(client, a, debut), catalogue))
+        entrees = list(pool.map(lambda a: traiter(client, a, debut, deja.get(a["id"], ())), catalogue))
 
     brief = {
         "jour": jour,
