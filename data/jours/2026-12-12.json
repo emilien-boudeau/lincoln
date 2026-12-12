@@ -1,0 +1,277 @@
+{
+ "jour": "2026-12-12",
+ "genere_le": "2026-12-12T06:19+00:00",
+ "planifie": true,
+ "fenetre": {
+  "debut": "2026-12-11T14:19+00:00",
+  "fin": "2026-12-12T06:19+00:00"
+ },
+ "actions": {
+  "AI.PA": {
+   "prix": 184.84,
+   "devise": "EUR",
+   "variation": -4.21,
+   "seance": "2026-12-11",
+   "nb_titres": 15
+  },
+  "AIR.PA": {
+   "prix": 202.6,
+   "devise": "EUR",
+   "variation": 0.45,
+   "seance": "2026-12-11",
+   "nb_titres": 15,
+   "actu": {
+    "resume": "Vietnam Airlines prévoit d'acquérir cinq Airbus A350-900, une commande supplémentaire pour le constructeur.",
+    "points": [
+     "5 A350-900 envisagés par Vietnam Airlines",
+     "Commande de gros-porteurs, segment à forte valeur"
+    ],
+    "note": 62,
+    "libelle": "Positif",
+    "pourquoi": "Une nouvelle commande concrète d'une compagnie asiatique soutient le carnet de commandes d'Airbus, mais l'annonce reste au stade d'un projet à confirmer.",
+    "sources": [
+     {
+      "titre": "Vietnam Airlines prévoit l'acquisition de cinq Airbus A350-900",
+      "source": "horticulture-abadie-pyrenees.com",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9LYVh5dWhJb094d3NJbi1ERDR3NnBtOEhWRUV2TmxlN0Y2MEtQNTlVVVZFVG1NdTA3WmFvZGFYVjBnOWlhNVlHd0EtN1p1c1pKSmdCQ3lmSVhOOTFnT09mMlJpV1c0b0NnN1Rz?oc=5",
+      "date": "2026-12-12T03:28+00:00"
+     },
+     {
+      "titre": "Airbus et Viettel Equipment Manufacturing Corporation signent un protocole d'accord pour renforcer les capacités aérospatiales du Vietnam.",
+      "source": "Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNc0E1akdwYmhnX0NvMDlReENfbXBXUmN5QWVUd0NSdVAzNEI1UkktM29NX0d4SFZ5OEU4RjhlY1hhR3lFWVhYYlRfSzFBRG5lTGJyaVNHODFETkRJelhRdV80UW1TcmN4LVVycEFZRVJkVVY4VWNiSU5LSEtUNVY2c3N2ZlZxcTgxaFNYb1F4OWdhOTZ1clZwUlRNZ2ZfUy1aN3hLLThNcE1haWE1LXNnWTJ2RVlGNXFvRE9YVldycktJcTY2bVp0Y1NleXRUNkhyUWRVTzF4WGdsMGs?oc=5",
+      "date": "2026-12-12T05:16+00:00"
+     },
+     {
+      "titre": "American Airlines envisage sa première commande d’Airbus A350 dans le cadre d’une commande scindée d’avions gros-porteurs, selon Bloomberg",
+      "source": "Zonebourse Suisse",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQYUltcmthRU1OT3U4M3pwZllTRWQ2YnRrZmdvTXV1bWZmTVhxT0lxZHNLencxZGNHcHNhS2JJSUFBQktmYVlaaUJ3NzdaanI1UjFTUnZjXzRObWdFdFhubFdNT29ndkc3cTRuYTd0RUZkSEo1LXRwWjdjaXhWNGFGSk5QRnh4UmYyeXlsNm9nYlZpeE8zSDlHdlgydzM0VzVvTDJNV0ZUeHdIUWlqbVRLOU8wY09QWGl6VXoxeVI3TW1CZjVaZEJtdlg0V0J4R2dLSXFXNzFYTmF1Z0JwTmpkX0dWczNpbGt1N0RTY1BGZw?oc=5",
+      "date": "2026-12-11T19:46+00:00"
+     }
+    ],
+    "date": "2026-12-12T05:16+00:00"
+   }
+  },
+  "AAPL": {
+   "prix": 338.65,
+   "devise": "USD",
+   "variation": -0.81,
+   "seance": "2026-12-11",
+   "nb_titres": 15
+  },
+  "CS.PA": {
+   "prix": 46.34,
+   "devise": "EUR",
+   "variation": -2.52,
+   "seance": "2026-12-11",
+   "nb_titres": 3
+  },
+  "BNP.PA": {
+   "prix": 91.5,
+   "devise": "EUR",
+   "variation": -3.47,
+   "seance": "2026-12-11",
+   "nb_titres": 13,
+   "actu": {
+    "resume": "Supprime 120 postes dans sa banque d'investissement en France et réorganise son activité (délocalisations, IA)",
+    "points": [
+     "120 postes supprimés en France",
+     "Réorganisation de la banque de financement et d'investissement",
+     "Recours accru à l'IA et aux délocalisations"
+    ],
+    "note": 42,
+    "libelle": "Plutôt négatif",
+    "pourquoi": "Les suppressions de postes réduisent les coûts à terme, mais le projet touche une activité clé et reste un effet modéré sur le cours.",
+    "sources": [
+     {
+      "titre": "BNP Paribas prévoit de supprimer 120 postes dans sa banque d'investissement en France",
+      "source": "TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE16SHM4WV9aS2lQUWJMV0g3VkdIV2thNDlwYU5QSUsxQ09ZeWpubGRGTkUzRmpVaTJlTVBNTWVzR2RxZkVqUVB1cGVFdU4zQm9EWElIZXEyUTZHM3VXcnBrNUpn?oc=5",
+      "date": "2026-12-11T17:06+00:00"
+     },
+     {
+      "titre": "Délocalisations, IA : BNP Paribas revoit l'organisation de sa banque de financement et d'investissement en France",
+      "source": "Les Echos",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNSU1BOEJLR1FXRmV5Q3dMSHF6VWRCdkdVS2F1TTZRZ0FYSkEwNDd5QW5ncWhDcjNoMERKWUFEYmp5Q3RrUmZtZEFpMFpsQUhtSDRteUpySUV4MmlNNmJFS0pSNHFpVXRRU0tQNEtkR09kdy10aXZUbEN3d2duYjZ3NUx5ZmxWTXo3dk5jSmQ0WFNEaDFWUmpNb2hBaXBFdDNUOEZKS3lVOHR1RUZ3LXFWZlhHQlM4OUFUYlB6ZFRjM3EzeHZlY0dSd1pEdkRHeF8zZGRvdWh6RG1KaV9tek9hX2YwWTlPM0FDcTNaQUhEa09wQVBnOGpfZHl4OFR2TGI4a1J6Umo0MTg?oc=5",
+      "date": "2026-12-11T14:52+00:00"
+     }
+    ],
+    "date": "2026-12-11T17:06+00:00"
+   }
+  },
+  "EN.PA": {
+   "prix": 45.64,
+   "devise": "EUR",
+   "variation": -0.33,
+   "seance": "2026-12-11",
+   "nb_titres": 8
+  },
+  "AVGO": {
+   "prix": 350.8,
+   "devise": "USD",
+   "variation": 8.72,
+   "seance": "2026-12-11",
+   "nb_titres": 13
+  },
+  "KO": {
+   "prix": 94.18,
+   "devise": "USD",
+   "variation": -1.05,
+   "seance": "2026-12-11",
+   "nb_titres": 1
+  },
+  "BN.PA": {
+   "prix": 67.9,
+   "devise": "EUR",
+   "variation": -0.64,
+   "seance": "2026-12-11",
+   "nb_titres": 3
+  },
+  "HIVE": {
+   "prix": 1.24,
+   "devise": "USD",
+   "variation": -2.36,
+   "seance": "2026-12-11",
+   "nb_titres": 5,
+   "actu": {
+    "resume": "HIVE entre dans l'indice Russell 3000, une inclusion mécanique qui peut soutenir la demande d'achat sur le titre.",
+    "points": [
+     "Entrée prévue dans le Russell 3000",
+     "Inclusion liée à la capitalisation boursière, pas à une nouvelle opérationnelle"
+    ],
+    "note": 55,
+    "libelle": "Plutôt positif",
+    "pourquoi": "L'inclusion dans un grand indice peut attirer des flux passifs, donc un effet positif mais modéré. Il ne s'agit pas d'un fait opérationnel nouveau pour l'entreprise.",
+    "sources": [
+     {
+      "titre": "HIVE Digital Technologies stock set for Russell 3000 entry",
+      "source": "ad-hoc-news.de",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUGhveDhNZmR2NEhwY3BQN2NZNEsyZkFTMGRia3R0WjBEV2ZkZ1dxMW03MnZRaDZCMFhkSi1WTjh4N080VTZabm4zeExMS2NQbmNTWjgtUl9Vc3hGUkktZGRCeW9sNlE0NDBzV29KR2JIaU15bXVjQ2FWMVMxVEdxZXdsMy1xLS1XcDlCaXlCZTMzU3A5Zm9vc2xMS1pSbW5kZmZ0bWZYdmliU01UcVFTMHZRSmVoRnFPN2k2azBB?oc=5",
+      "date": "2026-12-11T21:46+00:00"
+     }
+    ],
+    "date": "2026-12-11T21:46+00:00"
+   }
+  },
+  "MC.PA": {
+   "prix": 388.0,
+   "devise": "EUR",
+   "variation": -1.98,
+   "seance": "2026-12-11",
+   "nb_titres": 6
+  },
+  "NVDA": {
+   "prix": 127.53,
+   "devise": "USD",
+   "variation": 1.56,
+   "seance": "2026-12-11",
+   "nb_titres": 15,
+   "actu": {
+    "resume": "Jensen Huang démissionne de Nvidia après la révélation d'une liaison avec une femme soupçonnée d'espionnage.",
+    "points": [
+     "Liaison révélée avec une femme soupçonnée d'espionnage pour la Chine",
+     "Investisseurs dans le flou sur la suite de la direction"
+    ],
+    "note": 30,
+    "libelle": "Négatif",
+    "pourquoi": "Le départ soudain du dirigeant emblématique et le scandale d'espionnage créent une incertitude forte sur la gouvernance et la stratégie, ce qui pèse sur le cours.",
+    "sources": [
+     {
+      "titre": "Le patron du géant de la tech Nvidia, Jensen Huang, démissionne après la révélation d'une liaison avec une femme soupçonnée d'espionnage pour la Chine",
+      "source": "franceinfo",
+      "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxNUGVFamx5bTdFRWNUaHZxWENNemRoM3JwOER2dS00bjVYemI2cVM2Si1YcXVfbkRVMVN1UlV3Rzl1cUp1OGlfT0FrTGczQVp1RmU3ZHp0eWo3VUtrUGxKR3o0Qk5mMEMybjJtTnhoU1M3SS1yOHI4cFluZ3lZQWVPdENBY3ZnLVI2a1lSNDNwS08zOGYwNEZSU3cxd3JWTENxa2JGb0tYOWFWNE4zdDdEcXh6eFh5dGVzU0ZrQ3A4VXh1MjljcmpEREhMeUxmUjZsbDJjdFZpeTBTbXF2eGZUVVAzeXR2R0tjZnFLUzVsUUhXTVBlemE5U3VoVThMbHNnUWJCejB1SURkX3EzOE5INnA5YzdQbi1RUGlKV0RvQUJ2a18zMkNYVm9EanAtOGJyM0Y4dFVCeC1oT1ZFUWlFdlhmNnA?oc=5",
+      "date": "2026-12-11T22:00+00:00"
+     },
+     {
+      "titre": "Le patron de Nvidia Jensen Huang prend la porte, les investisseurs dans le flou...",
+      "source": "Fortuneo",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcnJHZ08tNjhicC1KRGo3YzY1MmRFbDdJeExwVHZ1T0dudE95dVNPeURjT1pTR0hlWVJ4Nmcxc1FOOFNXcXdiUkktaDdCYV9oaGxyemQ2WXNyX2VJcGpHcTVpS3RpVDJ6VFJueHJ6ZFBhdHFjaGNXMV9vRTRaMENBVnBsamhjQ0FJMXhBejlSREY4eU8xZmdXVzRKaTRkelVqaXJMZGxIV1dkc21POFJWN1BRb0tVclJuOHREeEpzaUFlUdIBxwFBVV95cUxOR2NlUmVGd2RrS095TEJFbUthcXN6UXZlSnNVaFJILXlFY1o1LUQ0bXdieGdfb2llWERidzdMeHREaXl1TUJlSmxacDJnUzBwVTZING13RzRpbE1vSHB1UGdBZG9JRUR6WDZxcmZzMFM0MUZkekJsY1FBRkpqQThxMXNScXJ4cXhxRW40X1VySG1EWVBZMHRvZ2gzX3hIUXpFTmlKVWxROG5VR3E4a3FTQ0Z0Uld5NEpDaE4ta1JTd2lsenE2WkpN?oc=5",
+      "date": "2026-12-11T20:34+00:00"
+     }
+    ],
+    "date": "2026-12-11T22:00+00:00"
+   }
+  },
+  "ORA.PA": {
+   "prix": 15.82,
+   "devise": "EUR",
+   "variation": 2.13,
+   "seance": "2026-12-11",
+   "nb_titres": 2
+  },
+  "SAN.PA": {
+   "prix": 98.33,
+   "devise": "EUR",
+   "variation": -0.57,
+   "seance": "2026-12-11",
+   "nb_titres": 7,
+   "actu": {
+    "resume": "Accord de licence avec Biocytogen portant sur plusieurs anticorps de liaison, signé avec Sanofi",
+    "points": [
+     "Contrat de licence sur plusieurs anticorps de liaison",
+     "Annonce via Business Wire",
+     "Montant non précisé dans les titres"
+    ],
+    "note": 57,
+    "libelle": "Plutôt positif",
+    "pourquoi": "Un accord de licence élargit le portefeuille de R&D de Sanofi sans montant connu, ce qui donne un effet positif mais modéré sur le cours.",
+    "sources": [
+     {
+      "titre": "Biocytogen conclut avec Sanofi un accord de licence portant sur plusieurs anticorps de liaison",
+      "source": "Business Wire",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5uMG1DcU1vcHRXemhpaEl3YUJ4YklxT2kySnU5ek0zeFY4d01JSGZSa3dzVGpJQmN4ZWhzQ0tLWGJlN1JJOWxCWkl2RjJReVkyZWd2QnJSWVFBb01xb1daVGg2T1JpLVU?oc=5",
+      "date": "2026-12-11T15:58+00:00"
+     }
+    ],
+    "date": "2026-12-11T15:58+00:00"
+   }
+  },
+  "SU.PA": {
+   "prix": 226.0,
+   "devise": "EUR",
+   "variation": -1.7,
+   "seance": "2026-12-11",
+   "nb_titres": 13
+  },
+  "TTE.PA": {
+   "prix": 76.13,
+   "devise": "EUR",
+   "variation": -5.88,
+   "seance": "2026-12-11",
+   "nb_titres": 9
+  },
+  "DG.PA": {
+   "prix": 118.7,
+   "devise": "EUR",
+   "variation": -0.08,
+   "seance": "2026-12-11",
+   "nb_titres": 9,
+   "actu": {
+    "resume": "Rachat des activités tchèques d'OHLA pour 295 millions d'euros, une acquisition ciblée en Europe centrale.",
+    "points": [
+     "Prix : 295 M€",
+     "Renforce la présence en République tchèque"
+    ],
+    "note": 57,
+    "libelle": "Plutôt positif",
+    "pourquoi": "Acquisition modeste à l'échelle de Vinci, donc effet limité sur le cours, mais elle renforce l'activité construction dans un marché européen.",
+    "sources": [
+     {
+      "titre": "Vinci rachète les activités tchèques d'OHLA pour 295 millions d'euros",
+      "source": "Construction Briefing",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSGhxQWxHc21vVUd4NGg3LVFrUVdJNUVBeTBfbzRkcDZwckhEeGtaLWp5UG5FWk1UTmFLQmVNczI3YzVINUtLMFhtY1BmMnRJZkpPeGR6b3lWMFl6MGpoWnpjY1hmcVVYdGRGRkJNX003bTJLOEM3eURMWE5QY0dJdGltR3F1b1VhU3YxNkxQT2ZjWUZQQ2pjSE1zSDFOeWd5UjZrOTEybzFRdzU0NW5jRnhXVndjTFZnX1Y2cDlERFd1UUMyNHVLcG13?oc=5",
+      "date": "2026-12-11T15:42+00:00"
+     }
+    ],
+    "date": "2026-12-11T15:42+00:00"
+   }
+  },
+  "V": {
+   "prix": 429.4,
+   "devise": "USD",
+   "variation": -0.26,
+   "seance": "2026-12-11",
+   "nb_titres": 2
+  }
+ }
+}
